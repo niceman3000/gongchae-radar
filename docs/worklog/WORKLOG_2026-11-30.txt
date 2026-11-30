@@ -1,0 +1,28 @@
+작업일지 2026-11-30 (본선 진출)
+
+1. 결정: 새 공고 반영은 반자동
+   - 자동: 새 공고 찾기 (공공데이터포털 API, 무료). 매일 GitHub Actions가 돌려 이슈 '새 공고 알림'으로 알림
+   - 사람: 반영할 공고 고르기, 결과 확인, commit·push·Reboot
+   - 이유: 돈(AI 추출)과 틀릴 위험(AI가 읽은 자격·가점)이 한 단계에 몰려 있음. 확인 없이 사이트에 올리지 않는다는
+     원칙('틀리면 안 되는 일은 코드, AI 결과는 검증')과 맞춤. 정부 사이트가 해외 서버(GitHub) 접속을 막을 수 있는 점,
+     본선 발표 당일 사이트가 깨질 위험도 피함
+   - 핵심 3곳(한전·한수원·중부발전)은 정확도 채점 정답지 공고라 알림만, 자동 반영 제외
+
+2. 새로 만든 것
+   - tools/check_new_notices.py: 기관마다 지금 화면의 '올해 공고'보다 접수 시작이 늦은 신입 공채를 찾음.
+     인원·접수 기간·상태(접수 중/예정/마감)·공고문 종류(PDF/그림)·예상 비용 → data/updates/new_notices.json·.md
+     사이트 데이터는 안 바꿈. API 호출 상한 400회
+   - tools/update_notices.py: 계획·예상 비용만(기본) → --run --only 기관들
+     ① 수집(고른 공고를 올해 공고로 고정, 약 1년 전 공고와 짝) ② 그림 공고만 글자 옮기기 ③ 비교
+     ④ 자격·가점 추출(남은 비용 상한 안에서) ⑤ 데이터 점검(규격, 새 공고 것인지, 추출 항목, 예시 조건 판정)
+     ⑥ pytest → 오류면 '올리지 말 것 + git restore 명령', 통과면 commit·push 명령. 기록 data/updates/update_log.json
+   - .github/workflows/check_new_notices.yml: 매일 07:23(한국 시각) + 수동 실행. 파일 안 바꿈, 이슈만 만들거나 갱신
+     필요 설정: 저장소 Secrets에 JOB_API_KEY
+
+3. 고친 것
+   - collect_institutions.collect(): pins(사람이 고른 공고 번호) 받기. 저장 부분을 save_results()로 분리
+   - build_auto_reports.build_all(only=...): 몇 곳만 다시 만들 때 results/stage1_auto.json의 나머지 기관을 지우던 문제
+
+4. 테스트: 180 → 188 (tests/unit/test_update_notices.py, API·AI는 가짜 응답)
+   - 실제 API·AI로는 아직 안 돌림 → PC에서 check_new_notices.py부터 확인 필요
+   - GitHub Actions에서 data.go.kr 접속이 되는지는 'Run workflow'로 첫 실행해 봐야 앎

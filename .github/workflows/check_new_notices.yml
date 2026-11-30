@@ -1,0 +1,50 @@
+# 새 공고 알림 (11-30, 반자동 갱신 1단계)
+# 매일 아침 공기업 30곳의 새 공고를 찾아(무료, AI 호출 없음) GitHub 이슈 '새 공고 알림'으로 알려 준다.
+# 저장소 파일은 바꾸지 않는다. 반영은 사람이 목록을 보고 PC에서 tools/update_notices.py로 한다.
+# 필요한 설정: 저장소 Settings → Secrets and variables → Actions → New repository secret
+#   이름 JOB_API_KEY, 값 data.go.kr 일반 인증키(Decoding)
+name: 새 공고 알림
+
+on:
+  schedule:
+    - cron: "23 22 * * *"   # 매일 07:23 (한국 시각)
+  workflow_dispatch:         # Actions 화면에서 'Run workflow'로 바로 실행
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 새 공고 찾기 (표준 라이브러리만 사용, 설치 없음)
+        env:
+          JOB_API_KEY: ${{ secrets.JOB_API_KEY }}
+        run: python tools/check_new_notices.py --out out
+      - name: 결과 파일 남기기
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: new-notices
+          path: out/
+          if-no-files-found: ignore
+      - name: 이슈로 알리기 (새 공고가 있을 때만, 열린 알림 이슈가 있으면 내용 갱신)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          count=$(python -c "import json; print(len(json.load(open('out/new_notices.json'))['new']))")
+          echo "새 공고 ${count}건"
+          if [ "$count" = "0" ]; then exit 0; fi
+          number=$(gh issue list --state open --search "새 공고 알림 in:title" --json number --jq '.[0].number')
+          if [ -n "$number" ]; then
+            gh issue edit "$number" --body-file out/new_notices.md
+            gh issue comment "$number" --body "$(date -u -d '+9 hours' '+%Y-%m-%d %H:%M') 기준으로 목록을 갱신했어요 (새 공고 ${count}건)."
+          else
+            gh issue create --title "새 공고 알림" --body-file out/new_notices.md
+          fi

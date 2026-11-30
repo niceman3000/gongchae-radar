@@ -102,6 +102,9 @@ def build_all(root: Path = ROOT, only: list[str] | None = None, log=print) -> li
         log(f"  {pair['institution']}: 변경 후보 {len(report['changes'])}건 → {path.name}")
     results = root / "results"
     results.mkdir(exist_ok=True)
+    saved = results / "stage1_auto.json"
+    if only and saved.exists():  # 11-30: 몇 곳만 다시 만들 때 나머지 기관 비교 결과를 지우지 않는다
+        stage1_all = {**json.loads(saved.read_text(encoding="utf-8")), **stage1_all}
     (results / "stage1_auto.json").write_text(json.dumps(stage1_all, ensure_ascii=False, indent=2), encoding="utf-8")
     return written
 

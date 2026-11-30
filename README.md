@@ -77,7 +77,31 @@ python -m venv .venv
 - 키 노출 점검: `.\.venv\Scripts\python.exe tools\check_secrets.py`
 - 배포 방법: [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md)
 
-## 데이터 다시 만들기 (필요할 때만)
+## 새 공고 반영 (반자동)
+
+새 공고는 **자동으로 찾고, AI 결과는 사람이 확인한 뒤 반영한다.** 틀리면 안 되는 정보가 확인 없이 사이트에 올라가지 않게, 돈이 드는 단계는 사람이 고른 공고에만 쓴다.
+
+| 단계 | 누가 | 비용 |
+|---|---|---|
+| ① 새 공고 찾기: 기관마다 지금 화면 공고보다 새 신입 공채가 있는지 | GitHub Actions가 매일 07:23 (이슈 '새 공고 알림') | 무료 |
+| ② 반영할 공고 고르기 | 사람 | - |
+| ③ 수집 → 글자 옮기기(그림 공고만) → 작년 대비 비교 → 자격·가점 추출 → 데이터 점검 → 테스트 | `tools/update_notices.py` 한 줄 | 공고 1곳 약 $0.1~0.3, 상한 `--max-cost`(기본 $3) |
+| ④ commit · push · Reboot app | 사람 | - |
+
+```powershell
+$env:JOB_API_KEY = "data.go.kr 인증키"
+.\.venv\Scripts\python.exe tools\check_new_notices.py                 # 새 공고 목록 (무료)
+.\.venv\Scripts\python.exe tools\update_notices.py                    # 반영 계획·예상 비용만
+$env:ANTHROPIC_API_KEY = "키"
+.\.venv\Scripts\python.exe tools\update_notices.py --run --only 한국가스공사   # 고른 기관만 반영
+```
+
+- 핵심 3곳(한전·한수원·중부발전)은 정확도 채점의 정답지 공고라 알림만 하고 자동 반영하지 않는다.
+- 데이터 점검이나 테스트가 실패하면 올리지 말라고 알려 주고, 되돌리는 명령(`git restore …`)을 보여 준다.
+- 반영 기록: `data/updates/update_log.json` (날짜, 기관, 공고 번호, 비용, 점검 결과)
+- GitHub Actions 설정: 저장소 Settings → Secrets and variables → Actions에 `JOB_API_KEY` 등록 (`.github/workflows/check_new_notices.yml`)
+
+## 데이터 다시 만들기 (30곳 전부, 필요할 때만)
 
 ```powershell
 $env:JOB_API_KEY = "data.go.kr 인증키"         # 공고 다시 모을 때만
@@ -123,5 +147,5 @@ AI 단계는 모두 **기본이 비용 계산만**이고 `--run`을 붙여야 �
 - 그림·스캔 공고 7곳은 AI가 옮겨 적은 글자를 원문으로 쓴다 (옮길 때 생긴 오타는 인용 대조로 못 잡음, 화면에 안내)
 - 기관에 따라 API에 모집단위별 인원이 없다 (예: 한전) → 직렬별 인원 비교는 원문 확인 필요
 - 22곳은 지시문 개선 전에 지원 자격을 뽑았다 (다시 뽑으면 좋아질 수 있음, 약 $3)
-- 새 공고는 자동으로 들어오지 않는다. 위 '데이터 다시 만들기' 스크립트를 실행해서 갱신한다 (매일 자동 실행은 다음 단계)
+- 새 공고는 매일 자동으로 찾아 알리지만, 사이트 반영은 사람이 확인하고 실행한다 (위 '새 공고 반영'). AI 추출 결과를 확인 없이 올리지 않기 위한 선택이다
 - 자세한 목록: `evaluation/정확도_개선_기록.md` 6절

@@ -37,3 +37,6 @@ data/api/list_*.json
 # 옮긴 글자(.txt)와 manifest.json은 올림 (--rebundle에 필요, AI 비용이 든 결과)
 data/ocr/*/raw/
 data/ocr/*/*.png
+
+# 새 공고 찾기 결과 (tools/check_new_notices.py, 매번 새로 만듦). 반영 기록 update_log.json은 올림
+data/updates/new_notices.*

@@ -315,8 +315,10 @@ def make_pair(institution: dict, prev: dict, curr: dict, collected_at: str) -> d
 
 def collect(client: ApiClient, institutions: list[dict], *, only: list[str] | None = None,
             download: bool = True, max_pages: int = 150, today: date | None = None,
-            reuse_lists: bool = False, log=print) -> dict:
+            reuse_lists: bool = False, pins: dict[str, str] | None = None, log=print) -> dict:
+    """pins: {기관 이름: 올해 공고 번호} - 새 공고 반영(tools/update_notices.py) 때 사람이 고른 공고로 고정 (11-30)"""
     today = today or date.today()
+    pins = {**PIN_CURR, **(pins or {})}
     targets = [item for item in institutions if item.get("tier") != "verified"]
     if only:
         targets = [item for item in targets if item["name"] in only]
@@ -333,9 +335,9 @@ def collect(client: ApiClient, institutions: list[dict], *, only: list[str] | No
         try:
             notices = [item for item in list_notices(client, institution["pblntInstCd"], today, reuse=reuse_lists)
                        if is_target(item)]
-            curr, prev, reason = pick_pair(notices, PIN_CURR.get(name))
-            if PIN_CURR.get(name) and str((curr or {}).get("recrutPblntSn")) != PIN_CURR[name]:
-                log(f"  {name}: 고정 공고 {PIN_CURR[name]}이(가) 목록에 없어 자동 규칙으로 고름")
+            curr, prev, reason = pick_pair(notices, pins.get(name))
+            if pins.get(name) and str((curr or {}).get("recrutPblntSn")) != pins[name]:
+                log(f"  {name}: 고정 공고 {pins[name]}이(가) 목록에 없어 자동 규칙으로 고름")
             row["target_notices"] = len(notices)
             if not curr or not prev:
                 skipped.append({**row, "reason": reason, "curr_sn": (curr or {}).get("recrutPblntSn")})
@@ -362,6 +364,37 @@ def collect(client: ApiClient, institutions: list[dict], *, only: list[str] | No
 
 
 # ---------------------------------------------------------------- 실행
+def save_results(config: dict, config_path: Path, result: dict, only: list[str] | None = None, root: Path = ROOT) -> int:
+    """수집 결과 저장: 기관코드(명단), 짝 목록(config/auto_pairs.json, 기관별로 합침), 수집 기록. 누적 짝 수를 돌려준다.
+    11-30: tools/update_notices.py도 같은 저장을 쓰도록 main에서 떼어 냄"""
+    # 찾은 기관코드를 명단 파일에 저장 (다음 실행부터 다시 찾지 않음)
+    config_path.write_text(json.dumps(config, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    pairs_path = root / "config/auto_pairs.json"
+    old = json.loads(pairs_path.read_text(encoding="utf-8")) if pairs_path.exists() else {"pairs": []}
+    merged = {pair["institution"]: pair for pair in old.get("pairs", [])}
+    for row in result["skipped"]:
+        if not str(row.get("reason", "")).startswith("API 오류"):
+            merged.pop(row["institution"], None)  # 새 규칙으로 짝이 없으면 예전 짝도 버린다
+    merged.update({pair["institution"]: pair for pair in result["pairs"]})
+    pairs_path.write_text(
+        json.dumps({"schema_version": "1.0.0", "pairs": list(merged.values())}, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    log_path = root / "data/api/collect_log.json"
+    log_path.parent.mkdir(parents=True, exist_ok=True)
+    logged = dict(result)
+    if only and log_path.exists():
+        # 몇 곳만 다시 모을 때는 나머지 기관 기록(건너뛴 기관 목록 등)을 지우지 않고 합친다 (11-21)
+        old_log = json.loads(log_path.read_text(encoding="utf-8"))
+        for key in ("skipped", "details"):
+            kept = [row for row in old_log.get(key) or [] if row.get("institution") not in only]
+            logged[key] = kept + list(result.get(key) or [])
+    log_path.write_text(json.dumps({"collected_at": date.today().isoformat(), **logged}, ensure_ascii=False, indent=2) + "\n",
+                        encoding="utf-8")
+    return len(merged)
+
+
 def main(argv: list[str] | None = None) -> None:
     parser = argparse.ArgumentParser(description="공기업 30곳 공고 수집 (T042)")
     parser.add_argument("--only", nargs="*", help="이 기관만 수집 (이름)")
@@ -383,32 +416,8 @@ def main(argv: list[str] | None = None) -> None:
     result = collect(client, config["institutions"], only=args.only, download=not args.skip_download,
                      max_pages=args.max_pages, reuse_lists=args.reuse_lists)
 
-    # 찾은 기관코드를 명단 파일에 저장 (다음 실행부터 다시 찾지 않음)
-    config_path.write_text(json.dumps(config, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-
-    pairs_path = ROOT / "config/auto_pairs.json"
-    old = json.loads(pairs_path.read_text(encoding="utf-8")) if pairs_path.exists() else {"pairs": []}
-    merged = {pair["institution"]: pair for pair in old.get("pairs", [])}
-    for row in result["skipped"]:
-        if not str(row.get("reason", "")).startswith("API 오류"):
-            merged.pop(row["institution"], None)  # 새 규칙으로 짝이 없으면 예전 짝도 버린다
-    merged.update({pair["institution"]: pair for pair in result["pairs"]})
-    pairs_path.write_text(
-        json.dumps({"schema_version": "1.0.0", "pairs": list(merged.values())}, ensure_ascii=False, indent=2) + "\n",
-        encoding="utf-8",
-    )
-    log_path = ROOT / "data/api/collect_log.json"
-    log_path.parent.mkdir(parents=True, exist_ok=True)
-    logged = dict(result)
-    if args.only and log_path.exists():
-        # 몇 곳만 다시 모을 때는 나머지 기관 기록(건너뛴 기관 목록 등)을 지우지 않고 합친다 (11-21)
-        old_log = json.loads(log_path.read_text(encoding="utf-8"))
-        for key in ("skipped", "details"):
-            kept = [row for row in old_log.get(key) or [] if row.get("institution") not in args.only]
-            logged[key] = kept + list(result.get(key) or [])
-    log_path.write_text(json.dumps({"collected_at": date.today().isoformat(), **logged}, ensure_ascii=False, indent=2) + "\n",
-                        encoding="utf-8")
-    print(f"\n짝 {len(result['pairs'])}곳 저장 → config/auto_pairs.json (누적 {len(merged)}곳)")
+    total = save_results(config, config_path, result, args.only)
+    print(f"\n짝 {len(result['pairs'])}곳 저장 → config/auto_pairs.json (누적 {total}곳)")
     print(f"건너뜀 {len(result['skipped'])}곳, API 호출 {result['api_calls']}회 → data/api/collect_log.json")
     print("다음: .\\.venv\\Scripts\\python.exe tools\\build_auto_reports.py")
 
