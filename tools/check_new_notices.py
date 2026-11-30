@@ -45,18 +45,44 @@ RECENT_DAYS = 400  # 새 공고는 최근 1년 남짓만 본다 (목록 쪽 수�
 # 자격·가점 추출(Sonnet 5.5) 곳당 약 $0.10~0.20, 그림·스캔 공고는 글자 옮기기(Haiku 5.5) 약 $0.05가 더 든다.
 COST_PDF = 0.20
 COST_IMAGE = 0.30
-SMALL_RATIO = 0.5  # 새 공고 인원이 지금 공고의 절반 미만이면 '일부 분야' 공고로 본다
+# 새 공고가 지금 공고의 직렬(NCS 분류)을 이만큼 이상 덮으면 '교체'(다음 차수·다음 해 같은 공채), 아니면 '추가'
+# (11-30: 중부발전 2차=기계·전기, 3차=사무·IT·화학·토목·건축처럼 차수마다 직렬이 다르면 둘 다 보여 준다)
+REPLACE_COVERAGE = 0.5
 
 
-def load_pairs(root: Path = ROOT) -> dict[str, dict]:
-    """기관 이름 → 지금 화면에 쓰는 짝 (핵심 3곳 + 자동 27곳)"""
-    pairs = {}
-    for name in ("demo_pairs.json", "auto_pairs.json"):
-        path = root / "config" / name
-        if path.exists():
-            for pair in json.loads(path.read_text(encoding="utf-8")).get("pairs", []):
-                pairs[pair["institution"]] = pair
+def load_pairs(root: Path = ROOT) -> dict[str, list[dict]]:
+    """기관 이름 → 지금 화면에 쓰는 짝 목록 (한 기관에 공고 여러 개일 수 있음, 11-30)"""
+    from tools.pairs import all_pairs  # noqa: PLC0415 - 표준 라이브러리만 쓰는 모듈
+
+    pairs: dict[str, list[dict]] = {}
+    for pair in all_pairs(root):
+        pairs.setdefault(pair["institution"], []).append(pair)
     return pairs
+
+
+def tracks(item: dict) -> set[str]:
+    """공고의 직렬 = NCS 대분류 목록 (예: 기계, 전기.전자, 경영.회계.사무)"""
+    return {value.strip() for value in str(item.get("ncsCdNmLst") or "").split(",") if value.strip()}
+
+
+def decide(item: dict, current: list[tuple[dict, dict]]) -> tuple[str, dict | None]:
+    """('교체', 바꿀 짝) 또는 ('추가', None). current = [(짝, 그 짝 올해 공고 상세)].
+    새 공고가 어떤 지금 공고의 직렬을 절반 이상 덮으면 그 공고를 교체한다 (가장 많이 덮는 것).
+    직렬 정보가 없으면 기본 공고(열쇠 없는 것)를 교체한다."""
+    new = tracks(item)
+    best, best_cover = None, 0.0
+    for pair, detail in current:
+        old = tracks(detail)
+        cover = len(new & old) / len(old) if old and new else 0.0
+        if cover > best_cover:
+            best, best_cover = pair, cover
+    if best is not None and best_cover >= REPLACE_COVERAGE:
+        return "교체", best
+    if not new:
+        primary = next((pair for pair, _ in current if not pair.get("key")), None)
+        if primary:
+            return "교체", primary
+    return "추가", None
 
 
 def detail_item(root: Path, sn: str) -> dict:
@@ -67,16 +93,13 @@ def detail_item(root: Path, sn: str) -> dict:
     return (data["result"][0] if isinstance(data.get("result"), list) else data.get("result")) or {}
 
 
-def find_new(notices: list[dict], current_sn: str | None, current_start: date | None, since: date) -> list[dict]:
-    """지금 공고보다 접수 시작이 늦은 신입 공채 공고 (최신 먼저).
-    지금 짝이 없는 기관은 since(마지막 수집일) 이후에 시작한 공고."""
-    floor = current_start or since
+def find_new(notices: list[dict], known: set[str], floor: date) -> list[dict]:
+    """아직 화면에 없는(known에 없는) 공고 중 floor 뒤에 접수를 시작한 신입 공채 (최신 먼저).
+    floor = 그 기관 지금 공고들 중 가장 이른 접수 시작일, 짝이 없으면 마지막 수집일."""
     found = []
     for item in notices:
         start = parse_ymd(item.get("pbancBgngYmd"))
-        if not start or str(item.get("recrutPblntSn")) == str(current_sn or ""):
-            continue
-        if start > floor or (current_start is None and start >= since):
+        if start and str(item.get("recrutPblntSn")) not in known and start > floor:
             found.append(item)
     return sorted(found, key=lambda item: (parse_ymd(item["pbancBgngYmd"]), headcount(item)), reverse=True)
 
@@ -114,9 +137,10 @@ def check(client, institutions: list[dict], pairs: dict[str, dict], *, today: da
         if not code:
             errors.append({"institution": name, "reason": "기관코드 못 찾음"})
             continue
-        pair = pairs.get(name) or {}
-        current_sn = pair.get("curr_sn")
-        current = detail_item(root, current_sn) if current_sn else {}
+        current = [(pair, detail_item(root, str(pair["curr_sn"]))) for pair in pairs.get(name, [])]
+        known = {str(pair[side]) for pair, _ in current for side in ("prev_sn", "curr_sn")}
+        starts = [parse_ymd(detail.get("pbancBgngYmd")) for _, detail in current]
+        floor = min([day for day in starts if day] or [since])
         try:
             notices = []
             for page in range(1, 6):
@@ -125,8 +149,7 @@ def check(client, institutions: list[dict], pairs: dict[str, dict], *, today: da
                 days = [parse_ymd(item.get("pbancBgngYmd")) for item in result]
                 if len(result) < 100 or all(day is None or day < cutoff for day in days):
                     break
-            new = find_new([item for item in notices if is_target(item)], current_sn,
-                           parse_ymd(current.get("pbancBgngYmd")), since)
+            new = find_new([item for item in notices if is_target(item)], known, floor)
         except RuntimeError as exc:
             errors.append({"institution": name, "reason": f"API 오류: {exc}"})
             continue
@@ -141,27 +164,29 @@ def check(client, institutions: list[dict], pairs: dict[str, dict], *, today: da
                     details += 1
                 except RuntimeError as exc:
                     log(f"  {name} {sn}: 상세 못 받음 ({exc})")
-            core = False  # 11-30: 핵심 3곳도 똑같이 반영 (정확도는 evaluation/snapshot_1130 보관본으로 잼)
-            # 11-30 첫 실행: 정비직·관제분야·감정평가사처럼 일부 분야만 뽑는 작은 공고가 잡혔다.
-            # 지금 공고 인원의 절반이 안 되면 '일부 분야'로 표시하고, 갱신 스크립트는 기본으로 건너뛴다.
-            small = headcount(item) < SMALL_RATIO * headcount(current) if current else False
+            action, replaces = decide(item, current)
+            replaced = next((detail for pair, detail in current if pair is replaces), {})
             found.append({
                 "institution": name,
-                "core": core,
-                "current_sn": current_sn,
-                "current_title": current.get("recrutPbancTtl"),
+                "core": False,  # 11-30: 핵심 3곳도 똑같이 반영 (정확도는 evaluation/snapshot_1130 보관본으로 잼)
+                "action": action,
+                "replaces_pair_id": (replaces or {}).get("pair_id"),
+                "replaces_title": replaced.get("recrutPbancTtl"),
+                "current_titles": [detail.get("recrutPbancTtl") for _, detail in current],
                 "new_sn": sn,
                 "title": item.get("recrutPbancTtl"),
                 "headcount": headcount(item),
-                "current_headcount": headcount(current) if current else None,
-                "small": small,
+                "tracks": sorted(tracks(item)),
                 "start": str(parse_ymd(item.get("pbancBgngYmd")) or ""),
                 "end": str(parse_ymd(item.get("pbancEndYmd")) or ""),
                 "status": status(item, today),
                 "attachment": file_name,
                 "attachment_kind": kind,
-                "estimated_cost_usd": None if core else estimate_cost(kind),
+                "estimated_cost_usd": estimate_cost(kind),
             })
+            if action == "교체" and any(row["institution"] == name and row.get("action") == "교체"
+                                        and row["replaces_pair_id"] == found[-1]["replaces_pair_id"] for row in found[:-1]):
+                found[-1]["action"] = "건너뜀"  # 최신 공고가 먼저 → 같은 공고를 바꿀 더 새 공고가 이미 있음
             log(f"  {name}: 새 공고 {sn} ({headcount(item)}명, {status(item, today)}) {item.get('recrutPbancTtl')}")
     return {"checked_at": today.isoformat(), "since": since.isoformat(), "new": found, "errors": errors,
             "api_calls": getattr(client, "calls", None)}
@@ -173,27 +198,29 @@ def render_markdown(result: dict) -> str:
     if not new:
         lines.append("지금 화면에 쓰는 공고보다 새로운 신입 공채 공고가 없어요.")
     else:
-        updatable = [row for row in new if not row["core"] and not row.get("small")]
-        costs = [row["estimated_cost_usd"] for row in updatable if row["estimated_cost_usd"] is not None]
-        lines += [f"새 공고 {len(new)}건 (반영 추천 {len(updatable)}건, 예상 비용 합계 약 ${sum(costs):.2f})", "",
-                  "| 기관 | 새 공고 | 인원 | 접수 | 상태 | 공고문 | 반영 |",
-                  "|---|---|---|---|---|---|---|"]
+        costs = [row["estimated_cost_usd"] for row in new
+                 if row["estimated_cost_usd"] is not None and row.get("action") != "건너뜀"]
+        lines += [f"새 공고 {len(new)}건 (예상 비용 합계 약 ${sum(costs):.2f})", "",
+                  "| 기관 | 새 공고 | 인원 | 직렬 | 접수 | 상태 | 반영하면 | 예상 비용 |",
+                  "|---|---|---|---|---|---|---|---|"]
         for row in new:
-            kind = {"pdf": "PDF", "image": "그림·한글(글자 옮기기 필요)", "none": "첨부 없음"}.get(row["attachment_kind"], "확인 못 함")
-            cost = ("알림만 (정확도 채점 기준 공고라 자동 반영 안 함)" if row["core"] else
-                    f"일부 분야 공고(지금 {row.get('current_headcount')}명)라 건너뜀" if row.get("small") else
-                    f"${row['estimated_cost_usd']:.2f}" if row["estimated_cost_usd"] is not None else "-")
-            if not row["core"] and not row.get("small") and row["estimated_cost_usd"] is not None:
-                cost = f"추천 · 예상 ${row['estimated_cost_usd']:.2f}"
+            if row.get("action") == "건너뜀":
+                effect = "건너뜀: 같은 공고를 더 새 공고가 교체"
+            elif row.get("action") == "교체":
+                effect = f"교체: '{row.get('replaces_title') or '지금 공고'}' 대신 이 공고"
+            else:
+                effect = "추가: 지금 공고와 직렬이 달라 함께 보여 줌"
+            kind = "" if row["attachment_kind"] == "pdf" else " (그림 공고, 글자 옮기기 포함)"
+            cost = f"${row['estimated_cost_usd']:.2f}{kind}" if row["estimated_cost_usd"] is not None else "공고문 없음"
             lines.append(f"| {row['institution']} | {row['title']} ({row['new_sn']}) | {row['headcount']}명 | "
-                         f"{row['start']} ~ {row['end']} | {row['status']} | {kind} | {cost} |")
+                         f"{', '.join(row.get('tracks') or []) or '-'} | {row['start']} ~ {row['end']} | {row['status']} | "
+                         f"{effect} | {cost} |")
+        updatable = [row for row in new if row.get("action") != "건너뜀"]
         names = " ".join(dict.fromkeys(row["institution"] for row in updatable))
-        if not updatable:
-            lines += ["", "반영을 추천할 공고는 없어요 (핵심 3곳이거나 일부 분야만 뽑는 작은 공고). 할 일 없음."]
-        else:
+        if updatable:
             lines += ["", "## 반영하려면", "",
                       "위 공고와 예상 비용을 보고 괜찮으면 **이 이슈에 댓글로 `반영`이라고 쓰세요.** "
-                      "GitHub이 반영 추천 공고 전부를 처리하고, 점검·테스트를 통과하면 바로 사이트에 올려요 (10분쯤). "
+                      "GitHub이 위 공고 전부('건너뜀' 빼고)를 처리하고, 점검·테스트를 통과하면 바로 사이트에 올려요 (10분쯤). "
                       "점검에서 문제가 나오면 사이트는 그대로 두고 확인 요청을 댓글로 남겨요.", "",
                       f"몇 곳만 하려면 댓글에 기관 이름을 같이 쓰세요. 예: `반영 {names.split()[0]}` "
                       "(적은 기관만 반영, 안 적은 기관은 그대로)", "",

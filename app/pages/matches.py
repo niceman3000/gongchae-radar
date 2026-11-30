@@ -413,7 +413,11 @@ def render_matches_page() -> None:
     results = [result for result, _ in pairs]
     matched = [item for item in results if item.relevance == "match"]
     other_region = [item for item in results if item.relevance == "region_mismatch"]
-    no_track = [item for item in results if item.relevance == "track_missing"]
+    # 한 기관에 공고가 여러 개면(11-30, 예: 중부발전 2차 기계·전기 / 3차 사무·IT) 다른 공고에서 직렬이 맞은 기관은
+    # '직렬을 뽑지 않는 공고'에 넣지 않고, 같은 기관 이름은 한 번만
+    shown = {item.institution for item in matched + other_region}
+    no_track = list({item.institution: item for item in results
+                     if item.relevance == "track_missing" and item.institution not in shown}.values())
     # 접수 중 공고는 지역과 상관없이 맨 위 (새벽 점검 1번: '사무·서울'이면 유일한 접수 중 동서발전이 다른 지역 맨 아래에 숨음)
     open_now = sorted((item for item in matched + other_region if is_open(item)), key=lambda item: item.deadline)
     # 접수 시작 전 공고는 '접수 중' 집계에서 빼고 따로 (11-22 오류 수정 작업서 01)

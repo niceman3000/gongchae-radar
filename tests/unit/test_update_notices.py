@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""11-30 반자동 새 공고 갱신: 새 공고 찾기(무료)와 반영 계획 고르기 (API·AI 호출 없이 가짜 응답으로)"""
+"""11-30 반자동 새 공고 갱신: 새 공고 찾기(무료), 교체/추가 판단, 반영 계획·저장 (API·AI 호출 없이 가짜 응답으로)"""
 from __future__ import annotations
 
 from datetime import date
@@ -7,15 +7,17 @@ import json
 from pathlib import Path
 
 from tools import collect_institutions as collector
-from tools.check_new_notices import attachment_kind, check, find_new, load_pairs, render_markdown, status
-from tools.update_notices import check_data, choose, planned_cost
+from tools.check_new_notices import attachment_kind, check, decide, find_new, load_pairs, render_markdown, status
+from tools.pairs import all_pairs, pair_key
+from tools.update_notices import check_data, choose, place_pair, planned_cost, retire_old, write_summary
 
 ROOT = Path(__file__).resolve().parents[2]
 
 
-def notice(sn: str, start: str, end: str = "", title: str = "2026년 하반기 신입사원 채용", people: int = 100) -> dict:
+def notice(sn: str, start: str, end: str = "", title: str = "2026년 하반기 신입사원 채용", people: int = 100,
+           ncs: str = "경영.회계.사무,기계,전기.전자") -> dict:
     return {"recrutPblntSn": sn, "pbancBgngYmd": start, "pbancEndYmd": end, "recrutPbancTtl": title,
-            "recrutNope": people, "recrutSeNm": "신입", "hireTypeNmLst": "정규직"}
+            "recrutNope": people, "recrutSeNm": "신입", "hireTypeNmLst": "정규직", "ncsCdNmLst": ncs}
 
 
 class FakeClient:
@@ -33,17 +35,22 @@ class FakeClient:
         return {"result": {"files": [{"atchFileType": "A", "atchFileNm": name}] if name else []}}
 
 
-def test_find_new_keeps_only_notices_after_current_start():
-    current = notice("100", "20260901")
-    newer = notice("200", "20261120", people=50)
-    older = notice("50", "20250901")
-    found = find_new([current, newer, older], "100", date(2026, 9, 1), since=date(2026, 11, 21))
+def write_detail(root: Path, item: dict) -> None:
+    (root / "data/api").mkdir(parents=True, exist_ok=True)
+    (root / f"data/api/api_detail_{item['recrutPblntSn']}.json").write_text(json.dumps({"result": [item]}), encoding="utf-8")
+
+
+def write_pairs(root: Path, auto: list[dict], demo: list[dict] | None = None) -> None:
+    (root / "config").mkdir(parents=True, exist_ok=True)
+    (root / "config/auto_pairs.json").write_text(json.dumps({"pairs": auto}, ensure_ascii=False), encoding="utf-8")
+    (root / "config/demo_pairs.json").write_text(json.dumps({"pairs": demo or []}, ensure_ascii=False), encoding="utf-8")
+
+
+# ------------------------------------------------------------------ 새 공고 찾기
+def test_find_new_skips_known_and_older_notices():
+    found = find_new([notice("100", "20260901"), notice("200", "20261120"), notice("50", "20250901")],
+                     known={"100", "50"}, floor=date(2026, 9, 1))
     assert [item["recrutPblntSn"] for item in found] == ["200"]
-
-
-def test_find_new_without_current_pair_uses_last_collect_date():
-    found = find_new([notice("7", "20261125"), notice("6", "20261101")], None, None, since=date(2026, 11, 21))
-    assert [item["recrutPblntSn"] for item in found] == ["7"]
 
 
 def test_status_and_attachment_kind():
@@ -56,136 +63,129 @@ def test_status_and_attachment_kind():
     assert attachment_kind({"files": []}) == ("", "none")
 
 
-def test_check_lists_new_notices_treats_core_same_and_writes_no_files(tmp_path):
-    """11-30: 핵심 3곳(tier=verified)도 다른 곳과 똑같이 '반영 추천' (정확도는 보관본으로 잼)"""
-    (tmp_path / "data/api").mkdir(parents=True)
-    (tmp_path / "data/api/api_detail_100.json").write_text(
-        json.dumps({"result": [notice("100", "20260901")]}), encoding="utf-8")
-    institutions = [{"name": "가스", "pblntInstCd": "C1", "tier": "auto"},
-                    {"name": "한전", "pblntInstCd": "C2", "tier": "verified"}]
-    pairs = {"가스": {"curr_sn": "100"}, "한전": {"curr_sn": "999"}}
-    client = FakeClient({"C1": [notice("100", "20260901"), notice("200", "20261120", "20261204")],
-                         "C2": [notice("300", "20261125", "20261205")]},
-                        {"200": "공고문.pdf", "300": "공고.jpg"})
-    result = check(client, institutions, pairs, today=date(2026, 11, 30), since=date(2026, 11, 21), root=tmp_path,
-                   log=lambda *_: None)
-    rows = {row["institution"]: row for row in result["new"]}
-    assert rows["가스"]["new_sn"] == "200" and rows["가스"]["status"] == "접수 중"
-    assert rows["가스"]["estimated_cost_usd"] == 0.20
-    assert not rows["한전"]["core"] and rows["한전"]["estimated_cost_usd"] == 0.30
+def test_decide_replace_same_tracks_add_different_tracks():
+    """중부발전: 2차(기계·전기) 옆에 3차(사무·IT·화학·건설)는 추가, 다음 해 2차(기계·전기)는 교체.
+    철도: 600명 공채(5개 직렬) 뒤의 관제분야(1개 직렬)는 추가"""
+    second = ({"pair_id": "c9-1-2"}, notice("2", "20260707", ncs="기계,전기.전자,환경.에너지.안전"))
+    third = notice("3", "20260923", ncs="경영.회계.사무,정보통신,화학,건설")
+    assert decide(third, [second]) == ("추가", None)
+    next_second = notice("4", "20270707", ncs="기계,전기.전자")
+    assert decide(next_second, [second, ({"pair_id": "c9-5-3", "key": "c9_3"}, third)]) == ("교체", second[0])
+    rail = ({"pair_id": "c7-1-2"}, notice("2", "20260807", ncs="경영.회계.사무,운전.운송,기계,전기.전자,정보통신"))
+    assert decide(notice("9", "20261120", ncs="운전.운송"), [rail]) == ("추가", None)
+
+
+def test_check_marks_replace_add_and_skip_and_writes_no_files(tmp_path):
+    current = notice("100", "20260707", ncs="기계,전기.전자")
+    write_detail(tmp_path, current)
+    write_pairs(tmp_path, [{"institution": "중부", "pair_id": "c1-90-100", "prev_sn": "90", "curr_sn": "100"}])
+    client = FakeClient({"C1": [current,
+                                notice("300", "20261120", "20261204", ncs="기계,전기.전자"),       # 교체 (최신)
+                                notice("250", "20261001", "20261010", ncs="기계,전기.전자"),       # 같은 공고를 더 새 공고가 교체
+                                notice("200", "20260923", "20261002", ncs="경영.회계.사무,화학")]},  # 추가
+                        {"300": "공고문.pdf", "250": "a.pdf", "200": "공고.jpg"})
+    result = check(client, [{"name": "중부", "pblntInstCd": "C1", "tier": "verified"}], load_pairs(tmp_path),
+                   today=date(2026, 11, 30), since=date(2026, 11, 21), root=tmp_path, log=lambda *_: None)
+    rows = {row["new_sn"]: row for row in result["new"]}
+    assert rows["300"]["action"] == "교체" and rows["300"]["replaces_pair_id"] == "c1-90-100"
+    assert rows["250"]["action"] == "건너뜀"
+    assert rows["200"]["action"] == "추가" and rows["200"]["estimated_cost_usd"] == 0.30
+    assert not rows["300"]["core"]  # 핵심 3곳도 똑같이
     text = render_markdown(result)
-    assert "새 공고 2건 (반영 추천 2건" in text and "--only 가스 한전" in text and "댓글로 `반영`" in text
+    assert "교체: '2026년 하반기 신입사원 채용' 대신 이 공고" in text and "추가: 지금 공고와 직렬이 달라" in text
+    assert "건너뜀" in text and "댓글로 `반영`" in text and "예상 비용 합계 약 $0.50" in text
     assert sorted(path.name for path in (tmp_path / "data/api").iterdir()) == ["api_detail_100.json"]
 
 
 def test_markdown_when_nothing_new():
     text = render_markdown({"checked_at": "2026-11-30", "new": [], "errors": []})
-    assert "새로운 신입 공채 공고가 없어요" in text
+    assert "새로운 신입 공채 공고가 없어요" in text and "댓글로" not in text
 
 
-def test_choose_skips_core_takes_latest_per_institution_and_respects_pick():
-    rows = [{"institution": "가스", "new_sn": "201", "core": False, "attachment_kind": "pdf"},
-            {"institution": "가스", "new_sn": "200", "core": False, "attachment_kind": "pdf"},
-            {"institution": "한전", "new_sn": "300", "core": True, "attachment_kind": "pdf"}]
+# ------------------------------------------------------------------ 반영 계획·저장
+def test_choose_keeps_several_per_institution_skips_and_picks():
+    rows = [{"institution": "중부", "new_sn": "300", "action": "교체", "attachment_kind": "pdf"},
+            {"institution": "중부", "new_sn": "250", "action": "건너뜀", "attachment_kind": "pdf"},
+            {"institution": "중부", "new_sn": "200", "action": "추가", "attachment_kind": "image"}]
     chosen, notes = choose(rows, None, {})
-    assert [(row["institution"], row["new_sn"]) for row in chosen] == [("가스", "201")]
-    assert any("핵심 3곳" in note for note in notes)
-    chosen, _ = choose(rows, ["가스"], {"가스": "200"})
-    assert chosen[0]["new_sn"] == "200"
-    rows.append({"institution": "한전", "new_sn": "301", "core": True, "attachment_kind": "pdf"})
-    assert sum("핵심 3곳" in note for note in choose(rows, None, {})[1]) == 1   # 같은 안내는 한 번만
-    small = [{"institution": "철도", "new_sn": "9", "core": False, "small": True, "headcount": 30,
-              "current_headcount": 600, "attachment_kind": "pdf"}]
-    chosen, notes = choose(small, None, {})
-    assert chosen == [] and "일부 분야 공고(30명)" in notes[0]
-    assert choose(small, None, {"철도": "9"})[0][0]["new_sn"] == "9"
+    assert [row["new_sn"] for row in chosen] == ["300", "200"] and "건너뜀" in notes[0]
+    assert planned_cost(chosen) == 0.5
+    assert [row["new_sn"] for row in choose(rows, None, {"중부": "250"})[0]] == ["250"]
     chosen, notes = choose(rows, ["도로"], {})
     assert chosen == [] and "도로: 새 공고 목록에 없어요" in notes[0]
-    assert planned_cost([{"attachment_kind": "pdf"}, {"attachment_kind": "image"}]) == 0.5
 
 
-def test_collect_pins_override_auto_rule(monkeypatch):
-    """반영 때 사람이 고른 새 공고(작은 하반기 공고)가 '가장 큰 공채' 규칙보다 우선"""
+def test_place_pair_replace_add_and_core(tmp_path):
+    write_pairs(tmp_path, [{"institution": "중부", "pair_id": "c1-90-100", "curr_sn": "100"}],
+                demo=[{"institution": "한전", "pair_id": "kepco-old", "curr_sn": "5"},
+                      {"institution": "한수원", "pair_id": "khnp-old", "curr_sn": "6"}])
+    added = place_pair({"institution": "중부", "pair_id": "c1-80-200", "curr_sn": "200"}, "추가", None, tmp_path)
+    assert added["key"] == "c1_200"
+    replaced = place_pair({"institution": "중부", "pair_id": "c1-90-300", "curr_sn": "300"}, "교체",
+                          {"pair_id": "c1-90-100"}, tmp_path)
+    assert "key" not in replaced                                   # 기본 공고 자리(report_c1.json)를 이어받음
+    place_pair({"institution": "한전", "pair_id": "c2-4-7", "curr_sn": "7"}, "교체", {"pair_id": "kepco-old"}, tmp_path)
+    assert sorted(pair["pair_id"] for pair in all_pairs(tmp_path)) == ["c1-80-200", "c1-90-300", "c2-4-7", "khnp-old"]
+    assert sorted(pair_key(pair) for pair in all_pairs(tmp_path)) == ["c1", "c1_200", "c2", "khnp"]
+
+
+def test_retire_old_removes_only_replaced_reports(tmp_path):
+    (tmp_path / "data/reports").mkdir(parents=True)
+    for name, pair_id in (("report_kepco.json", "kepco-old"), ("report_c2.json", "c2-4-7"), ("report_c1_200.json", "c1-80-200")):
+        (tmp_path / "data/reports" / name).write_text(json.dumps({"pair_id": pair_id}), encoding="utf-8")
+    assert retire_old({"kepco-old"}, tmp_path) == ["report_kepco.json"]
+    assert sorted(path.name for path in (tmp_path / "data/reports").iterdir()) == ["report_c1_200.json", "report_c2.json"]
+
+
+def test_full_recollect_keeps_added_notices(tmp_path):
+    """collect_institutions.py로 30곳을 다시 모아도 '추가'한 공고(key 있음)는 남는다"""
+    write_pairs(tmp_path, [{"institution": "중부", "pair_id": "c1-90-100"},
+                           {"institution": "중부", "pair_id": "c1-80-200", "key": "c1_200"}])
+    (tmp_path / "data/api").mkdir(parents=True)
+    result = {"pairs": [{"institution": "중부", "pair_id": "c1-91-101"}], "skipped": [], "details": [], "api_calls": 1}
+    total = collector.save_results({"institutions": []}, tmp_path / "config/institutions.json", result, None, tmp_path)
+    pairs = json.loads((tmp_path / "config/auto_pairs.json").read_text(encoding="utf-8"))["pairs"]
+    assert total == 2 and [pair["pair_id"] for pair in pairs] == ["c1-91-101", "c1-80-200"]
+
+
+def test_all_pairs_keeps_several_notices_per_institution(tmp_path):
+    write_pairs(tmp_path, [{"institution": "중부", "pair_id": "c0099-1-2", "key": "c0099_2"},
+                           {"institution": "가스", "pair_id": "c2-3-4"}, {"institution": "가스", "pair_id": "c2-5-6"}],
+                demo=[{"institution": "중부", "pair_id": "komipo-old"}])
+    pairs = all_pairs(tmp_path)
+    assert [pair["pair_id"] for pair in pairs] == ["komipo-old", "c0099-1-2", "c2-5-6"]
+    assert [pair_key(pair) for pair in pairs] == ["komipo", "c0099_2", "c2"]
+
+
+def test_collect_pins_override_auto_rule_and_core_only_when_picked(monkeypatch):
     big = notice("2", "20260301", title="2026년 상반기 신입사원 채용", people=1800)
     small = notice("3", "20260807", title="2026년 하반기 신입사원 채용", people=600)
     last = notice("1", "20250805", title="2025년 하반기 신입사원 채용", people=700)
     monkeypatch.setattr(collector, "list_notices", lambda *args, **kwargs: [big, small, last])
     monkeypatch.setattr(collector, "save_detail", lambda client, sn, download: ({}, None))
-    institutions = [{"name": "철도", "category": "시장형", "pblntInstCd": "C9", "tier": "auto"}]
-    result = collector.collect(FakeClient({}, {}), institutions, today=date(2026, 11, 30), pins={"철도": "3"}, log=lambda *_: None)
+    quiet = {"today": date(2026, 11, 30), "log": lambda *_: None}
+    auto = [{"name": "철도", "category": "시장형", "pblntInstCd": "C9", "tier": "auto"}]
+    result = collector.collect(FakeClient({}, {}), auto, pins={"철도": "3"}, **quiet)
     assert result["pairs"][0]["curr_sn"] == "3" and result["pairs"][0]["prev_sn"] == "1"
+    core = [{"name": "한전", "category": "시장형", "pblntInstCd": "C2", "tier": "verified"}]
+    assert collector.collect(FakeClient({}, {}), core, **quiet)["pairs"] == []
+    assert collector.collect(FakeClient({}, {}), core, pins={"한전": "3"}, **quiet)["pairs"][0]["curr_sn"] == "3"
 
 
-def test_current_data_passes_update_data_check():
-    """⑤ 데이터 점검이 지금 30곳 데이터에서 오류 없이 도는지"""
-    names = list(load_pairs(ROOT))
-    assert len(names) == 30
-    assert [problem for problem in check_data(names, ROOT) if problem.startswith("오류")] == []
-
-
-def test_small_new_notice_is_marked_not_recommended(tmp_path):
-    """11-30 첫 실행: 철도 600명 공고 뒤의 관제분야 공고처럼 작은 공고는 '일부 분야'로 표시"""
-    (tmp_path / "data/api").mkdir(parents=True)
-    (tmp_path / "data/api/api_detail_100.json").write_text(
-        json.dumps({"result": [notice("100", "20260901", people=600)]}), encoding="utf-8")
-    client = FakeClient({"C1": [notice("200", "20261120", "20261204", people=30)]}, {"200": "공고문.pdf"})
-    result = check(client, [{"name": "철도", "pblntInstCd": "C1", "tier": "auto"}], {"철도": {"curr_sn": "100"}},
-                   today=date(2026, 11, 30), since=date(2026, 11, 21), root=tmp_path, log=lambda *_: None)
-    assert result["new"][0]["small"] and result["new"][0]["current_headcount"] == 600
-    text = render_markdown(result)
-    assert "반영 추천 0건" in text and "일부 분야 공고(지금 600명)라 건너뜀" in text and "반영을 추천할 공고는 없어요" in text and "댓글로" not in text
-
-
-def test_summary_for_pull_request(tmp_path):
-    """반영 요청서 본문: 판정(✅/⚠️/⛔), 기관별 공고·AI 추출 요약·근거 쪽"""
-    from tools.update_notices import write_summary
-
+def test_summary_text(tmp_path):
+    pair = next(pair for pair in all_pairs(ROOT) if pair["institution"] == "한국가스공사")
     path = tmp_path / "summary.md"
-    write_summary(path, ["한국가스공사"], ["한국철도공사: 일부 분야 공고라 건너뜀"], [], True, "189 passed", 0.12)
+    write_summary(path, [{"pair": pair, "action": "추가", "replaced_title": None}], ["중부: 건너뜀"], [], True, "ok", 0.12)
     text = path.read_text(encoding="utf-8")
-    assert text.startswith("## 새 공고 반영 요청") and "✅" in text and "$0.120" in text
-    assert "### 한국가스공사" in text and "| 자격증 가점 |" in text and "반영하지 않은 것" in text
-    write_summary(path, ["한국가스공사"], [], ["주의 · 한국가스공사: 지원 자격·가점 추출이 없음"], True, "", 0)
+    assert "✅" in text and "한국가스공사(추가)" in text and "### 한국가스공사 · 추가" in text and "| 자격증 가점 |" in text
+    write_summary(path, [], [], ["주의 · x"], True, "", 0)
     assert "⚠️" in path.read_text(encoding="utf-8")
-    write_summary(path, ["한국가스공사"], [], [], False, "1 failed", 0)
+    write_summary(path, [], [], [], False, "1 failed", 0)
     assert "⛔" in path.read_text(encoding="utf-8")
 
 
-def test_retire_old_removes_previous_report_and_core_demo_pair(tmp_path):
-    """새 공고로 바꾼 기관의 옛 리포트는 지우고(화면에 두 번 안 나오게), 핵심 3곳이면 demo_pairs에서도 뺀다"""
-    from tools.update_notices import retire_old
-
-    (tmp_path / "data/reports").mkdir(parents=True)
-    (tmp_path / "config").mkdir()
-    for name, pair_id in (("report_kepco.json", "kepco-old"), ("report_c0001.json", "c0001-1-2"), ("report_c0066.json", "c0066-a-b")):
-        institution = "한국동서발전" if "c0066" in name else "한국전력공사"
-        (tmp_path / "data/reports" / name).write_text(json.dumps({"institution": institution, "pair_id": pair_id}), encoding="utf-8")
-    (tmp_path / "config/demo_pairs.json").write_text(json.dumps({"pairs": [
-        {"institution": "한국전력공사"}, {"institution": "한국수력원자력"}]}), encoding="utf-8")
-    removed = retire_old(["한국전력공사"], {"한국전력공사": "c0001-1-2"}, tmp_path)
-    assert removed == ["report_kepco.json"]
-    assert sorted(path.name for path in (tmp_path / "data/reports").iterdir()) == ["report_c0001.json", "report_c0066.json"]
-    pairs = json.loads((tmp_path / "config/demo_pairs.json").read_text(encoding="utf-8"))["pairs"]
-    assert [pair["institution"] for pair in pairs] == ["한국수력원자력"]
-
-
-def test_all_pairs_prefers_new_auto_pair_over_core_demo_pair(tmp_path):
-    from tools.build_auto_reports import all_pairs
-
-    (tmp_path / "config").mkdir()
-    (tmp_path / "config/demo_pairs.json").write_text(json.dumps({"pairs": [
-        {"institution": "한국전력공사", "pair_id": "kepco-old"}]}), encoding="utf-8")
-    (tmp_path / "config/auto_pairs.json").write_text(json.dumps({"pairs": [
-        {"institution": "한국전력공사", "pair_id": "c0001-1-2"}, {"institution": "가스", "pair_id": "c2-3-4"}]}), encoding="utf-8")
-    assert [pair["pair_id"] for pair in all_pairs(tmp_path)] == ["c0001-1-2", "c2-3-4"]
-
-
-def test_collect_skips_core_unless_picked(monkeypatch):
-    big = notice("3", "20260807", people=600)
-    last = notice("1", "20250805", title="2025년 하반기 신입사원 채용", people=700)
-    monkeypatch.setattr(collector, "list_notices", lambda *args, **kwargs: [big, last])
-    monkeypatch.setattr(collector, "save_detail", lambda client, sn, download: ({}, None))
-    institutions = [{"name": "한전", "category": "시장형", "pblntInstCd": "C2", "tier": "verified"}]
-    quiet = {"today": date(2026, 11, 30), "log": lambda *_: None}
-    assert collector.collect(FakeClient({}, {}), institutions, **quiet)["pairs"] == []
-    assert collector.collect(FakeClient({}, {}), institutions, pins={"한전": "3"}, **quiet)["pairs"][0]["curr_sn"] == "3"
+def test_current_data_passes_update_data_check():
+    """⑤ 데이터 점검이 지금 사이트 데이터에서 오류 없이 도는지 (공고 짝마다 + 같은 공고 리포트 중복)"""
+    pair_ids = [pair["pair_id"] for pair in all_pairs(ROOT)]
+    assert len(pair_ids) >= 30
+    assert [problem for problem in check_data(pair_ids, ROOT) if problem.startswith("오류")] == []

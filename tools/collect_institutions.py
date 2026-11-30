@@ -367,23 +367,27 @@ def collect(client: ApiClient, institutions: list[dict], *, only: list[str] | No
 
 
 # ---------------------------------------------------------------- 실행
-def save_results(config: dict, config_path: Path, result: dict, only: list[str] | None = None, root: Path = ROOT) -> int:
+def save_results(config: dict, config_path: Path, result: dict, only: list[str] | None = None, root: Path = ROOT,
+                 merge_pairs: bool = True) -> int:
     """수집 결과 저장: 기관코드(명단), 짝 목록(config/auto_pairs.json, 기관별로 합침), 수집 기록. 누적 짝 수를 돌려준다.
-    11-30: tools/update_notices.py도 같은 저장을 쓰도록 main에서 떼어 냄"""
+    11-30: tools/update_notices.py도 같은 저장을 쓰도록 main에서 떼어 냄. merge_pairs=False면 짝 목록은 건드리지 않음
+    (새 공고 반영은 교체·추가를 직접 적는다)"""
     # 찾은 기관코드를 명단 파일에 저장 (다음 실행부터 다시 찾지 않음)
     config_path.write_text(json.dumps(config, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     pairs_path = root / "config/auto_pairs.json"
     old = json.loads(pairs_path.read_text(encoding="utf-8")) if pairs_path.exists() else {"pairs": []}
-    merged = {pair["institution"]: pair for pair in old.get("pairs", [])}
-    for row in result["skipped"]:
-        if not str(row.get("reason", "")).startswith("API 오류"):
-            merged.pop(row["institution"], None)  # 새 규칙으로 짝이 없으면 예전 짝도 버린다
-    merged.update({pair["institution"]: pair for pair in result["pairs"]})
-    pairs_path.write_text(
-        json.dumps({"schema_version": "1.0.0", "pairs": list(merged.values())}, ensure_ascii=False, indent=2) + "\n",
-        encoding="utf-8",
-    )
+    # 기관의 기본 공고(열쇠 없음)만 기관 이름으로 합친다. 새 공고 반영에서 '추가'한 공고(key 있음)는 그대로 둔다 (11-30)
+    added = [pair for pair in old.get("pairs", []) if pair.get("key")]
+    merged = {pair["institution"]: pair for pair in old.get("pairs", []) if not pair.get("key")}
+    if merge_pairs:
+        for row in result["skipped"]:
+            if not str(row.get("reason", "")).startswith("API 오류"):
+                merged.pop(row["institution"], None)  # 새 규칙으로 짝이 없으면 예전 짝도 버린다
+        merged.update({pair["institution"]: pair for pair in result["pairs"]})
+        pairs_path.write_text(
+            json.dumps({"schema_version": "1.0.0", "pairs": list(merged.values()) + added}, ensure_ascii=False, indent=2)
+            + "\n", encoding="utf-8")
     log_path = root / "data/api/collect_log.json"
     log_path.parent.mkdir(parents=True, exist_ok=True)
     logged = dict(result)
@@ -395,7 +399,7 @@ def save_results(config: dict, config_path: Path, result: dict, only: list[str] 
             logged[key] = kept + list(result.get(key) or [])
     log_path.write_text(json.dumps({"collected_at": date.today().isoformat(), **logged}, ensure_ascii=False, indent=2) + "\n",
                         encoding="utf-8")
-    return len(merged)
+    return len(merged) + len(added)
 
 
 def main(argv: list[str] | None = None) -> None:

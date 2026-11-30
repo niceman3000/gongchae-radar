@@ -50,11 +50,13 @@ def test_target_filter(item, expected):
     assert is_target(item) is expected
 
 
-def test_all_30_reports_pass_schema_and_have_requirements():
+def test_all_30_institutions_pass_schema_and_have_requirements():
+    """지금 사이트 데이터: 30개 기관 (11-30부터 한 기관에 공고 여러 개 가능 → 리포트는 30개 이상)"""
     repository = ReportRepository(DEFAULT_REPORT_DIR)  # 지금 사이트 데이터 (보관본 아님)
     reports = repository.list_reports()
     assert not repository.errors, repository.errors
-    assert len(reports) == 30
+    assert len({report["institution"] for report in reports}) == 30 and len(reports) >= 30
+    assert len({report["pair_id"] for report in reports}) == len(reports)  # 같은 공고가 두 번 나오지 않음
     empty = [report["institution"] for report in reports
              if not (report.get("requirements") or {}).get("certificates") and not (report.get("requirements") or {}).get("majors")]
     assert empty == []  # 11-20부터 그림 공고 7곳도 지원 자격 있음

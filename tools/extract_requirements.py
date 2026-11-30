@@ -41,7 +41,7 @@ from src.ai_pipeline import AiPipelineError  # noqa: E402
 from src.evidence import check_evidence  # noqa: E402
 from src.model_client import AnthropicClient, ModelClientError  # noqa: E402
 from src.report_builder import TRACK_PATTERNS, load_api_item, unit_track  # noqa: E402
-from tools.build_auto_reports import _bundle_text, all_pairs  # noqa: E402
+from tools.build_auto_reports import _bundle_text, all_pairs, pair_key  # noqa: E402
 
 OUT_DIR = ROOT / "evaluation" / "ai_extracted"
 RAW_DIR = OUT_DIR / "raw"
@@ -344,7 +344,7 @@ def main(argv: list[str] | None = None) -> None:
     for pair in pairs:
         if args.only and pair["institution"] not in args.only:
             continue
-        prefix = str(pair["pair_id"]).split("-", 1)[0]
+        prefix = pair_key(pair)
         name = pair["institution"]
         out = OUT_DIR / f"{prefix}_requirements.json"
         if out.exists() and not args.force and not args.from_raw:
