@@ -187,15 +187,17 @@ def render_markdown(result: dict) -> str:
                          f"{row['start']} ~ {row['end']} | {row['status']} | {kind} | {cost} |")
         names = " ".join(dict.fromkeys(row["institution"] for row in updatable))
         if not updatable:
-            lines += ["", "반영을 추천할 공고는 없어요 (핵심 3곳이거나 일부 분야만 뽑는 작은 공고)."]
-            names = "기관이름"
-        lines += ["", "## 반영하려면", "",
-                  "**GitHub에서 (추천)**: Actions → '새 공고 반영' → Run workflow → 기관 칸에 "
-                  f"`{names}` 입력 → 만들어진 Pull request를 읽어 보고 Merge", "",
-                  "**PC에서**:", "",
-                  "```", ".\\.venv\\Scripts\\python.exe tools\\check_new_notices.py",
-                  f".\\.venv\\Scripts\\python.exe tools\\update_notices.py --run --only {names}", "```", "",
-                  "반영할 기관만 고르세요. 비용은 추정이고, 실제 사용액은 반영 요청서에 적혀요."]
+            lines += ["", "반영을 추천할 공고는 없어요 (핵심 3곳이거나 일부 분야만 뽑는 작은 공고). 할 일 없음."]
+        else:
+            lines += ["", "## 반영하려면", "",
+                      "위 공고와 예상 비용을 보고 괜찮으면 **이 이슈에 댓글로 `반영`이라고 쓰세요.** "
+                      "GitHub이 반영 추천 공고 전부를 처리하고, 점검·테스트를 통과하면 바로 사이트에 올려요 (10분쯤). "
+                      "점검에서 문제가 나오면 사이트는 그대로 두고 확인 요청을 댓글로 남겨요.", "",
+                      f"몇 곳만 하려면: Actions → '새 공고 반영' → Run workflow → 기관 칸에 `{names}` 중 고른 이름", "",
+                      "<details><summary>PC에서 하려면</summary>", "", "```",
+                      ".\\.venv\\Scripts\\python.exe tools\\check_new_notices.py",
+                      f".\\.venv\\Scripts\\python.exe tools\\update_notices.py --run --only {names}", "```",
+                      "</details>"]
     if result["errors"]:
         lines += ["", "## 확인하지 못한 기관", ""] + [f"- {row['institution']}: {row['reason']}" for row in result["errors"]]
     return "\n".join(lines) + "\n"

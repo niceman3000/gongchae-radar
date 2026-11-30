@@ -83,10 +83,10 @@ python -m venv .venv
 
 | 단계 | 누가 | 비용 |
 |---|---|---|
-| ① 새 공고 찾기: 기관마다 지금 화면 공고보다 새 신입 공채가 있는지 | GitHub Actions가 매일 07:23 (이슈 '새 공고 알림') | 무료 |
-| ② 반영할 공고 고르기 | 사람 | - |
-| ③ 수집 → 글자 옮기기(그림 공고만) → 작년 대비 비교 → 자격·가점 추출 → 데이터 점검 → 테스트 → **반영 요청서(Pull request)** | GitHub Actions '새 공고 반영' (기관 이름 적고 Run workflow) | 공고 1곳 약 $0.1~0.3, 상한(기본 $3) |
-| ④ 요청서를 읽고 Merge (사이트 반영) 또는 Close | 사람 | - |
+| ① 새 공고 찾기 → 이슈 '새 공고 알림'에 공고·인원·접수 기간·예상 비용 표 | GitHub Actions, 매일 07:23 | 무료 |
+| ② 표를 보고 괜찮으면 이슈에 댓글 `반영` (버튼 한 번) | 사람 | - |
+| ③ 수집 → 글자 옮기기(그림 공고만) → 작년 대비 비교 → AI 자격·가점 추출 → 데이터 점검 → 테스트 | GitHub Actions '새 공고 반영' | 공고 1곳 약 $0.1~0.3, 상한 $3 |
+| ④ 모두 통과면 바로 사이트 반영, 주의·오류면 사이트는 그대로 두고 확인 요청(Pull request) | 자동 | - |
 
 GitHub 설정: Settings → Secrets and variables → Actions에 `JOB_API_KEY`, `ANTHROPIC_API_KEY`, Settings → Actions → General에서 'Allow GitHub Actions to create and approve pull requests' 체크.
 

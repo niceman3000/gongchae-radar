@@ -73,7 +73,7 @@ def test_check_lists_new_notices_marks_core_and_writes_no_files(tmp_path):
     assert rows["가스"]["estimated_cost_usd"] == 0.20
     assert rows["한전"]["core"] and rows["한전"]["estimated_cost_usd"] is None
     text = render_markdown(result)
-    assert "새 공고 2건 (반영 추천 1건" in text and "핵심 3곳: 알림만" in text and "--only 가스" in text
+    assert "새 공고 2건 (반영 추천 1건" in text and "핵심 3곳: 알림만" in text and "--only 가스" in text and "댓글로 `반영`" in text
     assert sorted(path.name for path in (tmp_path / "data/api").iterdir()) == ["api_detail_100.json"]
 
 
@@ -132,7 +132,7 @@ def test_small_new_notice_is_marked_not_recommended(tmp_path):
                    today=date(2026, 11, 30), since=date(2026, 11, 21), root=tmp_path, log=lambda *_: None)
     assert result["new"][0]["small"] and result["new"][0]["current_headcount"] == 600
     text = render_markdown(result)
-    assert "반영 추천 0건" in text and "일부 분야 공고(지금 600명)라 건너뜀" in text and "반영을 추천할 공고는 없어요" in text
+    assert "반영 추천 0건" in text and "일부 분야 공고(지금 600명)라 건너뜀" in text and "반영을 추천할 공고는 없어요" in text and "댓글로" not in text
 
 
 def test_summary_for_pull_request(tmp_path):
