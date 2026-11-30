@@ -1,0 +1,850 @@
+{
+  "schema_version": "1.0.0",
+  "pair_id": "c0268-292523-305302",
+  "pair_name": "한국철도공사 · 2026년 하반기 한국철도공사 신입사원(관제분야) 채용 공고\t",
+  "institution": "한국철도공사",
+  "checked_at": "2026-11-30",
+  "prev": {
+    "sn": "292523",
+    "title": "2025년 하반기 한국철도공사 신입사원(토목·전기통신) 채용 공고",
+    "period": {
+      "start": "20251103",
+      "end": "20251117"
+    },
+    "pdf_path": "data/pdf/292523.pdf",
+    "source_url": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3003822"
+  },
+  "curr": {
+    "sn": "305302",
+    "title": "2026년 하반기 한국철도공사 신입사원(관제분야) 채용 공고\t",
+    "period": {
+      "start": "20260923",
+      "end": "20261007"
+    },
+    "pdf_path": "data/pdf/305302.pdf",
+    "source_url": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3077020"
+  },
+  "tracks": [
+    "전체"
+  ],
+  "changes": [
+    {
+      "id": "stage1-001",
+      "importance": 1,
+      "category": "인원",
+      "title": "채용인원: 199 → 55",
+      "change_type": "number",
+      "prev_value": 199,
+      "curr_value": 55,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-009",
+      "importance": 1,
+      "category": "전형",
+      "title": "전형방법: - 실기시험이 있는 채용분야 : 필기50%, 실기25%, 면접25% 반영하여 최종합격자 선정 → ○ 3차(면접시험) : 필기 50%, 면접 50%를 반영하여 최종합격자 선정",
+      "change_type": "number",
+      "prev_value": "- 실기시험이 있는 채용분야 : 필기50%, 실기25%, 면접25% 반영하여 최종합격자 선정",
+      "curr_value": "○ 3차(면접시험) : 필기 50%, 면접 50%를 반영하여 최종합격자 선정",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-019",
+      "importance": 1,
+      "category": "가점",
+      "title": "우대사항: ○ 한국철도공사 체험형 인턴을 수료한 자 : 2~3점(필기) → ○ 한국철도공사 체험형인턴 수료자 : 2점 또는 3점(필기)",
+      "change_type": "number",
+      "prev_value": "○ 한국철도공사 체험형 인턴을 수료한 자 : 2~3점(필기)",
+      "curr_value": "○ 한국철도공사 체험형인턴 수료자 : 2점 또는 3점(필기)",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-002",
+      "importance": 2,
+      "category": "지역",
+      "title": "근무지역 목록 변경",
+      "change_type": "list",
+      "prev_value": [
+        "부산",
+        "대구",
+        "인천",
+        "광주",
+        "울산",
+        "세종",
+        "경기",
+        "강원",
+        "충남",
+        "전북",
+        "전남",
+        "경북",
+        "경남"
+      ],
+      "curr_value": [],
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-003",
+      "importance": 2,
+      "category": "직무분야(NCS)",
+      "title": "직무분야(NCS) 목록 변경",
+      "change_type": "list",
+      "prev_value": [
+        "건설",
+        "전기.전자",
+        "정보통신"
+      ],
+      "curr_value": [
+        "경영.회계.사무",
+        "운전.운송"
+      ],
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-004",
+      "importance": 2,
+      "category": "학력조건",
+      "title": "학력조건 목록 변경",
+      "change_type": "list",
+      "prev_value": [
+        "고졸"
+      ],
+      "curr_value": [],
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-005",
+      "importance": 2,
+      "category": "모집단위",
+      "title": "모집단위 목록 변경",
+      "change_type": "list",
+      "prev_value": [
+        "전기통신(고졸 제한경쟁채용)",
+        "전기통신(공개경쟁채용)",
+        "토목(고졸 제한경쟁채용)",
+        "토목(공개경쟁채용)"
+      ],
+      "curr_value": [
+        "사무영업(자격증제한경쟁채용)"
+      ],
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-006",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법: ○ 1차(서류검증) : 입사지원서(적ㆍ부) → ○ 1차(서류전형) : 입사지원서(적ㆍ부)",
+      "change_type": "text",
+      "prev_value": "○ 1차(서류검증) : 입사지원서(적ㆍ부)",
+      "curr_value": "○ 1차(서류전형) : 입사지원서(적ㆍ부)",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-007",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 삭제: - 단, 고졸 제한경쟁채용 분야는 직업기초능력평가(50문항), 철도법령(10문항)",
+      "change_type": "removed",
+      "prev_value": "- 단, 고졸 제한경쟁채용 분야는 직업기초능력평가(50문항), 철도법령(10문항)",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-008",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 삭제: ○ 3차(실기시험 및 면접시험)",
+      "change_type": "removed",
+      "prev_value": "○ 3차(실기시험 및 면접시험)",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-010",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 삭제: - 실기시험이 없는 채용분야 : 필기 50%, 면접 50%를 반영하여 최종합격자 선정",
+      "change_type": "removed",
+      "prev_value": "- 실기시험이 없는 채용분야 : 필기 50%, 면접 50%를 반영하여 최종합격자 선정",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-011",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격: ＊다만, 2008.1.1. 이후 출생자 또는 1965.12.31. 이전 출생자는 지원 불가 → ＊다만, 1966.12.31. 이전 출생자는 지원 불가",
+      "change_type": "text",
+      "prev_value": "＊다만, 2008.1.1. 이후 출생자 또는 1965.12.31. 이전 출생자는 지원 불가",
+      "curr_value": "＊다만, 1966.12.31. 이전 출생자는 지원 불가",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-012",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격: (2) 병역 : 남성의 경우 군필 또는 면제자에 한함(고졸제한경쟁채용 남성 입사지원자의 경우 병역사항 제한 없음) → (2) 병역 : 남성의 경우 군필 또는 면제자에 한함",
+      "change_type": "text",
+      "prev_value": "(2) 병역 : 남성의 경우 군필 또는 면제자에 한함(고졸제한경쟁채용 남성 입사지원자의 경우 병역사항 제한 없음)",
+      "curr_value": "(2) 병역 : 남성의 경우 군필 또는 면제자에 한함",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-014",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: ○ 고졸 제한경쟁채용 자격요건 : 최종학력이 ‘고등학교 졸업’인 자(’25년 졸업자 및 ’26년 졸업예정자), 선발예정 직무와 관련된 학과가 설치된 특성화·마이스터 고등학교 또는 실업과정이 설치된 종합고등학교의 학교장이 추천 기준에 맞게 추천한 자",
+      "change_type": "removed",
+      "prev_value": "○ 고졸 제한경쟁채용 자격요건 : 최종학력이 ‘고등학교 졸업’인 자(’25년 졸업자 및 ’26년 졸업예정자), 선발예정 직무와 관련된 학과가 설치된 특성화·마이스터 고등학교 또는 실업과정이 설치된 종합고등학교의 학교장이 추천 기준에 맞게 추천한 자",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-015",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: ○ 자격요건 : 철도교통관제자격증명 자격 소지자",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "○ 자격요건 : 철도교통관제자격증명 자격 소지자",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-016",
+      "importance": 2,
+      "category": "가점",
+      "title": "우대사항: ○ 「국가유공자등 예우 및 지원에 관한 법률」 등 보훈관계법률에 따른 취업지원대상자로서 증명서 발급이 가능한 자 : 5점 또는 10점(필기, 실기, 면접) → ○ 「국가유공자등 예우 및 지원에 관한 법률」 등 보훈 관계 법률에 따른 취업지원대상자로서 증명서 발급이 가능한 자 : 5점 또는 10점(필기, 면접)",
+      "change_type": "text",
+      "prev_value": "○ 「국가유공자등 예우 및 지원에 관한 법률」 등 보훈관계법률에 따른 취업지원대상자로서 증명서 발급이 가능한 자 : 5점 또는 10점(필기, 실기, 면접)",
+      "curr_value": "○ 「국가유공자등 예우 및 지원에 관한 법률」 등 보훈 관계 법률에 따른 취업지원대상자로서 증명서 발급이 가능한 자 : 5점 또는 10점(필기, 면접)",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-017",
+      "importance": 2,
+      "category": "가점",
+      "title": "우대사항: ○ 「장애인고용촉진 및 직업재활법」,「장애인고용촉진 및 직업재활법 시행령」에서 정한 장애인으로서 증명서 발급이 가능한 자 : 5점(필기, 실기, 면접) → ○ 「장애인고용촉진 및 직업재활법」, 「장애인고용촉진 및 직업재활법 시행령」에서 정한 장애인으로서 증명서 발급이 가능한 자 : 5점(필기, 면접)",
+      "change_type": "text",
+      "prev_value": "○ 「장애인고용촉진 및 직업재활법」,「장애인고용촉진 및 직업재활법 시행령」에서 정한 장애인으로서 증명서 발급이 가능한 자 : 5점(필기, 실기, 면접)",
+      "curr_value": "○ 「장애인고용촉진 및 직업재활법」, 「장애인고용촉진 및 직업재활법 시행령」에서 정한 장애인으로서 증명서 발급이 가능한 자 : 5점(필기, 면접)",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-018",
+      "importance": 2,
+      "category": "가점",
+      "title": "우대사항 삭제: ○ 공통직무·안전·직렬별 직무의 기능사 이상 자격증 소지자, 공통직무 1개, 안전 1개, 직렬별 직무 2개 중 총 3개까지 인정 *한국철도공사 규정 「채용 시행세칙 별표5」에 따름 : 1~12점(필기)",
+      "change_type": "removed",
+      "prev_value": "○ 공통직무·안전·직렬별 직무의 기능사 이상 자격증 소지자, 공통직무 1개, 안전 1개, 직렬별 직무 2개 중 총 3개까지 인정 *한국철도공사 규정 「채용 시행세칙 별표5」에 따름 : 1~12점(필기)",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-020",
+      "importance": 2,
+      "category": "가점",
+      "title": "우대사항 추가: * 다문화가족의 국적이 명확히 확인 가능하여야 함",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "* 다문화가족의 국적이 명확히 확인 가능하여야 함",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-021",
+      "importance": 2,
+      "category": "가점",
+      "title": "우대사항 추가: ○ 공통직무, 안전, 직렬별 직무의 기능사 이상 자격증 소지자 : 최대 12점(필기)",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "○ 공통직무, 안전, 직렬별 직무의 기능사 이상 자격증 소지자 : 최대 12점(필기)",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-022",
+      "importance": 2,
+      "category": "가점",
+      "title": "우대사항 추가: ○ 철도 직무 관련 기능사 이상 자격증 소지자 : 최대 8점(필기)",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "○ 철도 직무 관련 기능사 이상 자격증 소지자 : 최대 8점(필기)",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-013",
+      "importance": 3,
+      "category": "자격",
+      "title": "응시자격: ＊다만, 전역일이 최종합격자 발표일(2025.12.19.) 이전이며, 각 시험일에 참석 가능한 경우 지원 가능 → ＊다만, 전역일이 최종합격자 발표일(2026.12.7.) 이전이며, 각 시험일에 참석 가능한 경우 지원 가능",
+      "change_type": "date",
+      "prev_value": "＊다만, 전역일이 최종합격자 발표일(2025.12.19.) 이전이며, 각 시험일에 참석 가능한 경우 지원 가능",
+      "curr_value": "＊다만, 전역일이 최종합격자 발표일(2026.12.7.) 이전이며, 각 시험일에 참석 가능한 경우 지원 가능",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    }
+  ],
+  "change_groups": [
+    {
+      "id": "group-stage1-008",
+      "category": "전형",
+      "member_ids": [
+        "stage1-009",
+        "stage1-008",
+        "stage1-010"
+      ],
+      "shared_terms": [
+        "면접시험",
+        "실기시험이",
+        "채용분야"
+      ]
+    },
+    {
+      "id": "group-stage1-014",
+      "category": "자격",
+      "member_ids": [
+        "stage1-014",
+        "stage1-015"
+      ],
+      "shared_terms": [
+        "자격요건"
+      ]
+    },
+    {
+      "id": "group-stage1-018",
+      "category": "가점",
+      "member_ids": [
+        "stage1-018",
+        "stage1-021",
+        "stage1-022"
+      ],
+      "shared_terms": [
+        "공통직무",
+        "기능사",
+        "소지자",
+        "자격증",
+        "직렬별",
+        "안전"
+      ]
+    }
+  ],
+  "notice_info": {
+    "period": {
+      "start": "2026.09.23",
+      "end": "2026.10.07"
+    },
+    "rules": [
+      {
+        "topic": "병역",
+        "text": "＊다만, 전역일이 최종합격자 발표일(2026.12.7.) 이전이며, 각 시험일에 참석 가능한 경우 지원 가능"
+      }
+    ],
+    "submissions": [],
+    "benefits": [
+      {
+        "section": "",
+        "name": "「국가유공자등 예우 및 지원에 관한 법률」 등 보훈 관계 법률에 따른 취업지원대상자로서 증명서 발급이 가능한 자 : 5점 또는 10점(필기, 면접)",
+        "benefit": null,
+        "notes": [],
+        "change": "new",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "「장애인고용촉진 및 직업재활법」, 「장애인고용촉진 및 직업재활법 시행령」에서 정한 장애인으로서 증명서 발급이 가능한 자 : 5점(필기, 면접)",
+        "benefit": null,
+        "notes": [],
+        "change": "new",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "「국민기초생활 보장법」 제2조에 의거 본인이 국민기초생활 수급대상자로서 증명서 발급이 가능한 자 : 3점(필기)",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "「북한이탈주민의 보호 및 정착지원에 관한 법률」 제2조의 북한이탈주민으로서 북한이탈주민등록확인서 발급이 가능한 자 : 3점(필기)",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "「다문화가족지원법」 제2조의 다문화 가족으로서 증명서 발급이 가능한 자 : 3점(필기)",
+        "benefit": null,
+        "notes": [
+          "다문화가족의 국적이 명확히 확인 가능하여야 함"
+        ],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "「아동복지법」 제16조 및 제16조의 3에 따라 보호조치가 종료되거나 해당 시설에서 퇴소한자로서 보호종료확인서 발급이 가능한 자. 단, 「청년고용촉진 특별법 시행령」에 따른 청년에 한해 적용 : 3점(필기)",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "공통직무, 안전, 직렬별 직무의 기능사 이상 자격증 소지자 : 최대 12점(필기)",
+        "benefit": null,
+        "notes": [],
+        "change": "new",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "철도 직무 관련 기능사 이상 자격증 소지자",
+        "benefit": "최대 8점(필기)",
+        "notes": [],
+        "change": "new",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "한국철도공사 체험형인턴 수료자",
+        "benefit": "2점 또는 3점(필기)",
+        "notes": [],
+        "change": "new",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "세부 사항은 첨부파일 공고문을 참조",
+        "benefit": null,
+        "notes": [],
+        "change": "new",
+        "prev_benefit": null
+      }
+    ]
+  },
+  "units": [],
+  "competition": {
+    "published": false,
+    "prev": null,
+    "curr": null,
+    "note": "기관 미공시",
+    "checked_at": null
+  },
+  "requirements": {
+    "tracks": [
+      "사무"
+    ],
+    "regions": [
+      "대전",
+      "서울",
+      "충북"
+    ],
+    "certificates": [
+      {
+        "name": "철도교통관제자격증명 소지자만 지원 가능",
+        "kind": "required",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305302",
+            "page": 2,
+            "quote": "자격사항 철도교통관제자격증명 자격 소지자",
+            "verified": true
+          }
+        ],
+        "track": "사무",
+        "match": {
+          "names": [
+            "철도교통관제자격증명"
+          ]
+        }
+      },
+      {
+        "name": "일반 자격증 가점: 기술사·기능장 5.5점",
+        "kind": "bonus",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305302",
+            "page": 9,
+            "quote": "기술사 및 기능장 기사 산업기사 기능사",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "305302",
+            "page": 9,
+            "quote": "5.5점 4.0점 2.5점 1.0점",
+            "verified": true
+          }
+        ],
+        "track": "사무",
+        "points": 5.5,
+        "unit": "점",
+        "match": {
+          "grades": [
+            "기술사",
+            "기능장"
+          ]
+        }
+      },
+      {
+        "name": "일반 자격증 가점: 기사 4.0점",
+        "kind": "bonus",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305302",
+            "page": 9,
+            "quote": "5.5점 4.0점 2.5점 1.0점",
+            "verified": true
+          }
+        ],
+        "track": "사무",
+        "points": 4,
+        "unit": "점",
+        "match": {
+          "grades": [
+            "기사"
+          ]
+        }
+      },
+      {
+        "name": "일반 자격증 가점: 산업기사 2.5점",
+        "kind": "bonus",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305302",
+            "page": 9,
+            "quote": "5.5점 4.0점 2.5점 1.0점",
+            "verified": true
+          }
+        ],
+        "track": "사무",
+        "points": 2.5,
+        "unit": "점",
+        "match": {
+          "grades": [
+            "산업기사"
+          ]
+        }
+      },
+      {
+        "name": "일반 자격증 가점: 기능사 1.0점",
+        "kind": "bonus",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305302",
+            "page": 9,
+            "quote": "5.5점 4.0점 2.5점 1.0점",
+            "verified": true
+          }
+        ],
+        "track": "사무",
+        "points": 1,
+        "unit": "점",
+        "match": {
+          "grades": [
+            "기능사"
+          ]
+        }
+      },
+      {
+        "name": "일반 자격증 가점 인정 종목(공통직무·안전·직렬별 직무)",
+        "kind": "bonus",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305302",
+            "page": 9,
+            "quote": "2. 일반 자격증은 공통직무 1개, 안전 1개, 직렬별 직무 2개 중 3개까지 조합, 최대 12점 인정",
+            "verified": true
+          }
+        ],
+        "track": "사무",
+        "points": 0,
+        "unit": "점",
+        "match": {
+          "names": [
+            "정보처리기사",
+            "정보처리산업기사",
+            "컴퓨터활용능력 1급",
+            "컴퓨터활용능력 2급",
+            "전산회계운용사1급",
+            "전산세무 1급",
+            "물류관리사",
+            "산업안전기사",
+            "산업안전산업기사",
+            "공인노무사",
+            "공인중개사",
+            "한국사능력검정시험 1,2급",
+            "한국사능력검정시험 3급"
+          ]
+        }
+      },
+      {
+        "name": "철도 직무 자격증 가점(한 등급 상향 적용): 철도교통관제사·철도교통안전관리자·철도운송산업기사 등",
+        "kind": "bonus",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305302",
+            "page": 12,
+            "quote": "5. 가산점 인정 대상 철도 직무 자격증(한 등급 상향 적용됨)",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "305302",
+            "page": 9,
+            "quote": "3. 철도 직무 자격증은 공통 2개, 직렬별 직무 2개 중 2개까지 조합, 최대 8점 인정",
+            "verified": true
+          }
+        ],
+        "track": "사무",
+        "points": 0,
+        "unit": "점",
+        "match": {
+          "names": [
+            "철도교통관제사",
+            "국제철도안전전문가(CSS/CSSD)",
+            "철도교통안전관리자",
+            "디젤차량운전면허",
+            "제1종전기차량운전면허",
+            "제2종전기차량운전면허",
+            "철도운송산업기사",
+            "소방설비기사",
+            "소방설비산업기사",
+            "승강기기사",
+            "승강기산업기사",
+            "승강기기능사",
+            "공조냉동기계기사",
+            "공조냉동기계산업기사",
+            "공조냉동기계기능사",
+            "소방시설관리사"
+          ]
+        }
+      }
+    ],
+    "majors": [
+      {
+        "name": "학력·전공 제한 없음",
+        "kind": "accepted",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305302",
+            "page": 2,
+            "quote": "학력·전공·성별 제한없음",
+            "verified": true
+          }
+        ],
+        "track": "사무",
+        "unrestricted": true
+      }
+    ],
+    "manual_review_conditions": [],
+    "units": [
+      {
+        "name": "사무영업(자격증제한경쟁채용)\t",
+        "track": "사무",
+        "tracks": [
+          "사무"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      }
+    ],
+    "common_checks": [
+      {
+        "text": "군필자 또는 면제자만 지원 가능(전역일이 2026.12.7. 이전이고 각 전형에 참석 가능한 군복무자는 지원 가능)",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305302",
+            "page": 2,
+            "quote": "군필자/면제자에 한함",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "연령 제한 없음(1966.12.31. 이전 출생자는 불가)",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305302",
+            "page": 2,
+            "quote": "연령 제한없음(1966.12.31.이전 출생자는 불가)",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "철도 현장 업무수행이 가능한 자, 공사 채용 결격사유에 해당하지 않는 자",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305302",
+            "page": 2,
+            "quote": "철도 현장 업무수행이 가능한 자, 공사 채용 결격사유 미해당 자, 최종합격자",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "region_note": null,
+    "bonus_rule": {
+      "text": "일반 자격증은 공통직무 1개·안전 1개·직렬별 직무 2개 중 최대 3개까지 인정(최대 12점), 철도 직무 자격증은 공통 2개·직렬별 직무 2개 중 최대 2개까지 인정(최대 8점). 지원자격 해당 자격증은 가산 제외, 동일 종별은 가장 높은 1개만 인정",
+      "evidence": [
+        {
+          "side": "curr",
+          "notice_sn": "305302",
+          "page": 9,
+          "quote": "2. 일반 자격증은 공통직무 1개, 안전 1개, 직렬별 직무 2개 중 3개까지 조합, 최대 12점 인정",
+          "verified": true
+        },
+        {
+          "side": "curr",
+          "notice_sn": "305302",
+          "page": 9,
+          "quote": "3. 철도 직무 자격증은 공통 2개, 직렬별 직무 2개 중 2개까지 조합, 최대 8점 인정",
+          "verified": true
+        },
+        {
+          "side": "curr",
+          "notice_sn": "305302",
+          "page": 3,
+          "quote": "□ 지원자격에 해당하는 자격증은 우대가산 자격증에 포함되지 않으며, 동일 종별의 자격증",
+          "verified": true
+        }
+      ]
+    },
+    "reviewed": {
+      "reviewed_at": "2026-11-30",
+      "reviewer": "AI 자동 추출(claude-sonnet-5-5), 인용 원문 대조 통과분만 · 사람 확인 전",
+      "scope": "사무영업 관제(자격증제한경쟁채용)"
+    }
+  },
+  "tier": "auto",
+  "category": "준시장형"
+}

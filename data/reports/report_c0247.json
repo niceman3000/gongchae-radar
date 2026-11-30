@@ -1,0 +1,529 @@
+{
+  "schema_version": "1.0.0",
+  "pair_id": "c0247-290956-305239",
+  "pair_name": "한국전력공사 · 2026년도 하반기 보훈 채용공고",
+  "institution": "한국전력공사",
+  "checked_at": "2026-11-30",
+  "prev": {
+    "sn": "290956",
+    "title": "2025년 하반기 보훈 채용공고",
+    "period": {
+      "start": "20250917",
+      "end": "20251001"
+    },
+    "pdf_path": "data/pdf/290956.pdf",
+    "source_url": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=2989304"
+  },
+  "curr": {
+    "sn": "305239",
+    "title": "2026년도 하반기 보훈 채용공고",
+    "period": {
+      "start": "20260922",
+      "end": "20261006"
+    },
+    "pdf_path": "data/pdf/305239.pdf",
+    "source_url": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3076628"
+  },
+  "tracks": [
+    "전체"
+  ],
+  "changes": [
+    {
+      "id": "stage1-001",
+      "importance": 1,
+      "category": "인원",
+      "title": "채용인원: 12 → 20",
+      "change_type": "number",
+      "prev_value": 12,
+      "curr_value": 20,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-002",
+      "importance": 2,
+      "category": "모집단위",
+      "title": "모집단위 목록 변경",
+      "change_type": "list",
+      "prev_value": [
+        "사무"
+      ],
+      "curr_value": [
+        "사무(대전세종충남)",
+        "사무(전국권일반)"
+      ],
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-004",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격: (단, TOEIC, TOEIC-S, OPIc, TEPS, TEPS-S, JPT, HSK는 통합채용포털에 등록된 어학성적에 한하여 유효기간을 시험의 실시연도 +5년까지 인정) → (단, TOEIC, TOEIC-S, OPIc, TEPS, TEPS-S, JPT, HSK는 국가공무원 채용시스템에 등록된 어학성적에 한하여 유효기간을 시험의 실시연도 +5년까지 인정)",
+      "change_type": "text",
+      "prev_value": "(단, TOEIC, TOEIC-S, OPIc, TEPS, TEPS-S, JPT, HSK는 통합채용포털에 등록된 어학성적에 한하여 유효기간을 시험의 실시연도 +5년까지 인정)",
+      "curr_value": "(단, TOEIC, TOEIC-S, OPIc, TEPS, TEPS-S, JPT, HSK는 국가공무원 채용시스템에 등록된 어학성적에 한하여 유효기간을 시험의 실시연도 +5년까지 인정)",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-005",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: ○ 전국권(이전지역인재) 지원 시 광주광역시, 전라남도 소재 학교 졸업(예정)·중퇴·재학·휴학중인 자만 지원 가능",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "○ 전국권(이전지역인재) 지원 시 광주광역시, 전라남도 소재 학교 졸업(예정)·중퇴·재학·휴학중인 자만 지원 가능",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-006",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: * 대학까지의 최종학력 기준, 대학원 이상 제외",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "* 대학까지의 최종학력 기준, 대학원 이상 제외",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-003",
+      "importance": 3,
+      "category": "자격",
+      "title": "응시자격: ○ 유효성적 : '23.11.8부터 응시하고 접수 마감일까지 발표한 국내 정기시험 성적만 인정 → ○ 유효성적 : '24.11.18부터 응시하고 접수 마감일까지 발표한 국내 정기시험 성적만 인정",
+      "change_type": "date",
+      "prev_value": "○ 유효성적 : '23.11.8부터 응시하고 접수 마감일까지 발표한 국내 정기시험 성적만 인정",
+      "curr_value": "○ 유효성적 : '24.11.18부터 응시하고 접수 마감일까지 발표한 국내 정기시험 성적만 인정",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    }
+  ],
+  "change_groups": [],
+  "notice_info": {
+    "period": {
+      "start": "2026.09.22",
+      "end": "2026.10.06"
+    },
+    "rules": [
+      {
+        "topic": "어학성적",
+        "text": "유효성적 : '24.11.18부터 응시하고 접수 마감일까지 발표한 국내 정기시험 성적만 인정"
+      },
+      {
+        "topic": "어학성적",
+        "text": "(단, TOEIC, TOEIC-S, OPIc, TEPS, TEPS-S, JPT, HSK는 국가공무원 채용시스템에 등록된 어학성적에 한하여 유효기간을 시험의 실시연도 +5년까지 인정)"
+      },
+      {
+        "topic": "연령",
+        "text": "연령 : 제한없음(단, 공사 정년에 도달한 자는 지원불가)"
+      },
+      {
+        "topic": "재직",
+        "text": "지원서 접수 마감일 현재 한전 4직급 직원으로 재직 중이지 않은 자"
+      }
+    ],
+    "submissions": [],
+    "benefits": [
+      {
+        "section": "",
+        "name": "취업지원대상자(국가유공자 등)",
+        "benefit": "평가항목별 5~10% 가점",
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "장애인",
+        "benefit": "동점자 처리 시 우대",
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      }
+    ]
+  },
+  "units": [],
+  "competition": {
+    "published": false,
+    "prev": null,
+    "curr": null,
+    "note": "기관 미공시",
+    "checked_at": null
+  },
+  "requirements": {
+    "tracks": [
+      "사무",
+      "전기",
+      "ICT"
+    ],
+    "regions": [
+      "강원",
+      "경기",
+      "경남",
+      "경북",
+      "대구",
+      "대전",
+      "부산",
+      "서울",
+      "세종",
+      "울산",
+      "인천",
+      "전남광주",
+      "전북",
+      "제주",
+      "충남",
+      "충북"
+    ],
+    "certificates": [
+      {
+        "name": "전공자가 아니어도 전기 분야 산업기사 이상 자격증이 있으면 지원 가능",
+        "kind": "accepted",
+        "applicable_units": [
+          "배전",
+          "송변전"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305239",
+            "page": 8,
+            "quote": "[기술사] 발송배전, 전기안전, 전기응용, 건축전기설비",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "305239",
+            "page": 8,
+            "quote": "[산업기사] 전기, 전기공사",
+            "verified": true
+          }
+        ],
+        "track": "전기",
+        "match": {
+          "names": [
+            "발송배전기술사",
+            "전기안전기술사",
+            "전기응용기술사",
+            "건축전기설비기술사",
+            "전기기사",
+            "전기공사기사",
+            "전기기능장",
+            "전기산업기사",
+            "전기공사산업기사"
+          ]
+        }
+      },
+      {
+        "name": "전공자가 아니어도 정보통신 분야 기사 이상 자격증이 있으면 지원 가능",
+        "kind": "accepted",
+        "applicable_units": [
+          "ICT"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305239",
+            "page": 8,
+            "quote": "[기술사] 정보통신, 정보관리, 컴퓨터시스템응용, 전자응용",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "305239",
+            "page": 8,
+            "quote": "[기 사] 정보통신, 무선설비, 전자, 방송통신, 정보처리,",
+            "verified": true
+          }
+        ],
+        "track": "ICT",
+        "match": {
+          "names": [
+            "정보통신기술사",
+            "정보관리기술사",
+            "컴퓨터시스템응용기술사",
+            "전자응용기술사",
+            "정보통신기사",
+            "무선설비기사",
+            "전자기사",
+            "방송통신기사",
+            "정보처리기사",
+            "전파전자통신기사",
+            "컴퓨터시스템기사",
+            "정보보안기사",
+            "빅데이터분석기사"
+          ]
+        }
+      }
+    ],
+    "majors": [
+      {
+        "name": "전공 제한 없음",
+        "kind": "accepted",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305239",
+            "page": 3,
+            "quote": "사 무 제한 없음",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "305239",
+            "page": 8,
+            "quote": "사 무 · 전공제한 없음",
+            "verified": true
+          }
+        ],
+        "track": "사무",
+        "unrestricted": true
+      },
+      {
+        "name": "전기(공학), 전자전기공학, 전기제어공학 및 관련학과 전공자(4년제 졸업 또는 졸업예정)",
+        "kind": "accepted",
+        "applicable_units": [
+          "배전",
+          "송변전"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305239",
+            "page": 8,
+            "quote": "· 전기(공학), 전자전기공학, 전기제어공학 및 관련학과*",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "305239",
+            "page": 8,
+            "quote": "※ 전공자 : 4년제 해당 학과 졸업예정자 혹은 학위 취득(졸업)한 사람",
+            "verified": true
+          }
+        ],
+        "track": "전기"
+      },
+      {
+        "name": "정보통신공학, 컴퓨터, 소프트웨어, 전자공학 및 관련학과 전공자(4년제 졸업 또는 졸업예정)",
+        "kind": "accepted",
+        "applicable_units": [
+          "ICT"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305239",
+            "page": 8,
+            "quote": "· 정보통신공학, 컴퓨터, 소프트웨어, 전자공학 및 관련 학과",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "305239",
+            "page": 8,
+            "quote": "※ 전공자 : 4년제 해당 학과 졸업예정자 혹은 학위 취득(졸업)한 사람",
+            "verified": true
+          }
+        ],
+        "track": "ICT"
+      }
+    ],
+    "manual_review_conditions": [],
+    "units": [
+      {
+        "name": "사무(본인)",
+        "track": "사무",
+        "tracks": [
+          "사무"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      },
+      {
+        "name": "사무(전국권일반)",
+        "track": "사무",
+        "tracks": [
+          "사무"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      },
+      {
+        "name": "사무(이전지역인재)",
+        "track": "사무",
+        "tracks": [
+          "사무"
+        ],
+        "kind": "special",
+        "note": "전국권(이전지역인재) 지원 시 광주광역시, 전라남도 소재 학교 졸업(예정)·중퇴·재학·휴학중인 자만 지원 가능",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305239",
+            "page": 3,
+            "quote": "•전국권(이전지역인재) 지원 시 광주광역시, 전라남도 소재 학교 졸업(예정)·",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "name": "사무(대전세종충남)",
+        "track": "사무",
+        "tracks": [
+          "사무"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      },
+      {
+        "name": "배전",
+        "track": "전기",
+        "tracks": [
+          "전기"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      },
+      {
+        "name": "송변전",
+        "track": "전기",
+        "tracks": [
+          "전기"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      },
+      {
+        "name": "ICT",
+        "track": "ICT",
+        "tracks": [
+          "ICT"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      }
+    ],
+    "common_checks": [
+      {
+        "text": "외국어 성적: 영어·일본어·중국어 중 TOEIC 기준 500점 이상(유효성적은 '24.11.18 이후 응시, 접수 마감일까지 발표한 국내 정기시험)",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305239",
+            "page": 3,
+            "quote": "•자격기준(TOEIC 기준) : 500점 이상",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "305239",
+            "page": 3,
+            "quote": "•유효성적 : '24.11.18부터 응시하고 접수 마감일까지 발표한 국내 정기시험",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "병역: 병역법 제76조에서 정한 병역의무 불이행 사실이 없는 자",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305239",
+            "page": 3,
+            "quote": "병역법 제76조에서 정한 병역의무 불이행 사실이 없는 자",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "국가보훈부(광주지방보훈청)가 추천한 취업지원대상자만 지원 가능",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305239",
+            "page": 3,
+            "quote": "취업지원대상자로서 광주지방보훈청으로부터 추천 받은 자에 한함",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "연령 제한 없음(단, 공사 정년 60세에 도달한 자는 지원 불가)",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305239",
+            "page": 3,
+            "quote": "연 령 제한없음[단, 공사 정년(60세)에 도달한 자는 지원불가]",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "지원서 접수 마감일 현재 한전 4직급 직원으로 재직 중이지 않은 자(상위 채용수준 지원은 가능)",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305239",
+            "page": 3,
+            "quote": "•지원서 접수 마감일 현재 한전 4직급 직원으로 재직 중이지 않은 자",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "region_note": {
+      "text": "전국권은 본사 및 전국 사업소로 배치되며 본인 희망과 다르게 배치될 수 있고 향후 다른 권역 사업소로 이동 가능",
+      "evidence": [
+        {
+          "side": "curr",
+          "notice_sn": "305239",
+          "page": 1,
+          "quote": "○ (전국권) 본사 및 전국 사업소로 배치가능. 회사인력 운영여건에 따라 본인의",
+          "verified": true
+        }
+      ]
+    },
+    "bonus_rule": null,
+    "reviewed": {
+      "reviewed_at": "2026-11-30",
+      "reviewer": "AI 자동 추출(claude-sonnet-5-5), 인용 원문 대조 통과분만 · 사람 확인 전",
+      "scope": "사무, 배전, 송변전, ICT"
+    }
+  },
+  "tier": "auto",
+  "category": "시장형"
+}

@@ -1,0 +1,791 @@
+{
+  "schema_version": "1.0.0",
+  "pair_id": "c0220-305458-307284",
+  "pair_name": "한국수력원자력 · 2026년도 제5차 신입사원(고졸수준) 선발",
+  "institution": "한국수력원자력",
+  "checked_at": "2026-11-30",
+  "prev": {
+    "sn": "305458",
+    "title": "2025년도 제5차 신입사원(고졸수준) 선발",
+    "period": {
+      "start": "20251105",
+      "end": "20251120"
+    },
+    "pdf_path": "data/pdf/305458.pdf",
+    "source_url": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3077727"
+  },
+  "curr": {
+    "sn": "307284",
+    "title": "2026년도 제5차 신입사원(고졸수준) 선발",
+    "period": {
+      "start": "20261123",
+      "end": "20261208"
+    },
+    "pdf_path": "data/pdf/307284.pdf",
+    "source_url": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3089063"
+  },
+  "tracks": [
+    "전체"
+  ],
+  "changes": [
+    {
+      "id": "stage1-001",
+      "importance": 1,
+      "category": "인원",
+      "title": "채용인원: 35 → 40",
+      "change_type": "number",
+      "prev_value": 35,
+      "curr_value": 40,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-002",
+      "importance": 2,
+      "category": "지역",
+      "title": "근무지역 목록 변경",
+      "change_type": "list",
+      "prev_value": [
+        "전남"
+      ],
+      "curr_value": [
+        "전남광주"
+      ],
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-003",
+      "importance": 2,
+      "category": "학력조건",
+      "title": "학력조건 목록 변경",
+      "change_type": "list",
+      "prev_value": [
+        "중졸이하"
+      ],
+      "curr_value": [],
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-004",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법: - 채용홈페이지에서 반드시 입사지원서(자기소개서 포함)를 작성·제출하여야 함 → - 채용홈페이지에서 반드시 입사지원서를 작성·제출하여야 함",
+      "change_type": "text",
+      "prev_value": "- 채용홈페이지에서 반드시 입사지원서(자기소개서 포함)를 작성·제출하여야 함",
+      "curr_value": "- 채용홈페이지에서 반드시 입사지원서를 작성·제출하여야 함",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-005",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 추가: ※ 자기소개서는 1차 전형 합격자 발표 후 작성 및 제출(미제출시 2차 전형 응시 불가)",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "※ 자기소개서는 1차 전형 합격자 발표 후 작성 및 제출(미제출시 2차 전형 응시 불가)",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-006",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법: 나. 1차 전형: 선발예정인원의 3배수 선발 → 나. 1차 전형: 최종 선발예정인원의 3배수 선발",
+      "change_type": "text",
+      "prev_value": "나. 1차 전형: 선발예정인원의 3배수 선발",
+      "curr_value": "나. 1차 전형: 최종 선발예정인원의 3배수 선발",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-007",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법: - NCS직무역량검사(70), 영어(30), 인재상 및 조직적합도 검사(적/부), 심리건강진단(면접 보조자료), 가점 → - NCS직무역량검사(70), 영어(30), 인재상 및 조직적합도 검사(적/부), 심리건강진단(면접 보조자료), 가점(5~10)",
+      "change_type": "text",
+      "prev_value": "- NCS직무역량검사(70), 영어(30), 인재상 및 조직적합도 검사(적/부), 심리건강진단(면접 보조자료), 가점",
+      "curr_value": "- NCS직무역량검사(70), 영어(30), 인재상 및 조직적합도 검사(적/부), 심리건강진단(면접 보조자료), 가점(5~10)",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-008",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 삭제: - 면접(100), 가점",
+      "change_type": "removed",
+      "prev_value": "- 면접(100), 가점",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-009",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 추가: - 자기소개서(면접 시 참고자료로 활용), 면접(100), 가점(5~10)",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "- 자기소개서(면접 시 참고자료로 활용), 면접(100), 가점(5~10)",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-011",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법: ※ '27년 1월 31일 기준 최근 2년 이내 국내 정기시험 성적에 한하며(단, TOEFL은 국외 응시 성적 가능), 공무원채용시스템(구. 통합채용포털)에 등록하여 인정된 어학성적의 경우 공무원채용시스템의 인정 유효기간을 적용함 → ※ '28년 1월 31일 기준 최근 2년 이내 국내 정기시험 성적에 한하며, 국외 응시·조회불가 성적·특별시험 성적 등은 불인정(단, TOEFL은 국외 응시 성적 가능)",
+      "change_type": "text",
+      "prev_value": "※ '27년 1월 31일 기준 최근 2년 이내 국내 정기시험 성적에 한하며(단, TOEFL은 국외 응시 성적 가능), 공무원채용시스템(구. 통합채용포털)에 등록하여 인정된 어학성적의 경우 공무원채용시스템의 인정 유효기간을 적용함",
+      "curr_value": "※ '28년 1월 31일 기준 최근 2년 이내 국내 정기시험 성적에 한하며, 국외 응시·조회불가 성적·특별시험 성적 등은 불인정(단, TOEFL은 국외 응시 성적 가능)",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-012",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 추가: ※ 공무원채용시스템(구. 통합채용포털)에 등록하여 인정된 어학성적(TOEIC, TEPS, TOEFL(iBT), TOEIC스피킹, TEPS스피킹, OPIC(영어))의 경우 공무원채용시스템에서 인정하는 유효기간을 적용함",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "※ 공무원채용시스템(구. 통합채용포털)에 등록하여 인정된 어학성적(TOEIC, TEPS, TOEFL(iBT), TOEIC스피킹, TEPS스피킹, OPIC(영어))의 경우 공무원채용시스템에서 인정하는 유효기간을 적용함",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-013",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 추가: ※ 자격번호 미부여, 발표 예정, 인정 마감일 기준 유효하지 않은(진위확인 불가) 성적은 불인정함",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "※ 자격번호 미부여, 발표 예정, 인정 마감일 기준 유효하지 않은(진위확인 불가) 성적은 불인정함",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-014",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 추가: ※ 기타 자세한 사항은 모집요강 참조",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "※ 기타 자세한 사항은 모집요강 참조",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-015",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 추가: 3. 채용조건",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "3. 채용조건",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-017",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격: ※ 선발분야 관련학과: 국가기술자격 종목별 관련학과 지정 고시(고용노동부 고시 2012-49호)의 학과 명칭 기준을 준용 또는 관련 자격증 취득 가능 교육과정 확인 → ※ 선발분야 관련학과: 국가기술자격 종목별 관련학과 지정 고시(고용노동부 고시 2012-49호)의 학과 명칭 기준을 준용 또는 관련 자격증 취득이 가능한 교육과정 확인",
+      "change_type": "text",
+      "prev_value": "※ 선발분야 관련학과: 국가기술자격 종목별 관련학과 지정 고시(고용노동부 고시 2012-49호)의 학과 명칭 기준을 준용 또는 관련 자격증 취득 가능 교육과정 확인",
+      "curr_value": "※ 선발분야 관련학과: 국가기술자격 종목별 관련학과 지정 고시(고용노동부 고시 2012-49호)의 학과 명칭 기준을 준용 또는 관련 자격증 취득이 가능한 교육과정 확인",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-018",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: ※ 기타 자세한 사항은 모집요강 참조",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "※ 기타 자세한 사항은 모집요강 참조",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-019",
+      "importance": 2,
+      "category": "가점",
+      "title": "우대사항: 1, 2차 전형에 가점 유형별로 적용하며, 전형별 적용 가점 유형 차이가 있음(가점 적용 비율 모집요강 참고) → 1. 가점: 1, 2차 전형에 가점 유형별로 적용하며, 전형별 적용 가점 유형 차이가 있음(가점 적용 비율 모집요강 참고)",
+      "change_type": "text",
+      "prev_value": "1, 2차 전형에 가점 유형별로 적용하며, 전형별 적용 가점 유형 차이가 있음(가점 적용 비율 모집요강 참고)",
+      "curr_value": "1. 가점: 1, 2차 전형에 가점 유형별로 적용하며, 전형별 적용 가점 유형 차이가 있음(가점 적용 비율 모집요강 참고)",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-020",
+      "importance": 2,
+      "category": "가점",
+      "title": "우대사항: * 가점은 최고가점 1개만 적용하나 장애인, 취업지원대상자, 발전소 주변지역 주민 가점은 중복해서 적용 → ※ 가점은 최고가점 1개만 적용하나 장애인, 취업지원대상자, 발전소 주변지역 주민 가점은 중복 적용",
+      "change_type": "text",
+      "prev_value": "* 가점은 최고가점 1개만 적용하나 장애인, 취업지원대상자, 발전소 주변지역 주민 가점은 중복해서 적용",
+      "curr_value": "※ 가점은 최고가점 1개만 적용하나 장애인, 취업지원대상자, 발전소 주변지역 주민 가점은 중복 적용",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-021",
+      "importance": 2,
+      "category": "가점",
+      "title": "우대사항 추가: ※ 기타 자세한 사항은 모집요강 참조",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "※ 기타 자세한 사항은 모집요강 참조",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-010",
+      "importance": 3,
+      "category": "전형",
+      "title": "전형방법: - 학력: '27년 1~2월 졸업예정자('26년도 3학년 과정을 이수한 자) → - 학력: '28년 1~2월 졸업예정자('27년도 3학년 과정을 이수한 자)",
+      "change_type": "date",
+      "prev_value": "- 학력: '27년 1~2월 졸업예정자('26년도 3학년 과정을 이수한 자)",
+      "curr_value": "- 학력: '28년 1~2월 졸업예정자('27년도 3학년 과정을 이수한 자)",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-016",
+      "importance": 3,
+      "category": "자격",
+      "title": "응시자격: ○ '25년 현재 마이스터고 또는 원자력발전소 소재 기초지자체 특성화고 재학생 → ○ '26년 현재 마이스터고 또는 원자력발전소 소재 기초지자체 특성화고 재학생",
+      "change_type": "date",
+      "prev_value": "○ '25년 현재 마이스터고 또는 원자력발전소 소재 기초지자체 특성화고 재학생",
+      "curr_value": "○ '26년 현재 마이스터고 또는 원자력발전소 소재 기초지자체 특성화고 재학생",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    }
+  ],
+  "change_groups": [
+    {
+      "id": "group-stage1-004",
+      "category": "전형",
+      "member_ids": [
+        "stage1-004",
+        "stage1-005",
+        "stage1-008",
+        "stage1-009"
+      ],
+      "shared_terms": [
+        "자기소개서",
+        "가점",
+        "면접"
+      ]
+    },
+    {
+      "id": "group-stage1-011",
+      "category": "전형",
+      "member_ids": [
+        "stage1-011",
+        "stage1-012"
+      ],
+      "shared_terms": [
+        "공무원채용시스템",
+        "통합채용포털",
+        "등록하여",
+        "어학성적",
+        "유효기간",
+        "인정된"
+      ]
+    }
+  ],
+  "notice_info": {
+    "period": {
+      "start": "2026.11.23",
+      "end": "2026.12.08"
+    },
+    "rules": [
+      {
+        "topic": "어학성적",
+        "text": "공무원채용시스템(구. 통합채용포털)에 등록하여 인정된 어학성적(TOEIC, TEPS, TOEFL(iBT), TOEIC스피킹, TEPS스피킹, OPIC(영어))의 경우 공무원채용시스템에서 인정하는 유효기간을 적용함"
+      },
+      {
+        "topic": "학력",
+        "text": "학력: '28년 1~2월 졸업예정자('27년도 3학년 과정을 이수한 자)"
+      },
+      {
+        "topic": "기타",
+        "text": "자격번호 미부여, 발표 예정, 인정 마감일 기준 유효하지 않은(진위확인 불가) 성적은 불인정함"
+      },
+      {
+        "topic": "기타",
+        "text": "'26년 현재 마이스터고 또는 원자력발전소 소재 기초지자체 특성화고 재학생"
+      }
+    ],
+    "submissions": [
+      "채용홈페이지에서 반드시 입사지원서를 작성·제출하여야 함",
+      "자기소개서는 1차 전형 합격자 발표 후 작성 및 제출(미제출시 2차 전형 응시 불가)"
+    ],
+    "benefits": [
+      {
+        "section": "",
+        "name": "가점",
+        "benefit": "1, 2차 전형에 가점 유형별로 적용하며, 전형별 적용 가점 유형 차이가 있음(가점 적용 비율 모집요강 참고)",
+        "notes": [],
+        "change": "new",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "발전소주변지역 주민 또는 방폐장유치지역 가점 해당자",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "장애인",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "취업지원대상자",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "기초생활수급대상자",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "북한이탈주민",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "다문화가족의 자녀",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "선발분야 관련 기능사 이상 자격증 소지자",
+        "benefit": null,
+        "notes": [
+          "자격증을 2가지 이상 소지하여도 중복 적용 안되며, 지원서 접수 마감 후 채용 전형 중 취득한 자격증은 가점 대상 제외",
+          "가점은 최고가점 1개만 적용하나 장애인, 취업지원대상자, 발전소 주변지역 주민 가점은 중복 적용",
+          "취업지원대상자 가점은 관련법령에 의거 모집단위 및 응시분야별 선발예정인원이 4명 이상인 분야에 한정하여 적용(4명 미만인 경우 동점자 처리 시, 우선순위로만 적용)",
+          "기타 자세한 사항은 모집요강 참조"
+        ],
+        "change": "same",
+        "prev_benefit": null
+      }
+    ]
+  },
+  "units": [],
+  "competition": {
+    "published": true,
+    "prev": null,
+    "curr": null,
+    "note": "API에 인원 정보가 있으나 경쟁률 수기 확인 필요",
+    "checked_at": null
+  },
+  "requirements": {
+    "tracks": [
+      "기계",
+      "전기"
+    ],
+    "regions": [
+      "강원",
+      "경기",
+      "경남",
+      "경북",
+      "부산",
+      "울산",
+      "전남광주",
+      "전북",
+      "충북"
+    ],
+    "certificates": [
+      {
+        "name": "선발분야 관련 기능사 이상 자격증 소지자 (1·2차 전형 각 5점, 최고 1개만 적용)",
+        "kind": "bonus",
+        "applicable_units": [
+          "기계"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "307284",
+            "page": 17,
+            "quote": "가스, 가스텅스텐아크용접, 건설기계정비, 공유압, 공조냉동기계, 궤도장비정비,",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "307284",
+            "page": 5,
+            "quote": "◦ 선발분야 관련 기능사 이상 자격증 소지자",
+            "verified": true
+          }
+        ],
+        "track": "기계",
+        "points": 5,
+        "unit": "점",
+        "match": {
+          "items": [
+            "가스",
+            "가스텅스텐아크용접",
+            "건설기계정비",
+            "공유압",
+            "공조냉동기계",
+            "궤도장비정비",
+            "금속재료시험",
+            "금형",
+            "기계가공조립",
+            "기계정비",
+            "농기계정비",
+            "농업기계정비",
+            "동력기계정비",
+            "메카트로닉스",
+            "반도체설비보전",
+            "반도체장비유지보수",
+            "방사선비파괴검사",
+            "배관",
+            "생산자동화",
+            "선박기관정비",
+            "선체건조",
+            "선체설계",
+            "설비보전",
+            "스마트공장",
+            "승강기",
+            "압연",
+            "에너지관리",
+            "연삭",
+            "열처리",
+            "용접",
+            "이륜자동차정비",
+            "이산화탄소가스아크용접",
+            "자기비파괴검사",
+            "자동차검사",
+            "자동차보수도장",
+            "자동차정비",
+            "자동차차체수리",
+            "자동화설비",
+            "전산응용기계제도",
+            "전산응용조선제도",
+            "전자부품장착",
+            "정밀측정",
+            "제강",
+            "제선",
+            "철도차량정비",
+            "초음파비파괴검사",
+            "침투비파괴검사",
+            "컴퓨터응용밀링",
+            "컴퓨터응용선반",
+            "특수용접",
+            "판금제관",
+            "표면실장장비",
+            "표면처리",
+            "피복아크용접",
+            "항공기관정비",
+            "항공기정비",
+            "항공기체정비",
+            "항공장비정비",
+            "항공전기·전자정비",
+            "항공전자정비"
+          ],
+          "grades": [
+            "기능사",
+            "산업기사",
+            "기사",
+            "기능장",
+            "기술사"
+          ]
+        }
+      },
+      {
+        "name": "선발분야 관련 기능사 이상 자격증 소지자 (1·2차 전형 각 5점, 최고 1개만 적용)",
+        "kind": "bonus",
+        "applicable_units": [
+          "전기전자"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "307284",
+            "page": 17,
+            "quote": "3D프린터운용, 광학, 무선설비, 방송통신, 생산자동화, 승강기, 의료전자,",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "307284",
+            "page": 5,
+            "quote": "◦ 선발분야 관련 기능사 이상 자격증 소지자",
+            "verified": true
+          }
+        ],
+        "track": "전기",
+        "points": 5,
+        "unit": "점",
+        "match": {
+          "items": [
+            "3D프린터운용",
+            "광학",
+            "무선설비",
+            "방송통신",
+            "생산자동화",
+            "승강기",
+            "의료전자",
+            "임베디드",
+            "자동화설비",
+            "전기",
+            "전자",
+            "전자계산기",
+            "전자기기",
+            "전자캐드",
+            "전파전자통신",
+            "정보기기운용",
+            "정보처리",
+            "정보통신",
+            "철도전기신호",
+            "통신기기",
+            "통신선로",
+            "프로그래밍"
+          ],
+          "grades": [
+            "기능사",
+            "산업기사",
+            "기사",
+            "기능장",
+            "기술사"
+          ]
+        }
+      }
+    ],
+    "majors": [
+      {
+        "name": "마이스터고 또는 원전 소재 기초자치단체 내 특성화고의 선발분야(기계, 전기전자) 관련학과 2학년 재학생",
+        "kind": "accepted",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "307284",
+            "page": 2,
+            "quote": "선발분야(기계, 전기전자) 관련학과* 2학년에 재학 중인 자",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "manual_review_conditions": [],
+    "units": [
+      {
+        "name": "기계",
+        "track": "기계",
+        "tracks": [
+          "기계"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      },
+      {
+        "name": "전기전자",
+        "track": "전기",
+        "tracks": [
+          "전기"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      }
+    ],
+    "common_checks": [
+      {
+        "text": "학교장 추천 필요: 2학년 1학기 성적까지 학업성적 상위 30% 이내이거나, 선발분야 관련 전국/지방 기능경기대회 3위 이내 입상자(고교 재학 중 입상에 한함) 등",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "307284",
+            "page": 2,
+            "quote": "가. 학과 2학년 1학기 성적까지 학업성적이 상위 30% 이내인 자",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "307284",
+            "page": 2,
+            "quote": "- 전국/지방 기능경기대회 3위 이내 입상자",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "연령·병역 제한 없음 (병역대상자는 병역을 마친 후 입사)",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "307284",
+            "page": 2,
+            "quote": "연령/병역 ◦ 제한없음",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "최종 전형 어학 적격: 토익 700점 이상 또는 TOEIC스피킹 IM2 이상(인정 시험 중 1개)",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "307284",
+            "page": 7,
+            "quote": "◦ 적격 기준: 토익(TOEIC) 기준 700점 이상 또는",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "최종 전형 학력·학업성적: 2028년 1~2월 졸업예정자이며 3학년 2학기까지 학업성적 상위 30% 이상 (기능경기대회 참가자격 충족자로 지원한 경우 성적 요건 제외)",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "307284",
+            "page": 7,
+            "quote": "◦ ’28년 1~2월 졸업예정자(’27년도 3학년 과정을 이수한 자)",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "region_note": null,
+    "bonus_rule": {
+      "text": "자격증 가점은 2가지 이상 소지해도 중복 적용되지 않으며(최고가점 1개만 적용), 지원서 접수 마감 후 채용 전형 중 취득한 자격증은 가점 대상에서 제외. 생산자동화·자동화설비·승강기기능사는 전 분야 적용",
+      "evidence": [
+        {
+          "side": "curr",
+          "notice_sn": "307284",
+          "page": 5,
+          "quote": "- 자격증을 2가지 이상 소지하여도 중복 적용 안 됨",
+          "verified": true
+        },
+        {
+          "side": "curr",
+          "notice_sn": "307284",
+          "page": 17,
+          "quote": "※ 생산자동화기능사, 자동화설비기능사, 승강기기능사는 전 분야 적용",
+          "verified": true
+        }
+      ]
+    },
+    "reviewed": {
+      "reviewed_at": "2026-11-30",
+      "reviewer": "AI 자동 추출(claude-sonnet-5-5), 인용 원문 대조 통과분만 · 사람 확인 전",
+      "scope": "고졸수준 신입사원 기계, 전기전자(2개 분야)"
+    }
+  },
+  "tier": "auto",
+  "category": "시장형"
+}

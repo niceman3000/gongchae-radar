@@ -1,0 +1,2560 @@
+{
+  "schema_version": "1.0.0",
+  "pair_id": "c0220-288681-302994",
+  "pair_name": "한국수력원자력 · 2026년도 제4차 신입사원(고졸수준 일반전형) 선발",
+  "institution": "한국수력원자력",
+  "checked_at": "2026-11-30",
+  "prev": {
+    "sn": "288681",
+    "title": "2025년도 제3차 신입사원(대졸수준) 선발",
+    "period": {
+      "start": "20250723",
+      "end": "20250807"
+    },
+    "pdf_path": "data/pdf/288681.pdf",
+    "source_url": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=2977711"
+  },
+  "curr": {
+    "sn": "302994",
+    "title": "2026년도 제4차 신입사원(고졸수준 일반전형) 선발",
+    "period": {
+      "start": "20260723",
+      "end": "20260807"
+    },
+    "pdf_path": "data/pdf/302994.pdf",
+    "source_url": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3063398"
+  },
+  "tracks": [
+    "전체"
+  ],
+  "changes": [
+    {
+      "id": "stage1-001",
+      "importance": 1,
+      "category": "인원",
+      "title": "채용인원: 139 → 32",
+      "change_type": "number",
+      "prev_value": 139,
+      "curr_value": 32,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-009",
+      "importance": 1,
+      "category": "전형",
+      "title": "전형방법: * 사전평가 : 자기소개서(적/부), 외국어성적(100점), 자격·면허 가점(1~10점), 일반가점(2~10점)/지역모집, 장애인, 취업지원대상자, 기초생활수급자, 북한이탈주민, 다문화가족의 자녀, 자립준비청년에 해당하는 인원은 자기소개서 적부 평가만 시행 → ※ 장애인, 취업지원대상자, 기초생활수급자, 북한이탈주민, 다문화가족의 자녀, 자립준비청년에 해당하는 인원은 응시자격 적격 시, 1차 전형 사전평가 면제",
+      "change_type": "number",
+      "prev_value": "* 사전평가 : 자기소개서(적/부), 외국어성적(100점), 자격·면허 가점(1~10점), 일반가점(2~10점)/지역모집, 장애인, 취업지원대상자, 기초생활수급자, 북한이탈주민, 다문화가족의 자녀, 자립준비청년에 해당하는 인원은 자기소개서 적부 평가만 시행",
+      "curr_value": "※ 장애인, 취업지원대상자, 기초생활수급자, 북한이탈주민, 다문화가족의 자녀, 자립준비청년에 해당하는 인원은 응시자격 적격 시, 1차 전형 사전평가 면제",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-018",
+      "importance": 1,
+      "category": "전형",
+      "title": "전형방법: - 1차 전형 : 최종 선발예정인원의 3배수(단, 선발인원이 5명 이하인 소수인원 분야는 4배수) → 다. 2차전형: 최종 선발예정인원의 1배수 선발",
+      "change_type": "number",
+      "prev_value": "- 1차 전형 : 최종 선발예정인원의 3배수(단, 선발인원이 5명 이하인 소수인원 분야는 4배수)",
+      "curr_value": "다. 2차전형: 최종 선발예정인원의 1배수 선발",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-019",
+      "importance": 1,
+      "category": "전형",
+      "title": "전형방법: - 2차 전형 : 최종 선발예정인원의 1배수(예비합격자 별도 선발) → 가. 1차전형(사전평가): 최종 선발예정인원의 15배수 선발",
+      "change_type": "number",
+      "prev_value": "- 2차 전형 : 최종 선발예정인원의 1배수(예비합격자 별도 선발)",
+      "curr_value": "가. 1차전형(사전평가): 최종 선발예정인원의 15배수 선발",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-040",
+      "importance": 1,
+      "category": "자격",
+      "title": "응시자격: - 일반모집(사무) : TOEIC 기준 750점 이상 또는 TOEIC스피킹 기준 IM3 이상 → - TOEIC 기준 500점 이상 또는 TOEIC스피킹 기준 IM2 이상",
+      "change_type": "number",
+      "prev_value": "- 일반모집(사무) : TOEIC 기준 750점 이상 또는 TOEIC스피킹 기준 IM3 이상",
+      "curr_value": "- TOEIC 기준 500점 이상 또는 TOEIC스피킹 기준 IM2 이상",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-002",
+      "importance": 2,
+      "category": "지역",
+      "title": "근무지역 목록 변경",
+      "change_type": "list",
+      "prev_value": [
+        "전남"
+      ],
+      "curr_value": [
+        "전남광주"
+      ],
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-003",
+      "importance": 2,
+      "category": "직무분야(NCS)",
+      "title": "직무분야(NCS) 목록 변경",
+      "change_type": "list",
+      "prev_value": [
+        "사업관리",
+        "경영.회계.사무",
+        "건설",
+        "정보통신",
+        "환경.에너지.안전"
+      ],
+      "curr_value": [],
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-004",
+      "importance": 2,
+      "category": "학력조건",
+      "title": "학력조건 목록 변경",
+      "change_type": "list",
+      "prev_value": [
+        "학력무관",
+        "중졸이하",
+        "대졸(2~3년)",
+        "대졸(4년)"
+      ],
+      "curr_value": [],
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-005",
+      "importance": 2,
+      "category": "모집단위",
+      "title": "모집단위 목록 변경",
+      "change_type": "list",
+      "prev_value": [
+        "보훈특별(사무)",
+        "보훈특별(원전ENG-기계)",
+        "보훈특별(원전ENG-전기전자)",
+        "보훈특별(원전발전-원자력)",
+        "사회형평(사무)",
+        "사회형평(원전ENG-기계)",
+        "사회형평(원전ENG-전기전자)",
+        "사회형평(원전발전-원자력)",
+        "일반모집(ICT-전산)",
+        "일반모집(ICT-통신)",
+        "일반모집(사무)",
+        "일반모집(원전ENG-기계)",
+        "일반모집(원전ENG-전기전자)",
+        "일반모집(원전발전-원자력)",
+        "일반모집(토건-건축)",
+        "일반모집(토건-토목)",
+        "지역모집(사무)",
+        "지역모집(원전ENG-기계)",
+        "지역모집(원전ENG-전기전자)",
+        "지역모집(원전발전-원자력)",
+        "지역모집(토건-건축)",
+        "지역모집(토건-토목)",
+        "한빛ENG모집(원전ENG-기계)",
+        "한빛ENG모집(원전ENG-전기전자)"
+      ],
+      "curr_value": [
+        "재학생(기계)",
+        "재학생(전기전자)",
+        "졸업생(기계)",
+        "졸업생(전기전자)"
+      ],
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-006",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법: 1. 일반전형 → 1. 전형절차",
+      "change_type": "text",
+      "prev_value": "1. 일반전형",
+      "curr_value": "1. 전형절차",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-007",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 삭제: 가. 1차 전형 : NCS직무역량검사(100점), 가점(1~10점)",
+      "change_type": "removed",
+      "prev_value": "가. 1차 전형 : NCS직무역량검사(100점), 가점(1~10점)",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-008",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 삭제: ※ 사전평가* 통과자에 한해 필기시험 시행",
+      "change_type": "removed",
+      "prev_value": "※ 사전평가* 통과자에 한해 필기시험 시행",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-010",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 삭제: 나. 2차 전형 : 면접[직업기초능력(40점), 직무수행능력(30점), 관찰(30점)], 가점(5 ~10점)",
+      "change_type": "removed",
+      "prev_value": "나. 2차 전형 : 면접[직업기초능력(40점), 직무수행능력(30점), 관찰(30점)], 가점(5 ~10점)",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-011",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 삭제: ※ 인재상 및 조직적합도 검사 적격자에 한해 면접 시행",
+      "change_type": "removed",
+      "prev_value": "※ 인재상 및 조직적합도 검사 적격자에 한해 면접 시행",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-012",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 삭제: 다. 최종합격자 결정 : 신원조사, 신체검사, 비위면직자 확인 결과 적격자",
+      "change_type": "removed",
+      "prev_value": "다. 최종합격자 결정 : 신원조사, 신체검사, 비위면직자 확인 결과 적격자",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-013",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 삭제: 2. 사회형평전형, 보훈특별전형",
+      "change_type": "removed",
+      "prev_value": "2. 사회형평전형, 보훈특별전형",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-014",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 삭제: 가. 1차 전형 : NCS직무역량검사(100점), 가점(2~10점)",
+      "change_type": "removed",
+      "prev_value": "가. 1차 전형 : NCS직무역량검사(100점), 가점(2~10점)",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-015",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 삭제: ※ 자기소개서 적격 판정 인원에 한해 필기시험 시행",
+      "change_type": "removed",
+      "prev_value": "※ 자기소개서 적격 판정 인원에 한해 필기시험 시행",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-016",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 삭제: 나. 2차 전형 : 면접[직업기초능력(40점), 직무수행능력(30점), 관찰(30점)], 가점(2~10점)",
+      "change_type": "removed",
+      "prev_value": "나. 2차 전형 : 면접[직업기초능력(40점), 직무수행능력(30점), 관찰(30점)], 가점(2~10점)",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-017",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 삭제: ※ 전형단계별 선발예정 배수",
+      "change_type": "removed",
+      "prev_value": "※ 전형단계별 선발예정 배수",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-020",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법: - 최종 합격자결정 : 최종 선발예정인원의 1배수 → 라. 최종합격자 결정: 최종 선발예정인원의 1배수 선발",
+      "change_type": "text",
+      "prev_value": "- 최종 합격자결정 : 최종 선발예정인원의 1배수",
+      "curr_value": "라. 최종합격자 결정: 최종 선발예정인원의 1배수 선발",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-021",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법: ※ 4(을)직급 대졸수준 신입사원 → ※ 정규직원(4(을)직급 고졸수준 신입사원)",
+      "change_type": "text",
+      "prev_value": "※ 4(을)직급 대졸수준 신입사원",
+      "curr_value": "※ 정규직원(4(을)직급 고졸수준 신입사원)",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-022",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 추가: - 영어성적(100), 자격(각 1~10), 가점(5, 10)",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "- 영어성적(100), 자격(각 1~10), 가점(5, 10)",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-023",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 추가: 나. 1차전형(필기시험): 최종 선발예정인원의 3배수 선발, 사전평가 통과자에 한해 진행",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "나. 1차전형(필기시험): 최종 선발예정인원의 3배수 선발, 사전평가 통과자에 한해 진행",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-024",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 추가: - 필기시험(100), 인재상 및 조직적합도 검사(적/부), 심리건강진단(면접 참고자료), 가점",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "- 필기시험(100), 인재상 및 조직적합도 검사(적/부), 심리건강진단(면접 참고자료), 가점",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-025",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 추가: - 자기소개서(면접 참고자료), 면접(100), 가점",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "- 자기소개서(면접 참고자료), 면접(100), 가점",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-026",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 추가: - 신원조사 및 비위면직자 확인(적/부), 신체검사(적/부)",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "- 신원조사 및 비위면직자 확인(적/부), 신체검사(적/부)",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-027",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 추가: ※ 기타 자세한 사항은 모집요강 참조",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "※ 기타 자세한 사항은 모집요강 참조",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-028",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 추가: 2. 입사지원 방법",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "2. 입사지원 방법",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-029",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 추가: ○ 한국수력원자력㈜ 채용홈페이지 온라인 접수(www.khnp.co.kr/recruit)",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "○ 한국수력원자력㈜ 채용홈페이지 온라인 접수(www.khnp.co.kr/recruit)",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-030",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: 1. 일반전형",
+      "change_type": "removed",
+      "prev_value": "1. 일반전형",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-031",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격: 가. 학력 → ○ 학력",
+      "change_type": "text",
+      "prev_value": "가. 학력",
+      "curr_value": "○ 학력",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-032",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: - 사무 : 제한없음",
+      "change_type": "removed",
+      "prev_value": "- 사무 : 제한없음",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-033",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: - 기술 : 응시분야별 관련학과 전공자 또는 관련 산업기사 이상 국가기술자격증, 면허 보유자",
+      "change_type": "removed",
+      "prev_value": "- 기술 : 응시분야별 관련학과 전공자 또는 관련 산업기사 이상 국가기술자격증, 면허 보유자",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-034",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: 나. 병역",
+      "change_type": "removed",
+      "prev_value": "나. 병역",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-035",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격: - 병역법 제76조에 따라 병역의무 불이행자에 해당하지 않는 자(현역의 경우, 2차 전형 면접 시작일 전일까지 전역 가능한 자 포함) → (현역의 경우, 2차 전형 면접 시작일 전일까지 전역 가능한 자 포함)",
+      "change_type": "text",
+      "prev_value": "- 병역법 제76조에 따라 병역의무 불이행자에 해당하지 않는 자(현역의 경우, 2차 전형 면접 시작일 전일까지 전역 가능한 자 포함)",
+      "curr_value": "(현역의 경우, 2차 전형 면접 시작일 전일까지 전역 가능한 자 포함)",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-036",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: - 채용 즉시(입사일 추후 안내) 지정된 사업장으로 출퇴근이 가능한 자(학업, 이직 절차, 군 전역 등을 이유로 입사시기 조정 불가)",
+      "change_type": "removed",
+      "prev_value": "- 채용 즉시(입사일 추후 안내) 지정된 사업장으로 출퇴근이 가능한 자(학업, 이직 절차, 군 전역 등을 이유로 입사시기 조정 불가)",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-037",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격: 다. 연령 : 제한없음(단, 당사 규정은 만 60세임) → ○ 연령: 제한없음(단, 당사 정년은 만 60세임)",
+      "change_type": "text",
+      "prev_value": "다. 연령 : 제한없음(단, 당사 규정은 만 60세임)",
+      "curr_value": "○ 연령: 제한없음(단, 당사 정년은 만 60세임)",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-038",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: 라. 외국어",
+      "change_type": "removed",
+      "prev_value": "라. 외국어",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-039",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격: - 인정 외국어 : TOEIC, TEPS, JPT, HSK, TOEFL(iBT) 또는 TOEIC스피킹, TEPS스피킹, 오픽(영어) 중 1개 → ○ 영어: TOEIC, TEPS, TOEFL(iBT) 또는 TOEIC스피킹, TEPS스피킹, OPIc(영어) 중 1개",
+      "change_type": "text",
+      "prev_value": "- 인정 외국어 : TOEIC, TEPS, JPT, HSK, TOEFL(iBT) 또는 TOEIC스피킹, TEPS스피킹, 오픽(영어) 중 1개",
+      "curr_value": "○ 영어: TOEIC, TEPS, TOEFL(iBT) 또는 TOEIC스피킹, TEPS스피킹, OPIc(영어) 중 1개",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-041",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: - 일반모집(기술)/ 한빛ENG모집 : TOEIC 기준 700점 이상 또는 TOEIC스피킹 기준 IM2 이상",
+      "change_type": "removed",
+      "prev_value": "- 일반모집(기술)/ 한빛ENG모집 : TOEIC 기준 700점 이상 또는 TOEIC스피킹 기준 IM2 이상",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-042",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: - 지역모집 : TOEIC 기준 500점 이상 또는 TOEIC스피킹 기준 IM2 이상",
+      "change_type": "removed",
+      "prev_value": "- 지역모집 : TOEIC 기준 500점 이상 또는 TOEIC스피킹 기준 IM2 이상",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-043",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격: ※ 장애인의 경우 외국어 자격요건 면제 → ※ 장애인의 경우 영어 자격요건 면제",
+      "change_type": "text",
+      "prev_value": "※ 장애인의 경우 외국어 자격요건 면제",
+      "curr_value": "※ 장애인의 경우 영어 자격요건 면제",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-044",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격: - 유효성적 : 입사지원서 접수마감일 기준 최근 2년 이내 국내 정기시험 성적에 한하며, 국외응시·조회불가 성적·특별시험 성적 등은 불인정(TOEFL은 국외응시 성적가능) → - 유효성적: 입사지원서 접수마감일 기준 최근 2년 이내 국내 정기시험 성적에 한하며(단, TOEFL은 국외 응시 성적 가능), 해외 응시·조회불가 성적·특별시험 성적 등은 불인정",
+      "change_type": "text",
+      "prev_value": "- 유효성적 : 입사지원서 접수마감일 기준 최근 2년 이내 국내 정기시험 성적에 한하며, 국외응시·조회불가 성적·특별시험 성적 등은 불인정(TOEFL은 국외응시 성적가능)",
+      "curr_value": "- 유효성적: 입사지원서 접수마감일 기준 최근 2년 이내 국내 정기시험 성적에 한하며(단, TOEFL은 국외 응시 성적 가능), 해외 응시·조회불가 성적·특별시험 성적 등은 불인정",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-045",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: (‘23.08.08. 이후 응시하고 접수마감 이전까지 입력이 가능한 성적)",
+      "change_type": "removed",
+      "prev_value": "(‘23.08.08. 이후 응시하고 접수마감 이전까지 입력이 가능한 성적)",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-046",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격: ※ 단, 공무원채용시스템(구, 통합채용포털)에 등록된 인정 외국어(TOEIC, TOEFL, TEPS, JPT, HSK, TOEIC스피킹, TEPS스피킹, 오픽(영어))의 경우, 공무원채용시스템(구, 통합채용포털)에서 인정하는 유효기간을 적용 → ※ 단, 공무원채용시스템(구. 통합채용포털)에 등록된 인정 영어성적(TOEIC, TEPS, TOEFL(iBT), TOEIC스피킹, TEPS스피킹, OPIc(영어))의 경우, 공무원채용시스템(구. 통합채용포털)에서 인정하는 유효기간을 적용",
+      "change_type": "text",
+      "prev_value": "※ 단, 공무원채용시스템(구, 통합채용포털)에 등록된 인정 외국어(TOEIC, TOEFL, TEPS, JPT, HSK, TOEIC스피킹, TEPS스피킹, 오픽(영어))의 경우, 공무원채용시스템(구, 통합채용포털)에서 인정하는 유효기간을 적용",
+      "curr_value": "※ 단, 공무원채용시스템(구. 통합채용포털)에 등록된 인정 영어성적(TOEIC, TEPS, TOEFL(iBT), TOEIC스피킹, TEPS스피킹, OPIc(영어))의 경우, 공무원채용시스템(구. 통합채용포털)에서 인정하는 유효기간을 적용",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-047",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격: 마. 기타 → ○ 기타",
+      "change_type": "text",
+      "prev_value": "마. 기타",
+      "curr_value": "○ 기타",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-048",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격: - 당사 신규채용자의 결격사유에 해당함이 없는 자 → - 당사 채용 결격사유에 해당함이 없는 자",
+      "change_type": "text",
+      "prev_value": "- 당사 신규채용자의 결격사유에 해당함이 없는 자",
+      "curr_value": "- 당사 채용 결격사유에 해당함이 없는 자",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-049",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: 1. 공통사항",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "1. 공통사항",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-050",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: - 재학생: 고등학교 재학 중으로, '27년 1~2월 졸업 예정인 자",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "- 재학생: 고등학교 재학 중으로, '27년 1~2월 졸업 예정인 자",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-051",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: - 졸업생: 최종 학력이 '고등학교 졸업'인 자",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "- 졸업생: 최종 학력이 '고등학교 졸업'인 자",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-052",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: ※ 전문대·대학에 재학 중인 경우에도 지원 가능하나, 졸업예정자*는 지원 불가",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "※ 전문대·대학에 재학 중인 경우에도 지원 가능하나, 졸업예정자*는 지원 불가",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-053",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: * 졸업예정자: 최종학기를 이수(등록)한 자",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "* 졸업예정자: 최종학기를 이수(등록)한 자",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-054",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: * 입사일 전 최종학기를 이수(등록)하는 자는 합격 제외",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "* 입사일 전 최종학기를 이수(등록)하는 자는 합격 제외",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-055",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: * 학점인정 등에 관한 법률 제8조에 따라 학점은행 80학점 이상 이수(예정)자는 지원 불가",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "* 학점인정 등에 관한 법률 제8조에 따라 학점은행 80학점 이상 이수(예정)자는 지원 불가",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-056",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: ○ 자격: 선발 분야 관련 기능사 이상 자격증 소지자",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "○ 자격: 선발 분야 관련 기능사 이상 자격증 소지자",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-057",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: ○ 병역: 병역법 제76조에 따라 병역의무 불이행자에 해당하지 않는 자",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "○ 병역: 병역법 제76조에 따라 병역의무 불이행자에 해당하지 않는 자",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-058",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: ※ 병역 대상자는 최종합격자 신분으로 군 전역 후 입사",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "※ 병역 대상자는 최종합격자 신분으로 군 전역 후 입사",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-059",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: 2. 보훈특별전형",
+      "change_type": "removed",
+      "prev_value": "2. 보훈특별전형",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-060",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: 가. 학력",
+      "change_type": "removed",
+      "prev_value": "가. 학력",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-061",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: - 병역법 제76조에 따라 병역의무 불이행자에 해당하지 않는 자(현역의 경우, 2차 전형 면접 시작일 전일까지 전역 가능한 자 포함)",
+      "change_type": "removed",
+      "prev_value": "- 병역법 제76조에 따라 병역의무 불이행자에 해당하지 않는 자(현역의 경우, 2차 전형 면접 시작일 전일까지 전역 가능한 자 포함)",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-062",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: 다. 연령 : 제한없음(단, 당사 규정은 만 60세임)",
+      "change_type": "removed",
+      "prev_value": "다. 연령 : 제한없음(단, 당사 규정은 만 60세임)",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-063",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: 라. 기타",
+      "change_type": "removed",
+      "prev_value": "라. 기타",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-064",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: - 당사 신규채용자의 결격사유에 해당함이 없는 자",
+      "change_type": "removed",
+      "prev_value": "- 당사 신규채용자의 결격사유에 해당함이 없는 자",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-065",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: - 지원서 접수마감일 현재 한국수력원자력 4직급 직원으로 재직 중이지 않은 자",
+      "change_type": "removed",
+      "prev_value": "- 지원서 접수마감일 현재 한국수력원자력 4직급 직원으로 재직 중이지 않은 자",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-066",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: 3. 사회형평전형",
+      "change_type": "removed",
+      "prev_value": "3. 사회형평전형",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-067",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: - 2026년도 제3차 신입사원(대졸수준) 선발에 지원하지 않은 자(동시 지원 불가)",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "- 2026년도 제3차 신입사원(대졸수준) 선발에 지원하지 않은 자(동시 지원 불가)",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-068",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: ※ 기타 자세한 사항은 모집요강 참조",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "※ 기타 자세한 사항은 모집요강 참조",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-069",
+      "importance": 2,
+      "category": "결격사유",
+      "title": "결격사유: ※ 결격사유에 해당하는 형벌, 처분 등의 기간만료 기준일: 지원서 접수 마감일 기준 → ※ 결격사유에 해당하는 형벌, 처분 등의 기간만료 기준일: 입사지원서 접수마감일(’26.8.7.) 기준",
+      "change_type": "text",
+      "prev_value": "※ 결격사유에 해당하는 형벌, 처분 등의 기간만료 기준일: 지원서 접수 마감일 기준",
+      "curr_value": "※ 결격사유에 해당하는 형벌, 처분 등의 기간만료 기준일: 입사지원서 접수마감일(’26.8.7.) 기준",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-070",
+      "importance": 2,
+      "category": "결격사유",
+      "title": "결격사유: ※ 결격사유 13의 경우 2019년 4월 17일 이후 저지른 죄로 형 또는 치료 감호를 선고받거나 징계로 파면·해임된 사람부터 적용 → ※ 결격사유 13은 2019.4.17. 이후 범한 죄로 형 또는 치료감호를 선고받거나 징계로 파면·해임된 자부터 적용",
+      "change_type": "text",
+      "prev_value": "※ 결격사유 13의 경우 2019년 4월 17일 이후 저지른 죄로 형 또는 치료 감호를 선고받거나 징계로 파면·해임된 사람부터 적용",
+      "curr_value": "※ 결격사유 13은 2019.4.17. 이후 범한 죄로 형 또는 치료감호를 선고받거나 징계로 파면·해임된 자부터 적용",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-071",
+      "importance": 2,
+      "category": "가점",
+      "title": "우대사항 삭제: 1. 일반전형",
+      "change_type": "removed",
+      "prev_value": "1. 일반전형",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-072",
+      "importance": 2,
+      "category": "가점",
+      "title": "우대사항: - 장애인, 취업지원대상자, 기초생활수급자, 북한이탈주민, 다문화가족의 자녀, 자립준비청년, 발전소 주변지역 주민 및 방폐장유치지역 가점 해당자, 자격 및 면허 보유자, 영어 스피킹 성적 일정수준 이상 보유자, 체험형인턴 사회형평전형(장애인, 취업지원대상자) 수료자, 본사이전지역 및 비수도권 지역인재, 양성평등, 체험형인턴 경진대회(성과평가) 성적우수자, 전라권 소재 학교의 응시분야 관련학과 전공자(한빛ENG 모집만 해당) → - 장애인, 취업지원대상자, 기초생활수급대상자, 북한이탈주민, 다문화가족의 자녀, 자립준비청년, 발전소 주변지역 주민 및 방폐장유치지역 가점 해당자, 자격 및 면허 보유자, 영어 스피킹 성적 일정수준 이상 보유자, 본사이전지역 및 비수도권 지역인재, 양성평등",
+      "change_type": "text",
+      "prev_value": "- 장애인, 취업지원대상자, 기초생활수급자, 북한이탈주민, 다문화가족의 자녀, 자립준비청년, 발전소 주변지역 주민 및 방폐장유치지역 가점 해당자, 자격 및 면허 보유자, 영어 스피킹 성적 일정수준 이상 보유자, 체험형인턴 사회형평전형(장애인, 취업지원대상자) 수료자, 본사이전지역 및 비수도권 지역인재, 양성평등, 체험형인턴 경진대회(성과평가) 성적우수자, 전라권 소재 학교의 응시분야 관련학과 전공자(한빛ENG 모집만 해당)",
+      "curr_value": "- 장애인, 취업지원대상자, 기초생활수급대상자, 북한이탈주민, 다문화가족의 자녀, 자립준비청년, 발전소 주변지역 주민 및 방폐장유치지역 가점 해당자, 자격 및 면허 보유자, 영어 스피킹 성적 일정수준 이상 보유자, 본사이전지역 및 비수도권 지역인재, 양성평등",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-073",
+      "importance": 2,
+      "category": "가점",
+      "title": "우대사항 삭제: 2. 사회형평, 보훈특별",
+      "change_type": "removed",
+      "prev_value": "2. 사회형평, 보훈특별",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-074",
+      "importance": 2,
+      "category": "가점",
+      "title": "우대사항 삭제: - 장애인, 취업지원대상자, 기초생활수급자, 북한이탈주민, 다문화가족의 자녀, 자립준비청년, 발전소 주변지역 주민 및 방폐장유치지역 가점 해당자, 자격 및 면허 보유자, 영어 스피킹 성적 일정수준 이상 보유자, 체험형인턴 사회형평전형(장애인, 취업지원대상자) 수료자",
+      "change_type": "removed",
+      "prev_value": "- 장애인, 취업지원대상자, 기초생활수급자, 북한이탈주민, 다문화가족의 자녀, 자립준비청년, 발전소 주변지역 주민 및 방폐장유치지역 가점 해당자, 자격 및 면허 보유자, 영어 스피킹 성적 일정수준 이상 보유자, 체험형인턴 사회형평전형(장애인, 취업지원대상자) 수료자",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-075",
+      "importance": 2,
+      "category": "가점",
+      "title": "우대사항 추가: 1. 가점: 1, 2차 전형에 가점 유형별로 적용(가점 적용 비율 모집요강 참고)",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "1. 가점: 1, 2차 전형에 가점 유형별로 적용(가점 적용 비율 모집요강 참고)",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-076",
+      "importance": 2,
+      "category": "가점",
+      "title": "우대사항 추가: * 가점은 최고가점 1개만 적용하나 취업지원대상자는 중복해서 적용",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "* 가점은 최고가점 1개만 적용하나 취업지원대상자는 중복해서 적용",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-077",
+      "importance": 2,
+      "category": "가점",
+      "title": "우대사항 추가: * 취업지원대상자 가점은 관련법령에 의거 모집단위 및 응시분야별 선발예정인원이 4명 이상인 분야에 한정하여 적용(4명 미만인 경우 동점자 처리 시, 우선순위로만 적용)",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "* 취업지원대상자 가점은 관련법령에 의거 모집단위 및 응시분야별 선발예정인원이 4명 이상인 분야에 한정하여 적용(4명 미만인 경우 동점자 처리 시, 우선순위로만 적용)",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-078",
+      "importance": 2,
+      "category": "가점",
+      "title": "우대사항 추가: ※ 기타 자세한 사항은 모집요강 참조",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "※ 기타 자세한 사항은 모집요강 참조",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    }
+  ],
+  "change_groups": [
+    {
+      "id": "group-stage1-008",
+      "category": "전형",
+      "member_ids": [
+        "stage1-009",
+        "stage1-018",
+        "stage1-019",
+        "stage1-008",
+        "stage1-010",
+        "stage1-011",
+        "stage1-012",
+        "stage1-015",
+        "stage1-016",
+        "stage1-020",
+        "stage1-022",
+        "stage1-023",
+        "stage1-024",
+        "stage1-025",
+        "stage1-026"
+      ],
+      "shared_terms": [
+        "자기소개서",
+        "적격",
+        "가점",
+        "자격",
+        "차전형",
+        "선발"
+      ]
+    },
+    {
+      "id": "group-stage1-040",
+      "category": "자격",
+      "member_ids": [
+        "stage1-040",
+        "stage1-041",
+        "stage1-042"
+      ],
+      "shared_terms": [
+        "일반모집",
+        "TOEIC스피킹",
+        "TOEIC",
+        "IM"
+      ]
+    },
+    {
+      "id": "group-stage1-007",
+      "category": "전형",
+      "member_ids": [
+        "stage1-007",
+        "stage1-014"
+      ],
+      "shared_terms": [
+        "NCS직무역량검사",
+        "가점"
+      ]
+    },
+    {
+      "id": "group-stage1-032",
+      "category": "자격",
+      "member_ids": [
+        "stage1-032",
+        "stage1-062"
+      ],
+      "shared_terms": [
+        "제한없음"
+      ]
+    },
+    {
+      "id": "group-stage1-035",
+      "category": "자격",
+      "member_ids": [
+        "stage1-035",
+        "stage1-036",
+        "stage1-045",
+        "stage1-052",
+        "stage1-053",
+        "stage1-054",
+        "stage1-055",
+        "stage1-057",
+        "stage1-061"
+      ],
+      "shared_terms": [
+        "병역의무",
+        "불이행자",
+        "해당하지",
+        "병역법",
+        "않는",
+        "조에"
+      ]
+    },
+    {
+      "id": "group-stage1-038",
+      "category": "자격",
+      "member_ids": [
+        "stage1-038",
+        "stage1-039",
+        "stage1-043",
+        "stage1-046"
+      ],
+      "shared_terms": [
+        "외국어",
+        "OPIc",
+        "HSK",
+        "JPT",
+        "오픽"
+      ]
+    },
+    {
+      "id": "group-stage1-048",
+      "category": "자격",
+      "member_ids": [
+        "stage1-048",
+        "stage1-064"
+      ],
+      "shared_terms": [
+        "신규채용자"
+      ]
+    },
+    {
+      "id": "group-stage1-050",
+      "category": "자격",
+      "member_ids": [
+        "stage1-050",
+        "stage1-051"
+      ],
+      "shared_terms": [
+        "고등학교",
+        "졸업"
+      ]
+    },
+    {
+      "id": "group-stage1-072",
+      "category": "가점",
+      "member_ids": [
+        "stage1-072",
+        "stage1-074",
+        "stage1-076",
+        "stage1-077"
+      ],
+      "shared_terms": [
+        "기초생활수급자",
+        "사회형평전형",
+        "체험형인턴",
+        "수료자",
+        "취업지원대상자",
+        "가점"
+      ]
+    },
+    {
+      "id": "group-stage1-075",
+      "category": "가점",
+      "member_ids": [
+        "stage1-075",
+        "stage1-078"
+      ],
+      "shared_terms": [
+        "모집요강"
+      ]
+    }
+  ],
+  "notice_info": {
+    "period": {
+      "start": "2026.07.23",
+      "end": "2026.08.07"
+    },
+    "rules": [
+      {
+        "topic": "어학성적",
+        "text": "유효성적: 입사지원서 접수마감일 기준 최근 2년 이내 국내 정기시험 성적에 한하며(단, TOEFL은 국외 응시 성적 가능), 해외 응시·조회불가 성적·특별시험 성적 등은 불인정"
+      },
+      {
+        "topic": "어학성적",
+        "text": "단, 공무원채용시스템(구. 통합채용포털)에 등록된 인정 영어성적(TOEIC, TEPS, TOEFL(iBT), TOEIC스피킹, TEPS스피킹, OPIc(영어))의 경우, 공무원채용시스템(구. 통합채용포털)에서 인정하는 유효기간을 적용"
+      },
+      {
+        "topic": "병역",
+        "text": "(현역의 경우, 2차 전형 면접 시작일 전일까지 전역 가능한 자 포함)"
+      },
+      {
+        "topic": "학력",
+        "text": "재학생: 고등학교 재학 중으로, '27년 1~2월 졸업 예정인 자"
+      },
+      {
+        "topic": "학력",
+        "text": "전문대·대학에 재학 중인 경우에도 지원 가능하나, 졸업예정자*는 지원 불가"
+      },
+      {
+        "topic": "학력",
+        "text": "졸업예정자: 최종학기를 이수(등록)한 자"
+      },
+      {
+        "topic": "연령",
+        "text": "연령: 제한없음(단, 당사 정년은 만 60세임)"
+      },
+      {
+        "topic": "재직",
+        "text": "지원서 접수마감일 현재 한국수력원자력 4직급 직원으로 재직 중이지 않은 자"
+      }
+    ],
+    "submissions": [],
+    "benefits": [
+      {
+        "section": "",
+        "name": "가점",
+        "benefit": "1, 2차 전형에 가점 유형별로 적용(가점 적용 비율 모집요강 참고)",
+        "notes": [],
+        "change": "new",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "장애인",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "취업지원대상자",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "기초생활수급대상자",
+        "benefit": null,
+        "notes": [],
+        "change": "new",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "북한이탈주민",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "다문화가족의 자녀",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "자립준비청년",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "발전소 주변지역 주민 및 방폐장유치지역 가점 해당자",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "자격 및 면허 보유자",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "영어 스피킹 성적 일정수준 이상 보유자",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "본사이전지역 및 비수도권 지역인재",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "양성평등",
+        "benefit": null,
+        "notes": [
+          "가점은 최고가점 1개만 적용하나 취업지원대상자는 중복해서 적용",
+          "취업지원대상자 가점은 관련법령에 의거 모집단위 및 응시분야별 선발예정인원이 4명 이상인 분야에 한정하여 적용(4명 미만인 경우 동점자 처리 시, 우선순위로만 적용)",
+          "기타 자세한 사항은 모집요강 참조"
+        ],
+        "change": "same",
+        "prev_benefit": null
+      }
+    ]
+  },
+  "units": [],
+  "competition": {
+    "published": false,
+    "prev": null,
+    "curr": null,
+    "note": "기관 미공시",
+    "checked_at": null
+  },
+  "requirements": {
+    "tracks": [
+      "기계",
+      "전기"
+    ],
+    "regions": [
+      "강원",
+      "경기",
+      "경남",
+      "경북",
+      "부산",
+      "울산",
+      "전남광주",
+      "전북",
+      "충북"
+    ],
+    "certificates": [
+      {
+        "name": "기계 분야 관련 기능사 이상 자격증 소지 필수 (붙임4 지원가능 자격증)",
+        "kind": "required",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 2,
+            "quote": "○ 선발 분야 관련 기능사 이상 자격증 소지자(붙임4 참조)",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 20,
+            "quote": "※ 상기 자격증 소지자의 경우 해당분야 지원 가능",
+            "verified": true
+          }
+        ],
+        "track": "기계",
+        "match": {
+          "items": [
+            "가스",
+            "가스텅스텐아크용접",
+            "건설기계설비",
+            "건설기계정비",
+            "공유압",
+            "공조냉동기계",
+            "궤도장비정비",
+            "금속가공",
+            "금속재료",
+            "금속재료시험",
+            "금형",
+            "금형제작",
+            "기계",
+            "기계가공",
+            "기계가공조립",
+            "기계설계",
+            "기계안전",
+            "기계정비",
+            "기계조립",
+            "농기계정비",
+            "농업기계",
+            "농업기계정비",
+            "누설비파괴검사",
+            "동력기계정비",
+            "메카트로닉스",
+            "반도체설비보전",
+            "반도체장비유지보수",
+            "방사선비파괴검사",
+            "배관",
+            "비파괴검사",
+            "사출금형",
+            "사출금형설계",
+            "산업기계설비",
+            "산업안전",
+            "산업위생관리",
+            "생산자동화",
+            "선박기관정비",
+            "선체건조",
+            "선체설계",
+            "설비보전",
+            "소방설비(기계분야)",
+            "스마트공장",
+            "승강기",
+            "압연",
+            "에너지관리",
+            "연삭",
+            "열처리",
+            "와전류비파괴검사",
+            "용접",
+            "이륜자동차정비",
+            "이산화탄소가스아크용접",
+            "일반기계",
+            "자기비파괴검사",
+            "자동차검사",
+            "자동차보수도장",
+            "자동차정비",
+            "자동차차체수리",
+            "자동화설비",
+            "전산응용기계제도",
+            "전산응용조선제도",
+            "전자부품장착",
+            "정밀측정",
+            "제강",
+            "제선",
+            "차량",
+            "철도차량정비",
+            "초음파비파괴검사",
+            "침투비파괴검사",
+            "컴퓨터응용가공",
+            "컴퓨터응용밀링",
+            "컴퓨터응용선반",
+            "특수용접",
+            "판금제관",
+            "표면실장장비",
+            "표면처리",
+            "프레스금형(설계)",
+            "피복아크용접",
+            "항공",
+            "항공기관정비",
+            "항공기정비",
+            "항공기체정비",
+            "항공장비정비",
+            "항공전기·전자정비",
+            "항공전자정비"
+          ],
+          "grades": [
+            "기능사",
+            "산업기사",
+            "기사",
+            "기능장",
+            "기술사"
+          ]
+        }
+      },
+      {
+        "name": "전기·전자 분야 관련 기능사 이상 자격증 소지 필수 (붙임4 지원가능 자격증)",
+        "kind": "required",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 2,
+            "quote": "○ 선발 분야 관련 기능사 이상 자격증 소지자(붙임4 참조)",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 20,
+            "quote": "※ 상기 자격증 소지자의 경우 해당분야 지원 가능",
+            "verified": true
+          }
+        ],
+        "track": "전기",
+        "match": {
+          "items": [
+            "3D프린터개발",
+            "3D프린터운용",
+            "건축전기설비",
+            "광학",
+            "광학기기",
+            "무선설비",
+            "발송배전",
+            "방송통신",
+            "산업계측제어",
+            "생산자동화",
+            "소방설비(전기분야)",
+            "승강기",
+            "의료전자",
+            "임베디드",
+            "자동화설비",
+            "전기",
+            "전기안전",
+            "전기응용",
+            "전기철도",
+            "전자",
+            "전자계산기",
+            "전자계산기제어",
+            "전자기기",
+            "전자응용",
+            "전자캐드",
+            "전파전자통신",
+            "정보기기운용",
+            "정보처리",
+            "정보통신",
+            "철도신호",
+            "철도전기신호",
+            "컴퓨터시스템",
+            "통신기기",
+            "통신선로",
+            "프로그래밍"
+          ],
+          "grades": [
+            "기능사",
+            "산업기사",
+            "기사",
+            "기능장",
+            "기술사"
+          ],
+          "names": [
+            "전기공사"
+          ]
+        }
+      },
+      {
+        "name": "한국어 능력 우수자 가점 (KBS한국어능력시험 2+급 이상 / 한국실용글쓰기 790점 이상)",
+        "kind": "bonus",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 23,
+            "quote": "2점 KBS한국어능력시험 2+급 이상 / 한국실용글쓰기 790점 이상",
+            "verified": true
+          }
+        ],
+        "points": 2,
+        "unit": "점",
+        "match": {
+          "names": [
+            "KBS한국어능력시험 2+급 이상",
+            "한국실용글쓰기 790점 이상"
+          ]
+        }
+      },
+      {
+        "name": "한국어 능력 가점 (KBS한국어능력시험 3+급 이상 / 한국실용글쓰기 630점 이상)",
+        "kind": "bonus",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 23,
+            "quote": "1점 KBS한국어능력시험 3+급 이상 / 한국실용글쓰기 630점 이상",
+            "verified": true
+          }
+        ],
+        "points": 1,
+        "unit": "점",
+        "match": {
+          "names": [
+            "KBS한국어능력시험 3+급 이상",
+            "한국실용글쓰기 630점 이상"
+          ]
+        }
+      },
+      {
+        "name": "한국사능력검정시험 2급 이상 가점",
+        "kind": "bonus",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 23,
+            "quote": "2점 한국사능력검정시험 2급 이상",
+            "verified": true
+          }
+        ],
+        "points": 2,
+        "unit": "점",
+        "match": {
+          "names": [
+            "한국사능력검정시험 2급 이상"
+          ]
+        }
+      },
+      {
+        "name": "한국사능력검정시험 3급 이상 가점",
+        "kind": "bonus",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 23,
+            "quote": "1점 한국사능력검정시험 3급 이상",
+            "verified": true
+          }
+        ],
+        "points": 1,
+        "unit": "점",
+        "match": {
+          "names": [
+            "한국사능력검정시험 3급 이상"
+          ]
+        }
+      },
+      {
+        "name": "IT 자격 가점 (컴퓨터활용능력 1급 / 사무자동화산업기사)",
+        "kind": "bonus",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 23,
+            "quote": "IT 2점 컴퓨터활용능력(대한상공회의소) 1급/사무자동화산업기사",
+            "verified": true
+          }
+        ],
+        "points": 2,
+        "unit": "점",
+        "match": {
+          "names": [
+            "컴퓨터활용능력 1급",
+            "사무자동화산업기사"
+          ]
+        }
+      },
+      {
+        "name": "영어스피킹 가점 (TOEIC스피킹 AM 이상 / TEPS스피킹 74점 이상 / OPIc AL 이상)",
+        "kind": "bonus",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 23,
+            "quote": "2점 TOEIC스피킹 AM 이상/ TEPS스피킹 74점 이상/ OPIc AL 이상",
+            "verified": true
+          }
+        ],
+        "points": 2,
+        "unit": "점",
+        "match": {
+          "names": [
+            "TOEIC스피킹 AM 이상",
+            "TEPS스피킹 74점 이상",
+            "OPIc AL 이상"
+          ]
+        }
+      },
+      {
+        "name": "영어스피킹 가점 (TOEIC스피킹 AL 이상 / TEPS스피킹 68점 이상 / OPIc IH 이상)",
+        "kind": "bonus",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 23,
+            "quote": "1점 TOEIC스피킹 AL 이상/ TEPS스피킹 68점 이상/ OPIc IH 이상",
+            "verified": true
+          }
+        ],
+        "points": 1,
+        "unit": "점",
+        "match": {
+          "names": [
+            "TOEIC스피킹 AL 이상",
+            "TEPS스피킹 68점 이상",
+            "OPIc IH 이상"
+          ]
+        }
+      },
+      {
+        "name": "변리사 (공통) 가점",
+        "kind": "bonus",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 23,
+            "quote": "공통 변리사",
+            "verified": true
+          }
+        ],
+        "points": 10,
+        "unit": "점",
+        "match": {
+          "names": [
+            "변리사"
+          ]
+        }
+      },
+      {
+        "name": "기계 분야 기술사·기능장·기사 등 고급자격 가점",
+        "kind": "bonus",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 23,
+            "quote": "10점",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 23,
+            "quote": "(기사·기능장·",
+            "verified": true
+          }
+        ],
+        "track": "기계",
+        "points": 10,
+        "unit": "점",
+        "match": {
+          "items": [
+            "가스",
+            "건설기계설비",
+            "건설기계정비",
+            "공조냉동기계",
+            "궤도장비정비",
+            "금속가공",
+            "금속재료",
+            "금형",
+            "금형제작",
+            "기계",
+            "기계가공",
+            "기계설계",
+            "기계안전",
+            "농업기계",
+            "누설비파괴검사",
+            "메카트로닉스",
+            "방사선비파괴검사",
+            "배관",
+            "비파괴검사",
+            "사출금형",
+            "산업기계설비",
+            "산업안전",
+            "산업위생관리",
+            "설비보전",
+            "소방설비[기계분야]",
+            "승강기",
+            "압연",
+            "에너지관리",
+            "와전류비파괴검사",
+            "용접",
+            "일반기계",
+            "자기비파괴검사",
+            "자동차검사",
+            "자동차정비",
+            "제강",
+            "제선",
+            "차량",
+            "철도차량정비",
+            "초음파비파괴검사",
+            "침투비파괴검사",
+            "판금제관",
+            "표면처리",
+            "프레스금형",
+            "항공"
+          ],
+          "grades": [
+            "기술사",
+            "기능장",
+            "기사"
+          ]
+        }
+      },
+      {
+        "name": "전기·전자 분야 기술사·기능장·기사 등 고급자격 가점",
+        "kind": "bonus",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 23,
+            "quote": "10점",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 23,
+            "quote": "(기사·기능장·",
+            "verified": true
+          }
+        ],
+        "track": "전기",
+        "points": 10,
+        "unit": "점",
+        "match": {
+          "items": [
+            "건축전기설비",
+            "광학",
+            "무선설비",
+            "발송배전",
+            "방송통신",
+            "산업계측제어",
+            "소방설비[전기분야]",
+            "승강기",
+            "임베디드",
+            "전기",
+            "전기공사",
+            "전기안전",
+            "전기응용",
+            "전기철도",
+            "전자",
+            "전자계산기",
+            "전자기기",
+            "전자응용",
+            "전파전자통신",
+            "정보처리",
+            "정보통신",
+            "철도신호",
+            "컴퓨터시스템"
+          ],
+          "grades": [
+            "기술사",
+            "기능장",
+            "기사"
+          ]
+        }
+      },
+      {
+        "name": "기계 분야 산업기사 가점",
+        "kind": "bonus",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 23,
+            "quote": "5점",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 23,
+            "quote": "(산업기사)",
+            "verified": true
+          }
+        ],
+        "track": "기계",
+        "points": 5,
+        "unit": "점",
+        "match": {
+          "items": [
+            "가스",
+            "건설기계설비",
+            "건설기계정비",
+            "공조냉동기계",
+            "궤도장비정비",
+            "금속재료",
+            "기계설계",
+            "기계가공조립",
+            "기계정비",
+            "기계조립",
+            "농업기계",
+            "메카트로닉스",
+            "방사선비파괴검사",
+            "배관",
+            "사출금형",
+            "산업안전",
+            "산업위생관리",
+            "생산자동화",
+            "설비보전",
+            "소방설비[기계분야]",
+            "스마트공장",
+            "승강기",
+            "에너지관리",
+            "용접",
+            "자기비파괴검사",
+            "자동차검사",
+            "자동차정비",
+            "자동화설비",
+            "전자부품장착",
+            "정밀측정",
+            "컴퓨터응용가공",
+            "초음파비파괴검사",
+            "침투비파괴검사",
+            "판금제관",
+            "표면처리",
+            "프레스금형",
+            "항공"
+          ],
+          "grades": [
+            "산업기사"
+          ]
+        }
+      },
+      {
+        "name": "전기·전자 분야 산업기사 가점",
+        "kind": "bonus",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 23,
+            "quote": "5점",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 23,
+            "quote": "(산업기사)",
+            "verified": true
+          }
+        ],
+        "track": "전기",
+        "points": 5,
+        "unit": "점",
+        "match": {
+          "items": [
+            "3D프린터개발",
+            "광학기기",
+            "무선설비",
+            "방송통신",
+            "생산자동화",
+            "소방설비[전기분야]",
+            "승강기",
+            "자동화설비",
+            "전기",
+            "전기공사",
+            "전기철도",
+            "전자",
+            "전자계산기",
+            "전자계산기제어",
+            "전파전자통신",
+            "정보처리",
+            "정보통신",
+            "철도신호",
+            "통신선로"
+          ],
+          "grades": [
+            "산업기사"
+          ]
+        }
+      },
+      {
+        "name": "기계 분야 기능사 가점",
+        "kind": "bonus",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 24,
+            "quote": "3점 자동차정비, 자동차차체수리, 자동화설비, 전산응용기계제도, 전산응용조선제도,",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 24,
+            "quote": "(기능사) 전자부품장착, 정밀측정, 제강, 제선, 철도차량정비, 초음파비파괴검사,",
+            "verified": true
+          }
+        ],
+        "track": "기계",
+        "points": 3,
+        "unit": "점",
+        "match": {
+          "items": [
+            "가스",
+            "가스텅스텐아크용접",
+            "건설기계정비",
+            "공유압",
+            "공조냉동기계",
+            "궤도장비정비",
+            "금속재료시험",
+            "금형",
+            "기계가공조립",
+            "기계정비",
+            "농기계정비",
+            "농업기계정비",
+            "동력기계정비",
+            "메카트로닉스",
+            "반도체설비보전",
+            "반도체장비유지보수",
+            "방사선비파괴검사",
+            "배관",
+            "생산자동화",
+            "선박기관정비",
+            "선체건조",
+            "선체설계",
+            "설비보전",
+            "스마트공장",
+            "승강기",
+            "압연",
+            "에너지관리",
+            "연삭",
+            "열처리",
+            "용접",
+            "이륜자동차정비",
+            "이산화탄소가스아크용접",
+            "자기비파괴검사",
+            "자동차검사",
+            "자동차보수도장",
+            "자동차정비",
+            "자동차차체수리",
+            "자동화설비",
+            "전산응용기계제도",
+            "전산응용조선제도",
+            "전자부품장착",
+            "정밀측정",
+            "제강",
+            "제선",
+            "철도차량정비",
+            "초음파비파괴검사",
+            "침투비파괴검사",
+            "컴퓨터응용밀링",
+            "컴퓨터응용선반",
+            "특수용접",
+            "판금제관",
+            "표면실장장비",
+            "표면처리",
+            "피복아크용접",
+            "항공기관정비",
+            "항공기정비",
+            "항공기체정비",
+            "항공장비정비",
+            "항공전기·전자정비",
+            "항공전자정비"
+          ],
+          "grades": [
+            "기능사"
+          ]
+        }
+      },
+      {
+        "name": "전기·전자 분야 기능사 가점",
+        "kind": "bonus",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 24,
+            "quote": "3D프린터운용, 광학, 무선설비, 방송통신, 생산자동화, 승강기, 의료전자, 임베디드,",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 24,
+            "quote": "정보기기운용, 정보처리, 정보통신, 철도전기신호, 통신기기, 통신선로, 프로그래밍",
+            "verified": true
+          }
+        ],
+        "track": "전기",
+        "points": 3,
+        "unit": "점",
+        "match": {
+          "items": [
+            "3D프린터운용",
+            "광학",
+            "무선설비",
+            "방송통신",
+            "생산자동화",
+            "승강기",
+            "의료전자",
+            "임베디드",
+            "자동화설비",
+            "전기",
+            "전자",
+            "전자계산기",
+            "전자기기",
+            "전자캐드",
+            "전파전자통신",
+            "정보기기운용",
+            "정보처리",
+            "정보통신",
+            "철도전기신호",
+            "통신기기",
+            "통신선로",
+            "프로그래밍"
+          ],
+          "grades": [
+            "기능사"
+          ]
+        }
+      }
+    ],
+    "majors": [
+      {
+        "name": "전공·학력 제한 없음 (고졸 학력, 대학 졸업예정자는 지원 불가)",
+        "kind": "accepted",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 2,
+            "quote": "○ 졸업생: 최종 학력이 ‘고등학교 졸업’인 자",
+            "verified": true
+          }
+        ],
+        "track": "기계",
+        "unrestricted": true
+      },
+      {
+        "name": "전공·학력 제한 없음 (고졸 학력, 대학 졸업예정자는 지원 불가)",
+        "kind": "accepted",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 2,
+            "quote": "○ 졸업생: 최종 학력이 ‘고등학교 졸업’인 자",
+            "verified": true
+          }
+        ],
+        "track": "전기",
+        "unrestricted": true
+      }
+    ],
+    "manual_review_conditions": [],
+    "units": [
+      {
+        "name": "재학생(기계)",
+        "track": "기계",
+        "tracks": [
+          "기계"
+        ],
+        "kind": "condition",
+        "note": "고등학교 재학 중으로 2027년 1~2월 졸업 예정인 자만 지원 가능",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 2,
+            "quote": "○ 재학생: 고등학교 재학 중으로, ʼ27년 1~2월 졸업 예정인 자",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "name": "재학생(전기전자)",
+        "track": "전기",
+        "tracks": [
+          "전기"
+        ],
+        "kind": "condition",
+        "note": "고등학교 재학 중으로 2027년 1~2월 졸업 예정인 자만 지원 가능",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 2,
+            "quote": "○ 재학생: 고등학교 재학 중으로, ʼ27년 1~2월 졸업 예정인 자",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "name": "졸업생(기계)",
+        "track": "기계",
+        "tracks": [
+          "기계"
+        ],
+        "kind": "condition",
+        "note": "최종 학력이 고등학교 졸업인 자만 지원 가능",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 2,
+            "quote": "○ 졸업생: 최종 학력이 ‘고등학교 졸업’인 자",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "name": "졸업생(전기전자)",
+        "track": "전기",
+        "tracks": [
+          "전기"
+        ],
+        "kind": "condition",
+        "note": "최종 학력이 고등학교 졸업인 자만 지원 가능",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 2,
+            "quote": "○ 졸업생: 최종 학력이 ‘고등학교 졸업’인 자",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "common_checks": [
+      {
+        "text": "영어 성적 필수: TOEIC 500점 이상 또는 TOEIC스피킹 IM2 이상 등 (TOEIC, TEPS, TOEFL(iBT), TOEIC스피킹, TEPS스피킹, OPIc 중 1개, 접수마감일 기준 최근 2년 이내 성적). 장애인은 면제",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 2,
+            "quote": "- TOEIC 기준 500점 이상 또는 TOEIC스피킹 기준 IM2 이상(붙임1 참조)",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 2,
+            "quote": "※ 장애인의 경우 영어 자격요건 면제",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "병역의무 불이행자가 아니어야 함 (현역은 2차 전형 면접 시작일 전일까지 전역 가능한 자 포함)",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 2,
+            "quote": "○ 병역법 제76조에 따라 병역의무 불이행자에 해당하지 않는 자",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "연령 제한 없음 (당사 정년은 만 60세)",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 2,
+            "quote": "연 령 ○ 제한 없음(단, 당사 정년은 만 60세임)",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "2026년도 제3차 신입사원(대졸수준) 선발에 지원하지 않은 자 (동시 지원 불가)",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 2,
+            "quote": "○ 2026년도 제3차 신입사원(대졸수준) 선발에 지원하지 않은 자(동시 지원 불가)",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "전문대·대학 졸업예정자(최종학기 이수·등록자) 및 학점은행 80학점 이상 이수(예정)자는 지원 불가",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 2,
+            "quote": "※ 전문대･대학에 재학 중인 경우에도 지원 가능하나, 졸업예정자*는 지원 불가",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 2,
+            "quote": "* 입사일 전 최종학기를 이수(등록)하는 자는 합격 제외",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "채용 결격사유(금고 이상 형, 파면·해임 이력 등)에 해당하지 않아야 함",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "302994",
+            "page": 3,
+            "quote": "1. 피성년후견인 또는 파산선고를 받고 복권되지 아니한 자",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "region_note": null,
+    "bonus_rule": {
+      "text": "국가기술자격 가점은 최대 3개까지 인정하며, 동일종류 자격증은 상위등급만 인정한다. 동일분야 내 한국어·한국사·영어스피킹 공통 자격은 1개만 인정하고, 영어스피킹 가점은 영어성적과 중복 인정된다.",
+      "evidence": [
+        {
+          "side": "curr",
+          "notice_sn": "302994",
+          "page": 24,
+          "quote": "※ 최대 3개까지 인정(단, 동일종류 자격증*은 상위등급 자격증만 인정)",
+          "verified": true
+        },
+        {
+          "side": "curr",
+          "notice_sn": "302994",
+          "page": 23,
+          "quote": "※ 동일분야 내 중복 자격증이 있는 경우 1개만 인정(ex: KBS한국어능력시험 2+급 이상,",
+          "verified": true
+        }
+      ]
+    },
+    "reviewed": {
+      "reviewed_at": "2026-11-30",
+      "reviewer": "AI 자동 추출(claude-sonnet-5-5), 인용 원문 대조 통과분만 · 사람 확인 전",
+      "scope": "고졸수준 일반전형 기계·전기전자 분야(재학생/졸업생)"
+    }
+  },
+  "tier": "auto",
+  "category": "시장형"
+}

@@ -87,7 +87,7 @@
       "name": "한국수력원자력",
       "category": "시장형",
       "aliases": [],
-      "pblntInstCd": null,
+      "pblntInstCd": "C0220",
       "tier": "verified",
       "core_pair_id": "khnp-2025-2026-round3"
     },
@@ -103,7 +103,7 @@
       "name": "한국중부발전",
       "category": "시장형",
       "aliases": [],
-      "pblntInstCd": null,
+      "pblntInstCd": "C0259",
       "tier": "verified",
       "core_pair_id": "komipo-2025-2026-round2"
     },

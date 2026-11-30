@@ -1,0 +1,131 @@
+{
+  "resultCode": 200,
+  "resultMsg": "성공했습니다.",
+  "result": {
+    "recrutPblntSn": 304768,
+    "pblntInstCd": "C0247",
+    "pbadmsStdInstCd": "B410002",
+    "instNm": "한국전력공사",
+    "ncsCdLst": "R600002,R600005,R600025",
+    "ncsCdNmLst": "경영.회계.사무,법률.경찰.소방.교도.국방,연구",
+    "hireTypeLst": "R1010",
+    "hireTypeNmLst": "정규직",
+    "workRgnLst": "R3010,R3012,R3027",
+    "workRgnNmLst": "서울,대전,전남광주",
+    "recrutSe": "R2030",
+    "recrutSeNm": "신입+경력",
+    "prefCondCn": "취업지원대상자, 지원자격 우대사항 해당자 ※ 자세한 사항은 첨부파일의 공고문 참조",
+    "recrutNope": 4,
+    "pbancBgngYmd": "20260908",
+    "pbancEndYmd": "20260922",
+    "recrutPbancTtl": "2026년도 제4차 전문직원 채용공고",
+    "srcUrl": "http://recruit.kepco.co.kr",
+    "replmprYn": "N",
+    "aplyQlfcCn": "1. 공통사항\r\n○ 연 령 : 제한 없음\r\n※ 단, 합격예정자의 연령이 공사의 정년(60세)을 경과한 경우 계약기간은 1년 단위로 함\r\n○ 병역사항 : 병역법 제 76조에서 정한 병역의무 불이행 사실이 없는 자\r\n○ 기타사항\r\n  - 당사 인사관리규정 제11조의 결격사유가 없는 자\r\n  - 최종 합격자 발표 후 3개월 이내 입사 가능한 자\r\n\r\n2. 분야별 응시자격\r\n○ 전력설비영상진단 기술개발담당\r\n ① 관련학과 석사학위 이상 소지자 또는 컴퓨터비전분야 박사 학위 소지자\r\n ② 컴퓨터비전분야 실무경력 보유자\r\n   - 관련학과 석사학위 이상 소지자 : 컴퓨터비전분야 실무경력 4년 이상\r\n   - 컴퓨터비전분야 박사 학위 소지자 : 컴퓨터비전분야 실무경력 2년 이상\r\n○ 국제계약담당\r\n ① 로스쿨 졸업자\r\n ② 영미권 변호사 자격증 소지자\r\n○ 국제재무담당\r\n ① KICPA, AICPA, 세무사 중 1개 이상 자격증 보유자\r\n ② 회계법인 또는 상장사 회계업무 실무경력 2년 이상\r\n  ※ KICPA의 경우 필수 경력 조건 적용 제외\r\n\r\n※ 자세한 사항은 붙임의 채용공고문 참조",
+    "disqlfcRsn": "1. 공통사항\r\n○ 병역사항 : 병역법 제 76조에서 정한 병역의무 불이행 사실이 있는 자\r\n○ 기타사항\r\n  - 당사 인사관리규정 제11조의 결격사유가 있는 자\r\n  - 최종 합격자 발표 후 3개월 이내 입사 불가한 자\r\n2. 분야별 응시자격 미충족자\r\n\r\n※ 자세한 사항은 붙임의 채용공고문 참조",
+    "scrnprcdrMthdExpln": "○ 1차전형(5배수) : 서류심사(자기소개서, 경력 등 종합평가) 100점, 인성·인재상·조직적합도 검사 : 적/부 판정\r\n○ 2차전형(1배수) : 종합면접(전문성, 조직적합도, 업무계획 등 종합평가) 100점\r\n\r\n※ 자세한 사항은 붙임의 채용공고문 참조",
+    "prefCn": "1. 취업지원대상자 : 동점자 처리시 우대\r\n2. 분야별 우대자격\r\n○ 전력설비영상진단 기술개발담당\r\n ① 영상분석 솔루션의 PoC부터 상용화까지 전주기 수행 경험\r\n ② 컴퓨터비전분야 연구과제 책임자급 경력 5년 이상인 자\r\n ③ 컴퓨터비전분야 기술 SCI급 논문 2건 이상 또는 특허출원 5건 이상\r\n○ 국제계약담당\r\n ① 해외변호사 업무경력(3년 이상)\r\n ② 원자력, 발전, EPC분야 및 클레임 경력자\r\n ③ 로스쿨 졸업자 중 JD 학위 보유자\r\n○ 국제재무담당\r\n ① 연결결산 분야 업무경험자\r\n\r\n※ 자세한 사항은 붙임의 채용공고문 참조",
+    "acbgCondLst": "R7010,R7060,R7070",
+    "acbgCondNmLst": "학력무관,석사,박사",
+    "nonatchRsn": null,
+    "ongoingYn": null,
+    "decimalDay": -69,
+    "files": [
+      {
+        "recrutAtchFileNo": 3073862,
+        "sortNo": 3,
+        "atchFileNm": "★ 입사지원서.pdf",
+        "atchFileType": "B",
+        "url": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3073862"
+      },
+      {
+        "recrutAtchFileNo": 3073863,
+        "sortNo": 4,
+        "atchFileNm": "★ 직무설명자료.pdf",
+        "atchFileType": "C",
+        "url": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3073863"
+      },
+      {
+        "recrutAtchFileNo": 3073869,
+        "sortNo": 5,
+        "atchFileNm": "★ 2026년도 제4차 전문직원 채용공고.pdf",
+        "atchFileType": "A",
+        "url": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3073869"
+      }
+    ],
+    "steps": [
+      {
+        "recrutStepSn": 1266640,
+        "recrutPblntSn": 304768,
+        "recrutPbancTtl": "전력설비영상진단 기술개발 담당",
+        "recrutNope": null,
+        "aplyNope": null,
+        "cmpttRt": null,
+        "rsnOcrnYmd": null,
+        "sortNo": 0,
+        "minStepSn": 1266640,
+        "maxStepSn": 1266641
+      },
+      {
+        "recrutStepSn": 1266641,
+        "recrutPblntSn": 304768,
+        "recrutPbancTtl": "전력설비영상진단 기술개발 담당",
+        "recrutNope": null,
+        "aplyNope": null,
+        "cmpttRt": 0.0,
+        "rsnOcrnYmd": null,
+        "sortNo": 0,
+        "minStepSn": 1266640,
+        "maxStepSn": 1266641
+      },
+      {
+        "recrutStepSn": 1266642,
+        "recrutPblntSn": 304768,
+        "recrutPbancTtl": "국제계약담당",
+        "recrutNope": null,
+        "aplyNope": null,
+        "cmpttRt": null,
+        "rsnOcrnYmd": null,
+        "sortNo": 1,
+        "minStepSn": 1266642,
+        "maxStepSn": 1266643
+      },
+      {
+        "recrutStepSn": 1266643,
+        "recrutPblntSn": 304768,
+        "recrutPbancTtl": "국제계약담당",
+        "recrutNope": null,
+        "aplyNope": null,
+        "cmpttRt": 0.0,
+        "rsnOcrnYmd": null,
+        "sortNo": 1,
+        "minStepSn": 1266642,
+        "maxStepSn": 1266643
+      },
+      {
+        "recrutStepSn": 1266644,
+        "recrutPblntSn": 304768,
+        "recrutPbancTtl": "국제재무담당",
+        "recrutNope": null,
+        "aplyNope": null,
+        "cmpttRt": null,
+        "rsnOcrnYmd": null,
+        "sortNo": 2,
+        "minStepSn": 1266644,
+        "maxStepSn": 1266645
+      },
+      {
+        "recrutStepSn": 1266645,
+        "recrutPblntSn": 304768,
+        "recrutPbancTtl": "국제재무담당",
+        "recrutNope": null,
+        "aplyNope": null,
+        "cmpttRt": 0.0,
+        "rsnOcrnYmd": null,
+        "sortNo": 2,
+        "minStepSn": 1266644,
+        "maxStepSn": 1266645
+      }
+    ]
+  }
+}

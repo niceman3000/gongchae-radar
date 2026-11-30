@@ -1,0 +1,143 @@
+{
+  "resultCode": 200,
+  "resultMsg": "성공했습니다.",
+  "result": {
+    "recrutPblntSn": 305239,
+    "pblntInstCd": "C0247",
+    "pbadmsStdInstCd": "B410002",
+    "instNm": "한국전력공사",
+    "ncsCdLst": "R600002,R600019,R600020",
+    "ncsCdNmLst": "경영.회계.사무,전기.전자,정보통신",
+    "hireTypeLst": "R1010",
+    "hireTypeNmLst": "정규직",
+    "workRgnLst": "R3010,R3014,R3013,R3011,R3012,R3016,R3026,R3017,R3018,R3020,R3019,R3024,R3027,R3021,R3022,R3025",
+    "workRgnNmLst": "서울,부산,대구,인천,대전,울산,세종,경기,강원,충북,충남,전북,전남광주,경북,경남,제주",
+    "recrutSe": "R2010",
+    "recrutSeNm": "신입",
+    "prefCondCn": "취업지원대상자, 장애인 ※ 자세한 사항은 모집공고 참조",
+    "recrutNope": 20,
+    "pbancBgngYmd": "20260922",
+    "pbancEndYmd": "20261006",
+    "recrutPbancTtl": "2026년도 하반기 보훈 채용공고",
+    "srcUrl": "http://recruit.kepco.co.kr",
+    "replmprYn": "N",
+    "aplyQlfcCn": "1. 학력·전공\r\n○ 사무 : 제한 없음\r\n○ 배전, 송변전 : 관련학과 전공자 또는 해당분야 산업기사 이상 자격증 보유자\r\n○ ICT : 관련학과 전공자 또는 해당분야 기사 이상 자격증 보유자\r\n2. 외국어 : 영어, 일본어, 중국어 500점 이상(TOEIC 기준)\r\n○ 유효성적 : '24.11.18부터 응시하고 접수 마감일까지 발표한 국내 정기시험 성적만 인정\r\n(단, TOEIC, TOEIC-S, OPIc, TEPS, TEPS-S, JPT, HSK는 국가공무원 채용시스템에 등록된 어학성적에 한하여 유효기간을 시험의 실시연도 +5년까지 인정)\r\n3. 연령 : 제한없음(단, 공사 정년에 도달한 자는 지원불가)\r\n4. 병역 : 병역법 제76조에서 정한 병역의무 불이행 사실이 없는 자\r\n5. 기타\r\n○ 「국가유공자 등 예우 및 지원에 관한 법률 제29조」에 의한 취업지원대상자로서 광주지방보훈청으로부터 추천받은 자에 한함\r\n○ 당사 인사관리규정 제11조 신규채용자의 결격사유가 없는 자\r\n○ 지원서 접수 마감일 현재 한전 4직급 직원으로 재직 중이지 않은 자\r\n○ 입사일부터 즉시 근무 가능한 자\r\n○ 전국권(이전지역인재) 지원 시 광주광역시, 전라남도 소재 학교 졸업(예정)·중퇴·재학·휴학중인 자만 지원 가능\r\n* 대학까지의 최종학력 기준, 대학원 이상 제외\r\n\r\n※ 자세한 사항은 첨부파일의 공고문 참조",
+    "disqlfcRsn": "1. 연령 : 공사 정년에 도달한 자\r\n2. 병역 : 병역법 제76조에서 정한 병역의무 불이행 사실이 있는자\r\n3. 기타\r\n○ 「국가유공자 등 예우 및 지원에 관한 법률 제29조」에 의한 취업지원대상자로서 광주지방보훈청으로부터 추천 받지 않은 자\r\n○ 당사 인사관리규정 제11조 신규채용자의 결격사유가 있는 자\r\n○ 지원서 접수 마감일 현재 한전 4직급 직원으로 재직 중인 자\r\n○ 입사일부터 즉시 근무 불가능한 자\r\n○ 학력·전공, 외국어 등 미충족자\r\n\r\n※ 자세한 사항은 첨부파일의 공고문 참조",
+    "scrnprcdrMthdExpln": "[단일전형]\r\n○ 직무능력검사(100점)\r\n○ 인성,인재상,조직적합도 검사(적,부)\r\n○ 종합면접(100점)\r\n\r\n※ 자세한 사항은 첨부파일의 공고문 참조",
+    "prefCn": "○ 취업지원대상자(국가유공자 등) : 평가항목별 5~10% 가점\r\n○ 장애인 : 동점자 처리 시 우대\r\n\r\n※ 자세한 사항은 첨부파일의 공고문 참조",
+    "acbgCondLst": "R7010",
+    "acbgCondNmLst": "학력무관",
+    "nonatchRsn": null,
+    "ongoingYn": null,
+    "decimalDay": -55,
+    "files": [
+      {
+        "recrutAtchFileNo": 3076628,
+        "sortNo": 2,
+        "atchFileNm": "★ 2026년도 하반기 보훈 채용공고.pdf",
+        "atchFileType": "A",
+        "url": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3076628"
+      },
+      {
+        "recrutAtchFileNo": 3076629,
+        "sortNo": 3,
+        "atchFileNm": "★ 보훈채용_입사지원서.pdf",
+        "atchFileType": "B",
+        "url": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3076629"
+      },
+      {
+        "recrutAtchFileNo": 3076630,
+        "sortNo": 4,
+        "atchFileNm": "★ 보훈채용_직무설명자료.pdf",
+        "atchFileType": "C",
+        "url": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3076630"
+      }
+    ],
+    "steps": [
+      {
+        "recrutStepSn": 1274679,
+        "recrutPblntSn": 305239,
+        "recrutPbancTtl": "사무(본인)",
+        "recrutNope": null,
+        "aplyNope": null,
+        "cmpttRt": 0.0,
+        "rsnOcrnYmd": null,
+        "sortNo": 0,
+        "minStepSn": 1274679,
+        "maxStepSn": 1274679
+      },
+      {
+        "recrutStepSn": 1274680,
+        "recrutPblntSn": 305239,
+        "recrutPbancTtl": "사무(전국권일반)",
+        "recrutNope": null,
+        "aplyNope": null,
+        "cmpttRt": 0.0,
+        "rsnOcrnYmd": null,
+        "sortNo": 1,
+        "minStepSn": 1274680,
+        "maxStepSn": 1274680
+      },
+      {
+        "recrutStepSn": 1274681,
+        "recrutPblntSn": 305239,
+        "recrutPbancTtl": "사무(이전지역인재)",
+        "recrutNope": null,
+        "aplyNope": null,
+        "cmpttRt": 0.0,
+        "rsnOcrnYmd": null,
+        "sortNo": 2,
+        "minStepSn": 1274681,
+        "maxStepSn": 1274681
+      },
+      {
+        "recrutStepSn": 1274682,
+        "recrutPblntSn": 305239,
+        "recrutPbancTtl": "사무(대전세종충남)",
+        "recrutNope": null,
+        "aplyNope": null,
+        "cmpttRt": 0.0,
+        "rsnOcrnYmd": null,
+        "sortNo": 3,
+        "minStepSn": 1274682,
+        "maxStepSn": 1274682
+      },
+      {
+        "recrutStepSn": 1274683,
+        "recrutPblntSn": 305239,
+        "recrutPbancTtl": "배전",
+        "recrutNope": null,
+        "aplyNope": null,
+        "cmpttRt": 0.0,
+        "rsnOcrnYmd": null,
+        "sortNo": 4,
+        "minStepSn": 1274683,
+        "maxStepSn": 1274683
+      },
+      {
+        "recrutStepSn": 1274684,
+        "recrutPblntSn": 305239,
+        "recrutPbancTtl": "송변전",
+        "recrutNope": null,
+        "aplyNope": null,
+        "cmpttRt": 0.0,
+        "rsnOcrnYmd": null,
+        "sortNo": 5,
+        "minStepSn": 1274684,
+        "maxStepSn": 1274684
+      },
+      {
+        "recrutStepSn": 1274685,
+        "recrutPblntSn": 305239,
+        "recrutPbancTtl": "ICT",
+        "recrutNope": null,
+        "aplyNope": null,
+        "cmpttRt": 0.0,
+        "rsnOcrnYmd": null,
+        "sortNo": 6,
+        "minStepSn": 1274685,
+        "maxStepSn": 1274685
+      }
+    ]
+  }
+}

@@ -1,0 +1,821 @@
+{
+  "schema_version": "1.0.0",
+  "pair_id": "c0150-292061-306115",
+  "pair_name": "한국부동산원 · 한국부동산원 감정평가사 신입직원(실무수습 연계형) 채용 공고",
+  "institution": "한국부동산원",
+  "checked_at": "2026-11-30",
+  "prev": {
+    "sn": "292061",
+    "title": "한국부동산원 감정평가사 신입직원(실무수습 연계형) 채용 공고",
+    "period": {
+      "start": "20251021",
+      "end": "20251119"
+    },
+    "pdf_path": "data/pdf/292061.pdf",
+    "source_url": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=2997516"
+  },
+  "curr": {
+    "sn": "306115",
+    "title": "한국부동산원 감정평가사 신입직원(실무수습 연계형) 채용 공고",
+    "period": {
+      "start": "20261021",
+      "end": "20261105"
+    },
+    "pdf_path": "data/pdf/306115.pdf",
+    "source_url": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3081227"
+  },
+  "tracks": [
+    "전체"
+  ],
+  "changes": [
+    {
+      "id": "stage1-001",
+      "importance": 1,
+      "category": "인원",
+      "title": "채용인원: 15 → 5",
+      "change_type": "number",
+      "prev_value": 15,
+      "curr_value": 5,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-016",
+      "importance": 1,
+      "category": "전형",
+      "title": "전형방법: * 소수점 이하는 1명으로 봄 → * 전형별 최대 합격인원의 30% 범위로 선정(소수점 이하는 1명으로 봄)",
+      "change_type": "number",
+      "prev_value": "* 소수점 이하는 1명으로 봄",
+      "curr_value": "* 전형별 최대 합격인원의 30% 범위로 선정(소수점 이하는 1명으로 봄)",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-002",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법: ※ 적격심사 충족인원이 서류전형 최대합격인원 이하이면 2단계 역량평가 생략 → * 적격심사 충족인원이 서류전형 최대합격인원 이하인 경우 2단계 역량평가 생략",
+      "change_type": "text",
+      "prev_value": "※ 적격심사 충족인원이 서류전형 최대합격인원 이하이면 2단계 역량평가 생략",
+      "curr_value": "* 적격심사 충족인원이 서류전형 최대합격인원 이하인 경우 2단계 역량평가 생략",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-003",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법: ※ 상세 내용은 채용공고문 참조 → ※ 동점자 처리기준은 채용공고문 참조",
+      "change_type": "text",
+      "prev_value": "※ 상세 내용은 채용공고문 참조",
+      "curr_value": "※ 동점자 처리기준은 채용공고문 참조",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-004",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법: ㅇ(합격인원) 채용예정인원의 5배수 이내에서 고득점순으로 합격자 결정 → ㅇ(합격인원) 채용 예정인원의 5배수 이내에서 고득점자순으로 결정",
+      "change_type": "text",
+      "prev_value": "ㅇ(합격인원) 채용예정인원의 5배수 이내에서 고득점순으로 합격자 결정",
+      "curr_value": "ㅇ(합격인원) 채용 예정인원의 5배수 이내에서 고득점자순으로 결정",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-005",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 삭제: * 동점자 처리기준은 채용공고문 참조",
+      "change_type": "removed",
+      "prev_value": "* 동점자 처리기준은 채용공고문 참조",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-006",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 삭제: ㅇ (면접방식)",
+      "change_type": "removed",
+      "prev_value": "ㅇ (면접방식)",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-007",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법: - 개별면접 방식이며, PT면접 등 구조화된 면접 진행 → ㅇ (면접방식) 개별면접 방식이며, PT면접 등 구조화된 면접 진행 예정",
+      "change_type": "text",
+      "prev_value": "- 개별면접 방식이며, PT면접 등 구조화된 면접 진행",
+      "curr_value": "ㅇ (면접방식) 개별면접 방식이며, PT면접 등 구조화된 면접 진행 예정",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-008",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 삭제: * 면접방식은 상황에 따라 변동될 수 있음",
+      "change_type": "removed",
+      "prev_value": "* 면접방식은 상황에 따라 변동될 수 있음",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-009",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법: ㅇ (평가항목) 직무수행능력, 직업기초능력 → ㅇ (평가항목) 직무수행능력, 직업공통능력",
+      "change_type": "text",
+      "prev_value": "ㅇ (평가항목) 직무수행능력, 직업기초능력",
+      "curr_value": "ㅇ (평가항목) 직무수행능력, 직업공통능력",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-010",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법: - 직업기초능력 : ①의사소통능력 ②문제해결능력 ③정보능력 ④조직이해능력 ⑤대인관계능력 → - 직업공통능력 : ①의사소통능력 ②수리능력 ③문제해결능력 ④대인관계능력 ⑤직업윤리",
+      "change_type": "text",
+      "prev_value": "- 직업기초능력 : ①의사소통능력 ②문제해결능력 ③정보능력 ④조직이해능력 ⑤대인관계능력",
+      "curr_value": "- 직업공통능력 : ①의사소통능력 ②수리능력 ③문제해결능력 ④대인관계능력 ⑤직업윤리",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-011",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 삭제: ※ 서류전형 합격자가 면접전형 응시를 포기한 경우, 채용예정인원의 5배수 이내에서 서류전형 예비합격자를 순위에 따라 면접전형 대상자로 선정",
+      "change_type": "removed",
+      "prev_value": "※ 서류전형 합격자가 면접전형 응시를 포기한 경우, 채용예정인원의 5배수 이내에서 서류전형 예비합격자를 순위에 따라 면접전형 대상자로 선정",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-012",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법: ㅇ 면접전형에 합격한 사람을 대상으로 증빙서류를 제출받아 검토한 결과“적합”판정자를 최종합격자 결정 → ㅇ 면접전형에 합격한 사람을 대상으로 증빙서류를 제출받아 검토한 결과 “적합” 판정자를 최종합격자로 결정",
+      "change_type": "text",
+      "prev_value": "ㅇ 면접전형에 합격한 사람을 대상으로 증빙서류를 제출받아 검토한 결과“적합”판정자를 최종합격자 결정",
+      "curr_value": "ㅇ 면접전형에 합격한 사람을 대상으로 증빙서류를 제출받아 검토한 결과 “적합” 판정자를 최종합격자로 결정",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-013",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법: - 입사지원서 기재 사항 증빙 불가, 입사포기자 발생 등을 대비하여 면접전형 예비합격자에게도 증빙서류를 징구하여 검토 예정 → - 입사지원서 기재 사항 증빙 불가, 입사 포기자 발생을 대비하여 면접전형 예비합격자에게도 증빙서류를 제출받아 검토 예정",
+      "change_type": "text",
+      "prev_value": "- 입사지원서 기재 사항 증빙 불가, 입사포기자 발생 등을 대비하여 면접전형 예비합격자에게도 증빙서류를 징구하여 검토 예정",
+      "curr_value": "- 입사지원서 기재 사항 증빙 불가, 입사 포기자 발생을 대비하여 면접전형 예비합격자에게도 증빙서류를 제출받아 검토 예정",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-014",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법: ㅇ면접전형 응시 포기자, 최종합격자 선정 제외 발생 등을 고려하여 전형단계별 예비합격자 선정 → ㅇ 면접전형 응시 포기자, 최종합격자 선정 제외, 입사 포기자 발생 등을 고려하여 전형 단계별 예비합격자 선정",
+      "change_type": "text",
+      "prev_value": "ㅇ면접전형 응시 포기자, 최종합격자 선정 제외 발생 등을 고려하여 전형단계별 예비합격자 선정",
+      "curr_value": "ㅇ 면접전형 응시 포기자, 최종합격자 선정 제외, 입사 포기자 발생 등을 고려하여 전형 단계별 예비합격자 선정",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-015",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법: -전형별(서류,면접) 최대합격인원의 30% 범위 내* → - (서류, 면접전형) 최대 합격인원의 30% 범위 내*",
+      "change_type": "text",
+      "prev_value": "-전형별(서류,면접) 최대합격인원의 30% 범위 내*",
+      "curr_value": "- (서류, 면접전형) 최대 합격인원의 30% 범위 내*",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-017",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 삭제: 5. 채용형 인턴 및 정규직 채용 결정",
+      "change_type": "removed",
+      "prev_value": "5. 채용형 인턴 및 정규직 채용 결정",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-018",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 삭제: ㅇ 채용형 인턴 기간 및 근로형태 등",
+      "change_type": "removed",
+      "prev_value": "ㅇ 채용형 인턴 기간 및 근로형태 등",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-019",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 삭제: - 약 6개월 내외 예정 및 채용형인턴",
+      "change_type": "removed",
+      "prev_value": "- 약 6개월 내외 예정 및 채용형인턴",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-020",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 삭제: ㅇ 근로시간 및 월급여",
+      "change_type": "removed",
+      "prev_value": "ㅇ 근로시간 및 월급여",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-021",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 삭제: - 주5일, 1일 8시간 근무, 260만원 수준",
+      "change_type": "removed",
+      "prev_value": "- 주5일, 1일 8시간 근무, 260만원 수준",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-022",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 삭제: ㅇ 정규직 채용 결정",
+      "change_type": "removed",
+      "prev_value": "ㅇ 정규직 채용 결정",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-023",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 삭제: ※ 상세 내용은 채용공고문 참조",
+      "change_type": "removed",
+      "prev_value": "※ 상세 내용은 채용공고문 참조",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-024",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 삭제: 6. 정규직 채용 이후 근무조건",
+      "change_type": "removed",
+      "prev_value": "6. 정규직 채용 이후 근무조건",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-025",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 삭제: ㅇ 채용예정직급 및 근무지 등",
+      "change_type": "removed",
+      "prev_value": "ㅇ 채용예정직급 및 근무지 등",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-026",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 삭제: - 종합직 5급, 전국",
+      "change_type": "removed",
+      "prev_value": "- 종합직 5급, 전국",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-027",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격: ㅇ 「감정평가 및 감정평가사에 관한 법률」제11조에 따른 감정평가사 자격이 있는 자로서, 공고마감일('25.11.19)기준 같은 법 시행규칙 제11조 제1항에 따른 감정평가사 실무수습을 신청하고 수료하지 않는 자 → ㅇ 「감정평가 및 감정평가사에 관한 법률」 제11조에 따른 감정평가사 자격이 있는 자로서, 공고 마감일(’26.11.5) 기준 같은 법 시행규칙 제11조 제1항에 따른 감정평가사 실무수습을 신청하고 수료하지 않은 자",
+      "change_type": "text",
+      "prev_value": "ㅇ 「감정평가 및 감정평가사에 관한 법률」제11조에 따른 감정평가사 자격이 있는 자로서, 공고마감일('25.11.19)기준 같은 법 시행규칙 제11조 제1항에 따른 감정평가사 실무수습을 신청하고 수료하지 않는 자",
+      "curr_value": "ㅇ 「감정평가 및 감정평가사에 관한 법률」 제11조에 따른 감정평가사 자격이 있는 자로서, 공고 마감일(’26.11.5) 기준 같은 법 시행규칙 제11조 제1항에 따른 감정평가사 실무수습을 신청하고 수료하지 않은 자",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-028",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격: ㅇ 입사예정일로부터 근무 가능할 수 있는 사람 → ㅇ 입사 예정일로부터 근무할 수 있는 사람",
+      "change_type": "text",
+      "prev_value": "ㅇ 입사예정일로부터 근무 가능할 수 있는 사람",
+      "curr_value": "ㅇ 입사 예정일로부터 근무할 수 있는 사람",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-029",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격: ㅇ 우리 원「인사규정」상 채용 결격사유가 없는 자 (별첨 참조) → ㅇ 우리 원 「인사규정」상 채용 결격사유가 없는 사람(별첨 참조)",
+      "change_type": "text",
+      "prev_value": "ㅇ 우리 원「인사규정」상 채용 결격사유가 없는 자 (별첨 참조)",
+      "curr_value": "ㅇ 우리 원 「인사규정」상 채용 결격사유가 없는 사람(별첨 참조)",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-030",
+      "importance": 3,
+      "category": "자격",
+      "title": "응시자격: * 최종합격자 발표일('25.12.26) 이전 전역 예정자 포함 → *최종합격자 발표일(’26.12.24.) 이전 전역 예정자 포함",
+      "change_type": "date",
+      "prev_value": "* 최종합격자 발표일('25.12.26) 이전 전역 예정자 포함",
+      "curr_value": "*최종합격자 발표일(’26.12.24.) 이전 전역 예정자 포함",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    }
+  ],
+  "change_groups": [
+    {
+      "id": "group-stage1-004",
+      "category": "전형",
+      "member_ids": [
+        "stage1-016",
+        "stage1-004",
+        "stage1-011",
+        "stage1-015"
+      ],
+      "shared_terms": [
+        "합격인원",
+        "전형별",
+        "최대",
+        "채용예정인원",
+        "면접전형"
+      ]
+    },
+    {
+      "id": "group-stage1-003",
+      "category": "전형",
+      "member_ids": [
+        "stage1-003",
+        "stage1-005",
+        "stage1-023"
+      ],
+      "shared_terms": [
+        "처리기준",
+        "동점자",
+        "채용공고문",
+        "참조"
+      ]
+    },
+    {
+      "id": "group-stage1-006",
+      "category": "전형",
+      "member_ids": [
+        "stage1-006",
+        "stage1-007",
+        "stage1-008"
+      ],
+      "shared_terms": [
+        "면접방식"
+      ]
+    },
+    {
+      "id": "group-stage1-009",
+      "category": "전형",
+      "member_ids": [
+        "stage1-009",
+        "stage1-010"
+      ],
+      "shared_terms": [
+        "직업공통능력",
+        "직업기초능력"
+      ]
+    },
+    {
+      "id": "group-stage1-017",
+      "category": "전형",
+      "member_ids": [
+        "stage1-017",
+        "stage1-018",
+        "stage1-022",
+        "stage1-024"
+      ],
+      "shared_terms": [
+        "채용형",
+        "인턴",
+        "정규직",
+        "결정"
+      ]
+    }
+  ],
+  "notice_info": {
+    "period": {
+      "start": "2026.10.21",
+      "end": "2026.11.05"
+    },
+    "rules": [
+      {
+        "topic": "병역",
+        "text": "최종합격자 발표일(’26.12.24.) 이전 전역 예정자 포함"
+      },
+      {
+        "topic": "연령",
+        "text": "ㅇ 우리 원 「취업규칙」에 따라 정년인 만 60세 미만인 사람"
+      },
+      {
+        "topic": "기타",
+        "text": "ㅇ 입사 예정일로부터 근무할 수 있는 사람"
+      }
+    ],
+    "submissions": [
+      "ㅇ(심사대상) NCS 기반 입사지원서 등 제출서류 일체",
+      "ㅇ 면접전형에 합격한 사람을 대상으로 증빙서류를 제출받아 검토한 결과 “적합” 판정자를 최종합격자로 결정",
+      "입사지원서 기재 사항 증빙 불가, 입사 포기자 발생을 대비하여 면접전형 예비합격자에게도 증빙서류를 제출받아 검토 예정",
+      "최종합격자에서 제외되는 지원자나 입사 포기자 발생 시 증빙서류 검토 결과 “적합” 판정을 받은 예비합격자를 최종합격자로 대체"
+    ],
+    "benefits": [
+      {
+        "section": "",
+        "name": "사회적 가치 실현 관련 우대사항",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "국가유공자 등 법령에서 정한 취업지원대상자",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "「의사상자 등 예우 및 지원에 관한 법률」에 따른 의사자의 배우자 또는 자녀, 의상자 및 그 배우자 또는 자녀",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "「장애인고용촉진 및 직업재활법」에 따른 장애인",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "「국민기초생활보장법」에 따른 수급자(본인 및 자녀)",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "「한부모가족지원법」에 따른 지원대상자로서 해당하는 기간이 계속하여 2년 이상인 사람",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "「북한이탈주민의 보호 및 정착지원에 관한 법률」에 따른 북한이탈주민",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "「다문화가족지원법」에 따른 다문화가족 구성원 중 자녀",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "「아동복지법」에 따른 보호조치가 종료되거나 해당 시설에서 퇴소한 지 5년 이내인 사람",
+        "benefit": null,
+        "notes": [
+          "상세 내용은 채용공고문 참조"
+        ],
+        "change": "same",
+        "prev_benefit": null
+      }
+    ]
+  },
+  "units": [],
+  "competition": {
+    "published": false,
+    "prev": null,
+    "curr": null,
+    "note": "기관 미공시",
+    "checked_at": null
+  },
+  "requirements": {
+    "tracks": [
+      "전체"
+    ],
+    "regions": [
+      "강원",
+      "경기",
+      "경남",
+      "경북",
+      "대구",
+      "대전",
+      "부산",
+      "서울",
+      "세종",
+      "울산",
+      "인천",
+      "전남광주",
+      "전북",
+      "제주",
+      "충남",
+      "충북"
+    ],
+    "certificates": [
+      {
+        "name": "감정평가 및 감정평가사에 관한 법률 제11조에 따른 감정평가사 자격 보유",
+        "kind": "required",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "306115",
+            "page": 2,
+            "quote": "자격이 있는 자로서, 공고 마감일(’26.11.5) 기준 같은 법 시행규칙 제11조",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "306115",
+            "page": 9,
+            "quote": "- 감정평가사 시험 최종 합격 확인서 1부",
+            "verified": true
+          }
+        ],
+        "track": "기타",
+        "match": {
+          "names": [
+            "감정평가사"
+          ]
+        }
+      }
+    ],
+    "majors": [],
+    "manual_review_conditions": [],
+    "units": [
+      {
+        "name": "신입직원(감정평가사 실무수습)_전국",
+        "track": "전체",
+        "tracks": [
+          "전체"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      }
+    ],
+    "common_checks": [
+      {
+        "text": "공고 마감일(2026.11.5) 기준 감정평가사 실무수습을 신청하고 수료하지 않은 사람",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "306115",
+            "page": 2,
+            "quote": "제1항에 따른 감정평가사 실무수습을 신청하고 수료하지 않은 자",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "입사 예정일부터 근무할 수 있는 사람",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "306115",
+            "page": 2,
+            "quote": "ㅇ 입사 예정일로부터 근무할 수 있는 사람",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "인사규정상 채용 결격사유가 없는 사람",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "306115",
+            "page": 2,
+            "quote": "ㅇ 우리 원 ｢인사규정｣상 채용 결격사유가 없는 사람(별첨 참조)",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "취업규칙상 정년인 만 60세 미만인 사람",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "306115",
+            "page": 2,
+            "quote": "ㅇ 우리 원 ｢취업규칙｣에 따라 정년인 만 60세 미만인 사람",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "남자의 경우 군필 또는 면제인 사람 (최종합격자 발표일 이전 전역 예정자 포함)",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "306115",
+            "page": 2,
+            "quote": "ㅇ 남자의 경우 군필* 또는 면제인 사람",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "306115",
+            "page": 2,
+            "quote": "* 최종합격자 발표일(’26.12.24.) 이전 전역 예정자 포함",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "region_note": {
+      "text": "이론교육 기간은 서울 및 수도권 지사, 실무훈련 기간은 본사에서 근무하며, 실무훈련 종료 후에는 전체 근무지에서 근무 가능",
+      "evidence": [
+        {
+          "side": "curr",
+          "notice_sn": "306115",
+          "page": 1,
+          "quote": "※ 이론교육 기간은 서울 및 수도권 지사, 실무훈련 기간(정규직 채용 이후 포함)은 본사에서",
+          "verified": true
+        }
+      ]
+    },
+    "bonus_rule": null,
+    "reviewed": {
+      "reviewed_at": "2026-11-30",
+      "reviewer": "AI 자동 추출(claude-sonnet-5-5), 인용 원문 대조 통과분만 · 사람 확인 전",
+      "scope": "신입직원(감정평가사 실무수습) 전국"
+    }
+  },
+  "tier": "auto",
+  "category": "준시장형"
+}

@@ -1,0 +1,773 @@
+{
+  "schema_version": "1.0.0",
+  "pair_id": "c0247-291898-304759",
+  "pair_name": "한국전력공사 · 2026년도 하반기 전기원 채용공고",
+  "institution": "한국전력공사",
+  "checked_at": "2026-11-30",
+  "prev": {
+    "sn": "291898",
+    "title": "2025년도 하반기 전기원 채용공고",
+    "period": {
+      "start": "20251015",
+      "end": "20251029"
+    },
+    "pdf_path": "data/pdf/291898.pdf",
+    "source_url": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=2995332"
+  },
+  "curr": {
+    "sn": "304759",
+    "title": "2026년도 하반기 전기원 채용공고",
+    "period": {
+      "start": "20260908",
+      "end": "20260922"
+    },
+    "pdf_path": "data/pdf/304759.pdf",
+    "source_url": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3073812"
+  },
+  "tracks": [
+    "전체"
+  ],
+  "changes": [
+    {
+      "id": "stage1-001",
+      "importance": 1,
+      "category": "인원",
+      "title": "채용인원: 50 → 65",
+      "change_type": "number",
+      "prev_value": 50,
+      "curr_value": 65,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-003",
+      "importance": 1,
+      "category": "전형",
+      "title": "전형방법: 2. 2차 : 실기전형(2배수, 100점) : 가공(75점) + 지중(25점), 자격가점 최대 5점 → - 가공(75점) + 지중(25점), 자격증 가점 최대 5점",
+      "change_type": "number",
+      "prev_value": "2. 2차 : 실기전형(2배수, 100점) : 가공(75점) + 지중(25점), 자격가점 최대 5점",
+      "curr_value": "- 가공(75점) + 지중(25점), 자격증 가점 최대 5점",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-002",
+      "importance": 2,
+      "category": "모집단위",
+      "title": "모집단위 목록 변경",
+      "change_type": "list",
+      "prev_value": [
+        "경남",
+        "광주전남",
+        "전북",
+        "충북"
+      ],
+      "curr_value": [
+        "경기"
+      ],
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-004",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 추가: 2. 2차 : 실기전형(2배수, 100점) :",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "2. 2차 : 실기전형(2배수, 100점) :",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-005",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격: 4. 필수자격(모집구분별 아래의 필수자격 모두 보유 시 지원 가능) → 4. 필수자격(아래의 필수자격 모두 보유 시 지원 가능)",
+      "change_type": "text",
+      "prev_value": "4. 필수자격(모집구분별 아래의 필수자격 모두 보유 시 지원 가능)",
+      "curr_value": "4. 필수자격(아래의 필수자격 모두 보유 시 지원 가능)",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-006",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: ○ 배전담당(가)",
+      "change_type": "removed",
+      "prev_value": "○ 배전담당(가)",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-007",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: - 전기(공사) 산업기사 이상 또는 전기기능사 이상",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "- 전기(공사) 산업기사 이상 또는 전기기능사 이상",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-008",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: - 전기(공사) 산업기사 이상 또는 전기기능사 이상",
+      "change_type": "removed",
+      "prev_value": "- 전기(공사) 산업기사 이상 또는 전기기능사 이상",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-009",
+      "importance": 2,
+      "category": "결격사유",
+      "title": "결격사유: 1. 정년 이상인 자 → 1. 연령이 정년 이상인 자",
+      "change_type": "text",
+      "prev_value": "1. 정년 이상인 자",
+      "curr_value": "1. 연령이 정년 이상인 자",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    }
+  ],
+  "change_groups": [
+    {
+      "id": "group-stage1-003",
+      "category": "전형",
+      "member_ids": [
+        "stage1-003",
+        "stage1-004"
+      ],
+      "shared_terms": [
+        "실기전형",
+        "배수"
+      ]
+    },
+    {
+      "id": "group-stage1-007",
+      "category": "자격",
+      "member_ids": [
+        "stage1-007",
+        "stage1-008"
+      ],
+      "shared_terms": [
+        "전기기능사",
+        "산업기사",
+        "공사",
+        "전기"
+      ]
+    }
+  ],
+  "notice_info": {
+    "period": {
+      "start": "2026.09.08",
+      "end": "2026.09.22"
+    },
+    "rules": [
+      {
+        "topic": "학력",
+        "text": "연령/학력 : 제한없음 (한전 취업규칙에 따라 정년(60세) 이상인 자 지원 불가)"
+      },
+      {
+        "topic": "가점",
+        "text": "한전 시간선택제 근로자 : 접수마감일 현재 재직 직원, 1차 전형 배점(가점제외)의 10% 가점"
+      }
+    ],
+    "submissions": [],
+    "benefits": [
+      {
+        "section": "",
+        "name": "취업지원대상자(국가유공자 등)",
+        "benefit": "동점자처리시 우대, 전형단계별 배점(가점제외)의 5% 또는 10% 가점",
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "한전 기간제 근로자",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "6개월이상~1년미만 근무자",
+        "benefit": "1차 전형 배점(가점제외)의 5% 가점",
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "1년이상 근무자",
+        "benefit": "1차 전형 배점(가점제외)의 10% 가점",
+        "notes": [
+          "계약종료일로부터 3년 이내 1회에 한해 우대"
+        ],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "한전 시간선택제 근로자",
+        "benefit": "접수마감일 현재 재직 직원, 1차 전형 배점(가점제외)의 10% 가점",
+        "notes": [
+          "자세한 사항은 붙임의 채용공고문 참조"
+        ],
+        "change": "same",
+        "prev_benefit": null
+      }
+    ]
+  },
+  "units": [],
+  "competition": {
+    "published": false,
+    "prev": null,
+    "curr": null,
+    "note": "기관 미공시",
+    "checked_at": null
+  },
+  "requirements": {
+    "tracks": [
+      "전체"
+    ],
+    "regions": [
+      "강원",
+      "경기",
+      "경남",
+      "경북",
+      "대구",
+      "대전",
+      "부산",
+      "서울",
+      "세종",
+      "울산",
+      "인천",
+      "전남광주",
+      "전북",
+      "제주",
+      "충남",
+      "충북"
+    ],
+    "certificates": [
+      {
+        "name": "전기(공사)산업기사 이상 또는 전기기능사 이상",
+        "kind": "required",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "304759",
+            "page": 3,
+            "quote": "① 전기(공사)산업기사 이상 또는 전기기능사 이상",
+            "verified": true
+          }
+        ],
+        "track": "전기",
+        "match": {
+          "items": [
+            "전기",
+            "전기공사"
+          ],
+          "grades": [
+            "기술사",
+            "기능장",
+            "기사",
+            "산업기사"
+          ]
+        }
+      },
+      {
+        "name": "전기기능사 (산업기사 이상 대신 가능)",
+        "kind": "required",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "304759",
+            "page": 3,
+            "quote": "① 전기(공사)산업기사 이상 또는 전기기능사 이상",
+            "verified": true
+          }
+        ],
+        "track": "전기",
+        "match": {
+          "names": [
+            "전기기능사"
+          ]
+        }
+      },
+      {
+        "name": "가공배전전공 이상 또는 지중배전전공",
+        "kind": "required",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "304759",
+            "page": 3,
+            "quote": "② 가공배전전공 이상 또는 지중배전전공",
+            "verified": true
+          }
+        ],
+        "track": "전기",
+        "match": {
+          "names": [
+            "가공배전전공",
+            "지중배전전공"
+          ]
+        }
+      },
+      {
+        "name": "자동차 운전면허 1종 대형",
+        "kind": "required",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "304759",
+            "page": 3,
+            "quote": "③ 자동차 운전면허 1종 대형",
+            "verified": true
+          }
+        ],
+        "track": "전기",
+        "match": {
+          "names": [
+            "자동차 운전면허 1종 대형"
+          ]
+        }
+      },
+      {
+        "name": "기중기운전기능사 또는 이동식크레인 및 고소작업대 조종자격 교육 이수",
+        "kind": "required",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "304759",
+            "page": 3,
+            "quote": "④ 기중기운전기능사 또는 이동식크레인 및 고소작업대 조종자격 교육*이수",
+            "verified": true
+          }
+        ],
+        "track": "전기",
+        "match": {
+          "names": [
+            "기중기운전기능사",
+            "이동식크레인 및 고소작업대 조종자격 교육 이수"
+          ]
+        }
+      },
+      {
+        "name": "1차전형 PC능력: 정보처리·정보통신산업기사 이상, 사무자동화산업기사, 컴퓨터활용능력 1급",
+        "kind": "bonus",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "304759",
+            "page": 5,
+            "quote": "정보처리･정보통신산업기사 이상, 사무자동화산업기사,",
+            "verified": true
+          }
+        ],
+        "track": "전기",
+        "points": 3,
+        "unit": "점",
+        "match": {
+          "names": [
+            "정보처리산업기사",
+            "정보처리기사",
+            "정보통신산업기사",
+            "정보통신기사",
+            "사무자동화산업기사",
+            "컴퓨터활용능력 1급"
+          ]
+        }
+      },
+      {
+        "name": "1차전형 전기 분야: 전기·전기공사 기사 이상, 전기 기능장, 전력기술인 중급기술자 이상",
+        "kind": "bonus",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "304759",
+            "page": 5,
+            "quote": "[기능장] 전기",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "304759",
+            "page": 5,
+            "quote": "5점 [기사] 전기, 전기공사",
+            "verified": true
+          }
+        ],
+        "track": "전기",
+        "points": 5,
+        "unit": "점",
+        "match": {
+          "items": [
+            "전기",
+            "전기공사"
+          ],
+          "grades": [
+            "기능장",
+            "기사"
+          ]
+        }
+      },
+      {
+        "name": "1차전형 전기 분야: 전기·전기공사 산업기사, 전력기술인 초급기술자",
+        "kind": "bonus",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "304759",
+            "page": 5,
+            "quote": "[산업기사] 전기, 전기공사",
+            "verified": true
+          }
+        ],
+        "track": "전기",
+        "points": 3,
+        "unit": "점",
+        "match": {
+          "items": [
+            "전기",
+            "전기공사"
+          ],
+          "grades": [
+            "산업기사"
+          ]
+        }
+      },
+      {
+        "name": "1차전형 안전 분야: 산업안전기사",
+        "kind": "bonus",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "304759",
+            "page": 5,
+            "quote": "5점 [기사] 산업안전",
+            "verified": true
+          }
+        ],
+        "track": "전기",
+        "points": 5,
+        "unit": "점",
+        "match": {
+          "items": [
+            "산업안전"
+          ],
+          "grades": [
+            "기사"
+          ]
+        }
+      },
+      {
+        "name": "1차전형 안전 분야: 산업안전산업기사",
+        "kind": "bonus",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "304759",
+            "page": 5,
+            "quote": "3점 [산업기사] 산업안전",
+            "verified": true
+          }
+        ],
+        "track": "전기",
+        "points": 3,
+        "unit": "점",
+        "match": {
+          "items": [
+            "산업안전"
+          ],
+          "grades": [
+            "산업기사"
+          ]
+        }
+      },
+      {
+        "name": "2차전형 전기 분야: 전기·전기공사 기사 이상, 전기 기능장, 전력기술인 중급기술자 이상",
+        "kind": "bonus",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "304759",
+            "page": 5,
+            "quote": "5점 [기사] 전기, 전기공사",
+            "verified": true
+          }
+        ],
+        "track": "전기",
+        "points": 5,
+        "unit": "점",
+        "match": {
+          "items": [
+            "전기",
+            "전기공사"
+          ],
+          "grades": [
+            "기능장",
+            "기사"
+          ]
+        }
+      },
+      {
+        "name": "2차전형 전기 분야: 전기·전기공사 산업기사, 전력기술인 초급기술자",
+        "kind": "bonus",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "304759",
+            "page": 5,
+            "quote": "[산업기사] 전기, 전기공사",
+            "verified": true
+          }
+        ],
+        "track": "전기",
+        "points": 3,
+        "unit": "점",
+        "match": {
+          "items": [
+            "전기",
+            "전기공사"
+          ],
+          "grades": [
+            "산업기사"
+          ]
+        }
+      }
+    ],
+    "majors": [
+      {
+        "name": "전공·학력 제한 없음",
+        "kind": "accepted",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "304759",
+            "page": 3,
+            "quote": "• 제한없음 [단, 한전 취업규칙에 따라 정년(만 60세) 이상인 자 지원 불가]",
+            "verified": true
+          }
+        ],
+        "track": "전기",
+        "unrestricted": true
+      }
+    ],
+    "manual_review_conditions": [],
+    "units": [
+      {
+        "name": "전국권",
+        "track": "전체",
+        "tracks": [
+          "전체"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      },
+      {
+        "name": "경기북부",
+        "track": "전체",
+        "tracks": [
+          "전체"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      },
+      {
+        "name": "경기",
+        "track": "전체",
+        "tracks": [
+          "전체"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      },
+      {
+        "name": "강원",
+        "track": "전체",
+        "tracks": [
+          "전체"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      },
+      {
+        "name": "대전세종충남",
+        "track": "전체",
+        "tracks": [
+          "전체"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      },
+      {
+        "name": "경북",
+        "track": "전체",
+        "tracks": [
+          "전체"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      }
+    ],
+    "common_checks": [
+      {
+        "text": "병역법 제76조에서 정한 병역의무 불이행 사실이 없어야 함",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "304759",
+            "page": 3,
+            "quote": "• 병역법 제76조에서 정한 병역의무 불이행 사실이 없는 자",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "색맹이 아니어야 하며 한전 인사관리규정 제11조의 결격사유가 없어야 함",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "304759",
+            "page": 3,
+            "quote": "• 색맹이 아닌 자",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "2026년 11월 16일부터 근무 가능해야 함",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "304759",
+            "page": 3,
+            "quote": "• ’26. 11. 16(월)부터 근무 가능한 자",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "만 60세(정년) 이상이면 지원 불가",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "304759",
+            "page": 3,
+            "quote": "• 제한없음 [단, 한전 취업규칙에 따라 정년(만 60세) 이상인 자 지원 불가]",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "region_note": {
+      "text": "중복지원 불가, 근무 희망지역 한 곳만 선택. 전국권은 본인 희망과 다르게 배치될 수 있고, 지역전문사원은 입사 후 해당 지역 계속 근무가 원칙 (4직급 전환 시 의무근무 해제)",
+      "evidence": [
+        {
+          "side": "curr",
+          "notice_sn": "304759",
+          "page": 2,
+          "quote": "* 중복지원 불가하며, 근무 희망지역 한 곳만 선택하여 지원",
+          "verified": true
+        },
+        {
+          "side": "curr",
+          "notice_sn": "304759",
+          "page": 2,
+          "quote": "(본인의 희망과 다르게 배치될 수 있음)",
+          "verified": true
+        }
+      ]
+    },
+    "bonus_rule": {
+      "text": "1차전형은 분야별(PC·전기·안전) 최상위 1개만 인정하며 최대 13점, 2차전형은 최상위 1개만 인정하며 최대 5점",
+      "evidence": [
+        {
+          "side": "curr",
+          "notice_sn": "304759",
+          "page": 5,
+          "quote": "※ 분야별(PC/전기/안전) 최상위 1개만 인정 / 최대 13점",
+          "verified": true
+        },
+        {
+          "side": "curr",
+          "notice_sn": "304759",
+          "page": 5,
+          "quote": "※ 최상위 1개만 인정 / 최대 5점",
+          "verified": true
+        }
+      ]
+    },
+    "reviewed": {
+      "reviewed_at": "2026-11-30",
+      "reviewer": "AI 자동 추출(claude-sonnet-5-5), 인용 원문 대조 통과분만 · 사람 확인 전",
+      "scope": "배전담당(가) 전기원 (전국권·지역전문사원 공통)"
+    }
+  },
+  "tier": "auto",
+  "category": "시장형"
+}

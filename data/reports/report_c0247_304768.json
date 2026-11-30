@@ -1,0 +1,1597 @@
+{
+  "schema_version": "1.0.0",
+  "pair_id": "c0247-291268-304768",
+  "pair_name": "한국전력공사 · 2026년도 제4차 전문직원 채용공고",
+  "institution": "한국전력공사",
+  "checked_at": "2026-11-30",
+  "prev": {
+    "sn": "291268",
+    "title": "2025년도 2차 연구직 채용공고",
+    "period": {
+      "start": "20250924",
+      "end": "20251013"
+    },
+    "pdf_path": "data/pdf/291268.pdf",
+    "source_url": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=2990792"
+  },
+  "curr": {
+    "sn": "304768",
+    "title": "2026년도 제4차 전문직원 채용공고",
+    "period": {
+      "start": "20260908",
+      "end": "20260922"
+    },
+    "pdf_path": "data/pdf/304768.pdf",
+    "source_url": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3073869"
+  },
+  "tracks": [
+    "전체"
+  ],
+  "changes": [
+    {
+      "id": "stage1-001",
+      "importance": 1,
+      "category": "인원",
+      "title": "채용인원: 31 → 4",
+      "change_type": "number",
+      "prev_value": 31,
+      "curr_value": 4,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-002",
+      "importance": 2,
+      "category": "지역",
+      "title": "근무지역 목록 변경",
+      "change_type": "list",
+      "prev_value": [
+        "전남"
+      ],
+      "curr_value": [
+        "서울",
+        "전남광주"
+      ],
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-003",
+      "importance": 2,
+      "category": "직무분야(NCS)",
+      "title": "직무분야(NCS) 목록 변경",
+      "change_type": "list",
+      "prev_value": [
+        "사업관리",
+        "건설",
+        "기계",
+        "재료",
+        "화학",
+        "전기.전자",
+        "정보통신",
+        "환경.에너지.안전"
+      ],
+      "curr_value": [
+        "경영.회계.사무",
+        "법률.경찰.소방.교도.국방"
+      ],
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-004",
+      "importance": 2,
+      "category": "고용형태",
+      "title": "고용형태 목록 변경",
+      "change_type": "list",
+      "prev_value": [
+        "청년인턴(채용형)"
+      ],
+      "curr_value": [
+        "정규직"
+      ],
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-005",
+      "importance": 2,
+      "category": "학력조건",
+      "title": "학력조건 목록 변경",
+      "change_type": "list",
+      "prev_value": [
+        "대졸(2~3년)",
+        "대졸(4년)"
+      ],
+      "curr_value": [
+        "학력무관"
+      ],
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-006",
+      "importance": 2,
+      "category": "모집단위",
+      "title": "모집단위 목록 변경",
+      "change_type": "list",
+      "prev_value": [
+        "ICT운영처(선임)",
+        "본사",
+        "본사(선임)",
+        "전력연구원 데이터사이언스랩(선임)",
+        "전력연구원 본원",
+        "전력연구원 본원(선임)",
+        "전력연구원 에너지신기술연구소"
+      ],
+      "curr_value": [
+        "국제계약담당",
+        "국제재무담당",
+        "전력설비영상진단 기술개발 담당"
+      ],
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-007",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 삭제: 1. 1차전형(서류전형) : 연구 및 업무실적(95점), 외국어성적(5점) / 5배수(단, 1명 채용분야는 7배수)",
+      "change_type": "removed",
+      "prev_value": "1. 1차전형(서류전형) : 연구 및 업무실적(95점), 외국어성적(5점) / 5배수(단, 1명 채용분야는 7배수)",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-008",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 삭제: 2. 2차전형(직무능력검사, 인성·인재상·조직적합도 검사, 연구직 직무역량검사, 연구역량면접)",
+      "change_type": "removed",
+      "prev_value": "2. 2차전형(직무능력검사, 인성·인재상·조직적합도 검사, 연구직 직무역량검사, 연구역량면접)",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-009",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 삭제: : 직무능력검사(100점), 인성·인재상·조직적합도 검사(적·부), 연구역량면접(100점, PT발표 포함) / 2배수",
+      "change_type": "removed",
+      "prev_value": ": 직무능력검사(100점), 인성·인재상·조직적합도 검사(적·부), 연구역량면접(100점, PT발표 포함) / 2배수",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-010",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 삭제: 3. 3차전형(종합면접) : 종합면접(100점) / 1배수",
+      "change_type": "removed",
+      "prev_value": "3. 3차전형(종합면접) : 종합면접(100점) / 1배수",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-011",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 추가: ○ 1차전형(5배수) : 서류심사(자기소개서, 경력 등 종합평가) 100점, 인성·인재상·조직적합도 검사 : 적/부 판정",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "○ 1차전형(5배수) : 서류심사(자기소개서, 경력 등 종합평가) 100점, 인성·인재상·조직적합도 검사 : 적/부 판정",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-012",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 추가: ○ 2차전형(1배수) : 종합면접(전문성, 조직적합도, 업무계획 등 종합평가) 100점",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "○ 2차전형(1배수) : 종합면접(전문성, 조직적합도, 업무계획 등 종합평가) 100점",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-013",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: 1. 연령 : 제한없음[단, 공사 정년(60세)에 도달한 자는 지원불가]",
+      "change_type": "removed",
+      "prev_value": "1. 연령 : 제한없음[단, 공사 정년(60세)에 도달한 자는 지원불가]",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-014",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격: 2. 병역 : 병역법 제76조에서 정한 병역의무 불이행 사실이 없는 자 → ○ 병역사항 : 병역법 제 76조에서 정한 병역의무 불이행 사실이 없는 자",
+      "change_type": "text",
+      "prev_value": "2. 병역 : 병역법 제76조에서 정한 병역의무 불이행 사실이 없는 자",
+      "curr_value": "○ 병역사항 : 병역법 제 76조에서 정한 병역의무 불이행 사실이 없는 자",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-015",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: 3. 학력 및 경력",
+      "change_type": "removed",
+      "prev_value": "3. 학력 및 경력",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-016",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: (선임급)",
+      "change_type": "removed",
+      "prev_value": "(선임급)",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-017",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: - 해당분야 박사학위 소지자 또는 취득 예정자(‘26년 2월)",
+      "change_type": "removed",
+      "prev_value": "- 해당분야 박사학위 소지자 또는 취득 예정자(‘26년 2월)",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-018",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: - 또는 이에 준하는 경력 보유자",
+      "change_type": "removed",
+      "prev_value": "- 또는 이에 준하는 경력 보유자",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-019",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: ① 해당분야 석사학위 취득 후 4년 이상 해당분야 경력이 있는 자",
+      "change_type": "removed",
+      "prev_value": "① 해당분야 석사학위 취득 후 4년 이상 해당분야 경력이 있는 자",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-020",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: ② 해당분야 학사학위 취득 후 6년 이상 해당분야 경력이 있는 자",
+      "change_type": "removed",
+      "prev_value": "② 해당분야 학사학위 취득 후 6년 이상 해당분야 경력이 있는 자",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-021",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: ③ 해당분야 전문학사학위 취득 후 8년 이상 해당분야 경력이 있는 자",
+      "change_type": "removed",
+      "prev_value": "③ 해당분야 전문학사학위 취득 후 8년 이상 해당분야 경력이 있는 자",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-022",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: (일반급)",
+      "change_type": "removed",
+      "prev_value": "(일반급)",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-023",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: - 해당분야 석사학위 소지자 또는 취득 예정자(‘26년 2월)",
+      "change_type": "removed",
+      "prev_value": "- 해당분야 석사학위 소지자 또는 취득 예정자(‘26년 2월)",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-024",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: ① 해당분야 학사학위 취득 후 2년 이상 해당분야 경력이 있는 자",
+      "change_type": "removed",
+      "prev_value": "① 해당분야 학사학위 취득 후 2년 이상 해당분야 경력이 있는 자",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-025",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: ② 해당분야 전문학사학위 취득 후 4년 이상 해당분야 경력이 있는 자",
+      "change_type": "removed",
+      "prev_value": "② 해당분야 전문학사학위 취득 후 4년 이상 해당분야 경력이 있는 자",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-026",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: 4. 전공 : 직무설명자료에 기재된 모집분야별 전공분야 해당자",
+      "change_type": "removed",
+      "prev_value": "4. 전공 : 직무설명자료에 기재된 모집분야별 전공분야 해당자",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-027",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: 5. 기타",
+      "change_type": "removed",
+      "prev_value": "5. 기타",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-028",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: 1. 공통사항",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "1. 공통사항",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-029",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: ○ 연 령 : 제한 없음",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "○ 연 령 : 제한 없음",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-030",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: ※ 단, 합격예정자의 연령이 공사의 정년(60세)을 경과한 경우 계약기간은 1년 단위로 함",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "※ 단, 합격예정자의 연령이 공사의 정년(60세)을 경과한 경우 계약기간은 1년 단위로 함",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-031",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: ○ 기타사항",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "○ 기타사항",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-032",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: - 근무시작일부터 근무가 가능한 자",
+      "change_type": "removed",
+      "prev_value": "- 근무시작일부터 근무가 가능한 자",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-033",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: - 최종 합격자 발표 후 3개월 이내 입사 가능한 자",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "- 최종 합격자 발표 후 3개월 이내 입사 가능한 자",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-034",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: 2. 분야별 응시자격",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "2. 분야별 응시자격",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-035",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: ○ 전력설비영상진단 기술개발담당",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "○ 전력설비영상진단 기술개발담당",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-036",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: ① 관련학과 석사학위 이상 소지자 또는 컴퓨터비전분야 박사 학위 소지자",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "① 관련학과 석사학위 이상 소지자 또는 컴퓨터비전분야 박사 학위 소지자",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-037",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: ② 컴퓨터비전분야 실무경력 보유자",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "② 컴퓨터비전분야 실무경력 보유자",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-038",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: - 관련학과 석사학위 이상 소지자 : 컴퓨터비전분야 실무경력 4년 이상",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "- 관련학과 석사학위 이상 소지자 : 컴퓨터비전분야 실무경력 4년 이상",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-039",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: - 컴퓨터비전분야 박사 학위 소지자 : 컴퓨터비전분야 실무경력 2년 이상",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "- 컴퓨터비전분야 박사 학위 소지자 : 컴퓨터비전분야 실무경력 2년 이상",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-040",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: ○ 국제계약담당",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "○ 국제계약담당",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-041",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: ① 로스쿨 졸업자",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "① 로스쿨 졸업자",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-042",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: ② 영미권 변호사 자격증 소지자",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "② 영미권 변호사 자격증 소지자",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-043",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: ○ 국제재무담당",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "○ 국제재무담당",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-044",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: ① KICPA, AICPA, 세무사 중 1개 이상 자격증 보유자",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "① KICPA, AICPA, 세무사 중 1개 이상 자격증 보유자",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-045",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: ② 회계법인 또는 상장사 회계업무 실무경력 2년 이상",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "② 회계법인 또는 상장사 회계업무 실무경력 2년 이상",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-046",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: ※ KICPA의 경우 필수 경력 조건 적용 제외",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "※ KICPA의 경우 필수 경력 조건 적용 제외",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-047",
+      "importance": 2,
+      "category": "결격사유",
+      "title": "결격사유 삭제: ○ 근무시작일부터 근무가 불가한 자",
+      "change_type": "removed",
+      "prev_value": "○ 근무시작일부터 근무가 불가한 자",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-048",
+      "importance": 2,
+      "category": "결격사유",
+      "title": "결격사유 삭제: ○ 학력 및 경력, 전공 요건 미충족한 자",
+      "change_type": "removed",
+      "prev_value": "○ 학력 및 경력, 전공 요건 미충족한 자",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-049",
+      "importance": 2,
+      "category": "결격사유",
+      "title": "결격사유: ○ 병역법 제76조에서 정한 병역의무 불이행 사실이 있는 자 → ○ 병역사항 : 병역법 제 76조에서 정한 병역의무 불이행 사실이 있는 자",
+      "change_type": "text",
+      "prev_value": "○ 병역법 제76조에서 정한 병역의무 불이행 사실이 있는 자",
+      "curr_value": "○ 병역사항 : 병역법 제 76조에서 정한 병역의무 불이행 사실이 있는 자",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-050",
+      "importance": 2,
+      "category": "결격사유",
+      "title": "결격사유 삭제: ○ 공사 정년에 도달한 자 등",
+      "change_type": "removed",
+      "prev_value": "○ 공사 정년에 도달한 자 등",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-051",
+      "importance": 2,
+      "category": "결격사유",
+      "title": "결격사유 추가: 1. 공통사항",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "1. 공통사항",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-052",
+      "importance": 2,
+      "category": "결격사유",
+      "title": "결격사유 추가: ○ 기타사항",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "○ 기타사항",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-053",
+      "importance": 2,
+      "category": "결격사유",
+      "title": "결격사유 추가: - 최종 합격자 발표 후 3개월 이내 입사 불가한 자",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "- 최종 합격자 발표 후 3개월 이내 입사 불가한 자",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-054",
+      "importance": 2,
+      "category": "결격사유",
+      "title": "결격사유 추가: 2. 분야별 응시자격 미충족자",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "2. 분야별 응시자격 미충족자",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-055",
+      "importance": 2,
+      "category": "가점",
+      "title": "우대사항 삭제: ○ 장애인 : 전형단계별 10% 가점, 동점자 처리시 우대",
+      "change_type": "removed",
+      "prev_value": "○ 장애인 : 전형단계별 10% 가점, 동점자 처리시 우대",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-056",
+      "importance": 2,
+      "category": "가점",
+      "title": "우대사항 삭제: ○ 취업지원대상자 : 모집인원보다 지원자 수가 적거나 같은 경우 5~10% 가점, 동점자 처리시 우대",
+      "change_type": "removed",
+      "prev_value": "○ 취업지원대상자 : 모집인원보다 지원자 수가 적거나 같은 경우 5~10% 가점, 동점자 처리시 우대",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-057",
+      "importance": 2,
+      "category": "가점",
+      "title": "우대사항 삭제: ○ 한전 기간제 근로자 중 위촉연구원 : 1차전형 5%(6개월 이상~1년미만) 또는 10%(1년 이상) 가점",
+      "change_type": "removed",
+      "prev_value": "○ 한전 기간제 근로자 중 위촉연구원 : 1차전형 5%(6개월 이상~1년미만) 또는 10%(1년 이상) 가점",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-058",
+      "importance": 2,
+      "category": "가점",
+      "title": "우대사항 추가: 1. 취업지원대상자 : 동점자 처리시 우대",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "1. 취업지원대상자 : 동점자 처리시 우대",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-059",
+      "importance": 2,
+      "category": "가점",
+      "title": "우대사항 추가: 2. 분야별 우대자격",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "2. 분야별 우대자격",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-060",
+      "importance": 2,
+      "category": "가점",
+      "title": "우대사항 추가: ○ 전력설비영상진단 기술개발담당",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "○ 전력설비영상진단 기술개발담당",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-061",
+      "importance": 2,
+      "category": "가점",
+      "title": "우대사항 추가: ① 영상분석 솔루션의 PoC부터 상용화까지 전주기 수행 경험",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "① 영상분석 솔루션의 PoC부터 상용화까지 전주기 수행 경험",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-062",
+      "importance": 2,
+      "category": "가점",
+      "title": "우대사항 추가: ② 컴퓨터비전분야 연구과제 책임자급 경력 5년 이상인 자",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "② 컴퓨터비전분야 연구과제 책임자급 경력 5년 이상인 자",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-063",
+      "importance": 2,
+      "category": "가점",
+      "title": "우대사항 추가: ③ 컴퓨터비전분야 기술 SCI급 논문 2건 이상 또는 특허출원 5건 이상",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "③ 컴퓨터비전분야 기술 SCI급 논문 2건 이상 또는 특허출원 5건 이상",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-064",
+      "importance": 2,
+      "category": "가점",
+      "title": "우대사항 추가: ○ 국제계약담당",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "○ 국제계약담당",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-065",
+      "importance": 2,
+      "category": "가점",
+      "title": "우대사항 추가: ① 해외변호사 업무경력(3년 이상)",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "① 해외변호사 업무경력(3년 이상)",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-066",
+      "importance": 2,
+      "category": "가점",
+      "title": "우대사항 추가: ② 원자력, 발전, EPC분야 및 클레임 경력자",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "② 원자력, 발전, EPC분야 및 클레임 경력자",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-067",
+      "importance": 2,
+      "category": "가점",
+      "title": "우대사항 추가: ③ 로스쿨 졸업자 중 JD 학위 보유자",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "③ 로스쿨 졸업자 중 JD 학위 보유자",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-068",
+      "importance": 2,
+      "category": "가점",
+      "title": "우대사항 추가: ○ 국제재무담당",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "○ 국제재무담당",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-069",
+      "importance": 2,
+      "category": "가점",
+      "title": "우대사항 추가: ① 연결결산 분야 업무경험자",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "① 연결결산 분야 업무경험자",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    }
+  ],
+  "change_groups": [
+    {
+      "id": "group-stage1-007",
+      "category": "전형",
+      "member_ids": [
+        "stage1-007",
+        "stage1-008",
+        "stage1-009",
+        "stage1-010",
+        "stage1-011",
+        "stage1-012"
+      ],
+      "shared_terms": [
+        "차전형",
+        "배수",
+        "연구역량면접",
+        "직무능력검사",
+        "조직적합",
+        "인재상"
+      ]
+    },
+    {
+      "id": "group-stage1-013",
+      "category": "자격",
+      "member_ids": [
+        "stage1-013",
+        "stage1-030"
+      ],
+      "shared_terms": [
+        "공사",
+        "정년"
+      ]
+    },
+    {
+      "id": "group-stage1-017",
+      "category": "자격",
+      "member_ids": [
+        "stage1-017",
+        "stage1-018",
+        "stage1-019",
+        "stage1-020",
+        "stage1-021",
+        "stage1-023",
+        "stage1-024",
+        "stage1-025",
+        "stage1-036",
+        "stage1-037",
+        "stage1-038",
+        "stage1-039",
+        "stage1-042",
+        "stage1-044",
+        "stage1-045",
+        "stage1-046"
+      ],
+      "shared_terms": [
+        "해당분야",
+        "취득",
+        "소지자",
+        "예정자",
+        "보유자",
+        "경력이"
+      ]
+    },
+    {
+      "id": "group-stage1-032",
+      "category": "자격",
+      "member_ids": [
+        "stage1-032",
+        "stage1-033"
+      ],
+      "shared_terms": [
+        "가능한"
+      ]
+    },
+    {
+      "id": "group-stage1-047",
+      "category": "결격사유",
+      "member_ids": [
+        "stage1-047",
+        "stage1-053"
+      ],
+      "shared_terms": [
+        "불가한"
+      ]
+    },
+    {
+      "id": "group-stage1-055",
+      "category": "가점",
+      "member_ids": [
+        "stage1-055",
+        "stage1-056",
+        "stage1-058"
+      ],
+      "shared_terms": [
+        "동점자",
+        "처리시",
+        "가점",
+        "우대",
+        "취업지원대상자"
+      ]
+    },
+    {
+      "id": "group-stage1-062",
+      "category": "가점",
+      "member_ids": [
+        "stage1-062",
+        "stage1-063"
+      ],
+      "shared_terms": [
+        "컴퓨터비전분야"
+      ]
+    }
+  ],
+  "notice_info": {
+    "period": {
+      "start": "2026.09.08",
+      "end": "2026.09.22"
+    },
+    "rules": [
+      {
+        "topic": "연령",
+        "text": "단, 합격예정자의 연령이 공사의 정년(60세)을 경과한 경우 계약기간은 1년 단위로 함"
+      }
+    ],
+    "submissions": [],
+    "benefits": [
+      {
+        "section": "",
+        "name": "취업지원대상자",
+        "benefit": "동점자 처리시 우대",
+        "notes": [],
+        "change": "changed",
+        "prev_benefit": "모집인원보다 지원자 수가 적거나 같은 경우 5~10% 가점, 동점자 처리시 우대"
+      },
+      {
+        "section": "",
+        "name": "분야별 우대자격",
+        "benefit": null,
+        "notes": [],
+        "change": "new",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "전력설비영상진단 기술개발담당",
+        "benefit": null,
+        "notes": [],
+        "change": "new",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "① 영상분석 솔루션의 PoC부터 상용화까지 전주기 수행 경험",
+        "benefit": null,
+        "notes": [],
+        "change": "new",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "② 컴퓨터비전분야 연구과제 책임자급 경력 5년 이상인 자",
+        "benefit": null,
+        "notes": [],
+        "change": "new",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "③ 컴퓨터비전분야 기술 SCI급 논문 2건 이상 또는 특허출원 5건 이상",
+        "benefit": null,
+        "notes": [],
+        "change": "new",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "국제계약담당",
+        "benefit": null,
+        "notes": [],
+        "change": "new",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "① 해외변호사 업무경력(3년 이상)",
+        "benefit": null,
+        "notes": [],
+        "change": "new",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "② 원자력",
+        "benefit": null,
+        "notes": [],
+        "change": "new",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "발전",
+        "benefit": null,
+        "notes": [],
+        "change": "new",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "EPC분야 및 클레임 경력자",
+        "benefit": null,
+        "notes": [],
+        "change": "new",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "③ 로스쿨 졸업자 중 JD 학위 보유자",
+        "benefit": null,
+        "notes": [],
+        "change": "new",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "국제재무담당",
+        "benefit": null,
+        "notes": [],
+        "change": "new",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "① 연결결산 분야 업무경험자",
+        "benefit": null,
+        "notes": [
+          "자세한 사항은 붙임의 채용공고문 참조"
+        ],
+        "change": "new",
+        "prev_benefit": null
+      }
+    ]
+  },
+  "units": [],
+  "competition": {
+    "published": false,
+    "prev": null,
+    "curr": null,
+    "note": "기관 미공시",
+    "checked_at": null
+  },
+  "requirements": {
+    "tracks": [
+      "전체"
+    ],
+    "regions": [
+      "대전",
+      "서울",
+      "전남광주"
+    ],
+    "certificates": [
+      {
+        "name": "국제계약담당: 영미권 변호사 자격증 소지자",
+        "kind": "required",
+        "applicable_units": [
+          "국제계약담당"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "304768",
+            "page": 2,
+            "quote": "② 영미권 변호사 자격증 소지자",
+            "verified": true
+          }
+        ],
+        "track": "기타",
+        "match": {
+          "names": [
+            "영미권 변호사 자격증"
+          ]
+        }
+      },
+      {
+        "name": "국제재무담당: KICPA, AICPA, 세무사 중 1개 이상 자격증 보유",
+        "kind": "required",
+        "applicable_units": [
+          "국제재무담당"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "304768",
+            "page": 3,
+            "quote": "① KICPA, AICPA, 세무사 중 1개 이상 자격증 보유자",
+            "verified": true
+          }
+        ],
+        "track": "기타",
+        "match": {
+          "names": [
+            "KICPA",
+            "AICPA",
+            "세무사"
+          ]
+        }
+      }
+    ],
+    "majors": [
+      {
+        "name": "전력설비영상진단: 관련학과(전기전자공학계열, 컴퓨터공학계열, 인공지능학과계열) 석사 이상 또는 컴퓨터비전분야 박사",
+        "kind": "accepted",
+        "applicable_units": [
+          "전력설비영상진단 기술개발 담당"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "304768",
+            "page": 2,
+            "quote": "(관련학과:전기전자공학계열,컴퓨터공학계열,인공지능학과계열)",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "304768",
+            "page": 2,
+            "quote": "① 관련학과 석사학위 이상 소지자",
+            "verified": true
+          }
+        ],
+        "track": "기타"
+      },
+      {
+        "name": "국제계약담당: 로스쿨 졸업자",
+        "kind": "accepted",
+        "applicable_units": [
+          "국제계약담당"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "304768",
+            "page": 2,
+            "quote": "① 로스쿨 졸업자",
+            "verified": true
+          }
+        ],
+        "track": "기타"
+      }
+    ],
+    "manual_review_conditions": [],
+    "units": [
+      {
+        "name": "전력설비영상진단 기술개발 담당",
+        "track": "전체",
+        "tracks": [
+          "전체"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      },
+      {
+        "name": "국제계약담당",
+        "track": "전체",
+        "tracks": [
+          "전체"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      },
+      {
+        "name": "국제재무담당",
+        "track": "전체",
+        "tracks": [
+          "전체"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      }
+    ],
+    "common_checks": [
+      {
+        "text": "병역법 제76조에서 정한 병역의무 불이행 사실이 없는 자",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "304768",
+            "page": 2,
+            "quote": "○ 병역사항 : 병역법 제76조에서 정한 병역의무 불이행 사실이 없는 자",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "당사 인사관리규정 제11조의 결격사유가 없는 자",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "304768",
+            "page": 2,
+            "quote": "- 당사 인사관리규정 제11조의 결격사유가 없는 자 [붙임 2] 참고",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "최종 합격자 발표 후 3개월 이내 입사 가능한 자",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "304768",
+            "page": 2,
+            "quote": "- 최종 합격자 발표 후 3개월 이내 입사 가능한 자",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "전력설비영상진단: 컴퓨터비전분야 실무경력 (석사 이상 4년 이상, 박사 2년 이상) 필수",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "304768",
+            "page": 2,
+            "quote": "-관련학과석사이상소지자:컴퓨터비전분야실무경력4년이상",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "304768",
+            "page": 2,
+            "quote": "-컴퓨터비전분야박사소지자:컴퓨터비전분야실무경력2년이상",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "국제재무담당: 회계법인 또는 상장사 회계업무 실무경력 2년 이상 (KICPA는 경력 조건 제외)",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "304768",
+            "page": 3,
+            "quote": "② 회계법인 또는 상장사 회계업무 실무경력 2년 이상",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "304768",
+            "page": 3,
+            "quote": "※ KICPA의 경우 필수 경력(2년) 조건 적용 제외",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "자격요건의 학위·자격증 소지 여부와 경력일수는 지원서 접수 마감일 기준으로 판단",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "304768",
+            "page": 4,
+            "quote": "사항은 모두 지원서 접수 마감일을 기준으로 판단",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "region_note": {
+      "text": "근무지는 회사 인사운영 방침에 따라 필요시 타 지역으로 변경될 수 있음",
+      "evidence": [
+        {
+          "side": "curr",
+          "notice_sn": "304768",
+          "page": 1,
+          "quote": "* 근무지는 회사 인사운영 방침에 따라 필요시 타 지역으로 변경될 수 있음",
+          "verified": true
+        }
+      ]
+    },
+    "bonus_rule": null,
+    "reviewed": {
+      "reviewed_at": "2026-11-30",
+      "reviewer": "AI 자동 추출(claude-sonnet-5-5), 인용 원문 대조 통과분만 · 사람 확인 전",
+      "scope": "전력설비영상진단 기술개발 담당, 국제계약담당, 국제재무담당 (전문직원 3개 분야)"
+    }
+  },
+  "tier": "auto",
+  "category": "시장형"
+}

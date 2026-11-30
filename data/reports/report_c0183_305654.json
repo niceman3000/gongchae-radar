@@ -1,0 +1,659 @@
+{
+  "schema_version": "1.0.0",
+  "pair_id": "c0183-284361-305654",
+  "pair_name": "한국도로공사 · 2026년 한국도로공사 정비직(8급) 채용 공고 [일반전형]",
+  "institution": "한국도로공사",
+  "checked_at": "2026-11-30",
+  "prev": {
+    "sn": "284361",
+    "title": "2025년 한국도로공사 정비직(8급) 인재영입 공고 [일반전형]",
+    "period": {
+      "start": "20250409",
+      "end": "20250423"
+    },
+    "pdf_path": "data/pdf/284361.pdf",
+    "source_url": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=2953894"
+  },
+  "curr": {
+    "sn": "305654",
+    "title": "2026년 한국도로공사 정비직(8급) 채용 공고 [일반전형]",
+    "period": {
+      "start": "20261001",
+      "end": "20261015"
+    },
+    "pdf_path": "data/pdf/305654.pdf",
+    "source_url": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3078693"
+  },
+  "tracks": [
+    "전체"
+  ],
+  "changes": [
+    {
+      "id": "stage1-001",
+      "importance": 1,
+      "category": "인원",
+      "title": "채용인원: 3 → 4",
+      "change_type": "number",
+      "prev_value": 3,
+      "curr_value": 4,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-002",
+      "importance": 2,
+      "category": "지역",
+      "title": "근무지역 목록 변경",
+      "change_type": "list",
+      "prev_value": [
+        "인천"
+      ],
+      "curr_value": [
+        "전북",
+        "경남"
+      ],
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-003",
+      "importance": 2,
+      "category": "모집단위",
+      "title": "모집단위 목록 변경",
+      "change_type": "list",
+      "prev_value": [
+        "도로교통연구원",
+        "인천지사",
+        "첨단기계화센터"
+      ],
+      "curr_value": [
+        "도로교통연구원-품질시험센터",
+        "부산경남본부-합천지사",
+        "서울경기본부-기계화부",
+        "전북본부-기계화부"
+      ],
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-004",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법: - 선발기준 : 실기전형 고득점자 순(인성검사 부적격자 불합격 처리) → - 선발기준 : 실기전형 고득점자 순",
+      "change_type": "text",
+      "prev_value": "- 선발기준 : 실기전형 고득점자 순(인성검사 부적격자 불합격 처리)",
+      "curr_value": "- 선발기준 : 실기전형 고득점자 순",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-005",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법: - 전형방법 : 엔진, 하체, 전기, 판금에 대하여 실기 평가 → - 전형방법 : 4개 항목(엔진, 하체, 전기, 판금)에 대하여 실기 평가",
+      "change_type": "text",
+      "prev_value": "- 전형방법 : 엔진, 하체, 전기, 판금에 대하여 실기 평가",
+      "curr_value": "- 전형방법 : 4개 항목(엔진, 하체, 전기, 판금)에 대하여 실기 평가",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-006",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법: - 인성검사(온라인 개별검사) : JAT(Job Aptitude Test)검사 → - 조직적합도 검사(오프라인 검사) : JAT(Job Aptitude Test) 검사(부적격자 불합격 처리)",
+      "change_type": "text",
+      "prev_value": "- 인성검사(온라인 개별검사) : JAT(Job Aptitude Test)검사",
+      "curr_value": "- 조직적합도 검사(오프라인 검사) : JAT(Job Aptitude Test) 검사(부적격자 불합격 처리)",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-007",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법: - 전형대상 : 실기전형 및 인성검사 통과자 → - 전형대상 : 실기전형 및 조직적합도 검사 통과자",
+      "change_type": "text",
+      "prev_value": "- 전형대상 : 실기전형 및 인성검사 통과자",
+      "curr_value": "- 전형대상 : 실기전형 및 조직적합도 검사 통과자",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-008",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격: - 인턴 근무시작일(`25.05.26. 예정) 이전 전역 예정자 포함 → - 인턴 근무시작일(2026년 11월 20일 예정) 이전 전역 예정자 포함",
+      "change_type": "text",
+      "prev_value": "- 인턴 근무시작일(`25.05.26. 예정) 이전 전역 예정자 포함",
+      "curr_value": "- 인턴 근무시작일(2026년 11월 20일 예정) 이전 전역 예정자 포함",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-009",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격: ㅇ 인턴 근무시작일(`25.05.26. 예정)로부터 근무 가능한 자 → ㅇ 인턴 근무시작일(2026년 11월 20일 예정)로부터 근무 가능한 자",
+      "change_type": "text",
+      "prev_value": "ㅇ 인턴 근무시작일(`25.05.26. 예정)로부터 근무 가능한 자",
+      "curr_value": "ㅇ 인턴 근무시작일(2026년 11월 20일 예정)로부터 근무 가능한 자",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-010",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: ㅇ 자동차, 건설기계 정비 기능사 이상 자격 취득 후 자동차, 건설기계 정비 분야 2년 이상 경력 소지자",
+      "change_type": "removed",
+      "prev_value": "ㅇ 자동차, 건설기계 정비 기능사 이상 자격 취득 후 자동차, 건설기계 정비 분야 2년 이상 경력 소지자",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    }
+  ],
+  "change_groups": [
+    {
+      "id": "group-stage1-004",
+      "category": "전형",
+      "member_ids": [
+        "stage1-004",
+        "stage1-006",
+        "stage1-007"
+      ],
+      "shared_terms": [
+        "부적격자",
+        "인성검사",
+        "불합격",
+        "처리",
+        "조직적합"
+      ]
+    }
+  ],
+  "notice_info": {
+    "period": {
+      "start": "2026.10.01",
+      "end": "2026.10.15"
+    },
+    "rules": [
+      {
+        "topic": "학력",
+        "text": "ㅇ 연령, 성별, 학력 제한 없음[단, 공사 정년(만 60세)에 도달하는 자 제외]"
+      }
+    ],
+    "submissions": [],
+    "benefits": []
+  },
+  "units": [],
+  "competition": {
+    "published": false,
+    "prev": null,
+    "curr": null,
+    "note": "기관 미공시",
+    "checked_at": null
+  },
+  "requirements": {
+    "tracks": [
+      "기타",
+      "기계"
+    ],
+    "regions": [
+      "경기",
+      "경남",
+      "전북",
+      "충남"
+    ],
+    "certificates": [
+      {
+        "name": "자동차정비기능사 (서류전형 자격증 20점)",
+        "kind": "bonus",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305654",
+            "page": 3,
+            "quote": "․ 자동차정비기능사",
+            "verified": true
+          }
+        ],
+        "track": "기계",
+        "points": 20,
+        "unit": "점",
+        "match": {
+          "names": [
+            "자동차정비기능사"
+          ]
+        }
+      },
+      {
+        "name": "자동차정비산업기사·자동차정비기사 (자격증 22점)",
+        "kind": "bonus",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305654",
+            "page": 3,
+            "quote": "․ 자동차정비산업기사/자동차정비기사",
+            "verified": true
+          }
+        ],
+        "track": "기계",
+        "points": 22,
+        "unit": "점",
+        "match": {
+          "names": [
+            "자동차정비산업기사",
+            "자동차정비기사"
+          ]
+        }
+      },
+      {
+        "name": "자동차정비기능장 (자격증 25점)",
+        "kind": "bonus",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305654",
+            "page": 3,
+            "quote": "․ 자동차정비기능장",
+            "verified": true
+          }
+        ],
+        "track": "기계",
+        "points": 25,
+        "unit": "점",
+        "match": {
+          "names": [
+            "자동차정비기능장"
+          ]
+        }
+      },
+      {
+        "name": "건설기계정비기능사 (자격증 7점)",
+        "kind": "bonus",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305654",
+            "page": 3,
+            "quote": "․ 건설기계정비기능사",
+            "verified": true
+          }
+        ],
+        "track": "기계",
+        "points": 7,
+        "unit": "점",
+        "match": {
+          "names": [
+            "건설기계정비기능사"
+          ]
+        }
+      },
+      {
+        "name": "건설기계정비산업기사·건설기계정비기사 (자격증 9점)",
+        "kind": "bonus",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305654",
+            "page": 3,
+            "quote": "․ 건설기계정비산업기사/건설기계정비기사",
+            "verified": true
+          }
+        ],
+        "track": "기계",
+        "points": 9,
+        "unit": "점",
+        "match": {
+          "names": [
+            "건설기계정비산업기사",
+            "건설기계정비기사"
+          ]
+        }
+      },
+      {
+        "name": "건설기계정비기능장 (자격증 12점)",
+        "kind": "bonus",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305654",
+            "page": 3,
+            "quote": "․ 건설기계정비기능장",
+            "verified": true
+          }
+        ],
+        "track": "기계",
+        "points": 12,
+        "unit": "점",
+        "match": {
+          "names": [
+            "건설기계정비기능장"
+          ]
+        }
+      },
+      {
+        "name": "장비운전 자격 1종 대형·1종 특수·건설기계운전 (개당 2점)",
+        "kind": "bonus",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305654",
+            "page": 3,
+            "quote": "․ 1종 대형",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "305654",
+            "page": 3,
+            "quote": "․ 건설기계운전(기능사/면허)",
+            "verified": true
+          }
+        ],
+        "track": "기계",
+        "points": 2,
+        "unit": "점",
+        "match": {
+          "names": [
+            "1종 대형",
+            "1종 특수",
+            "건설기계운전기능사",
+            "건설기계운전면허"
+          ]
+        }
+      },
+      {
+        "name": "정보처리기사·정보처리산업기사 등 사무관련 상위 자격 (3점)",
+        "kind": "bonus",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305654",
+            "page": 3,
+            "quote": "․ 정보처리기사/정보처리산업기사",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "305654",
+            "page": 3,
+            "quote": "․ 컴퓨터활용능력 2급 이상",
+            "verified": true
+          }
+        ],
+        "track": "기계",
+        "points": 3,
+        "unit": "점",
+        "match": {
+          "names": [
+            "정보처리기사",
+            "정보처리산업기사",
+            "프로그래밍기능사",
+            "컴퓨터시스템기사",
+            "전자계산기제어산업기사",
+            "정보기기운용기능사",
+            "사무자동화산업기사",
+            "컴퓨터활용능력 2급"
+          ]
+        }
+      },
+      {
+        "name": "워드프로세서 단일등급·2급 (사무관련 3점)",
+        "kind": "bonus",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305654",
+            "page": 3,
+            "quote": "․ 워드프로세서 단일등급(구1급), 2급",
+            "verified": true
+          }
+        ],
+        "track": "기계",
+        "points": 3,
+        "unit": "점",
+        "match": {
+          "names": [
+            "워드프로세서 1급",
+            "워드프로세서 2급"
+          ]
+        }
+      },
+      {
+        "name": "컴퓨터활용능력 3급·워드프로세서 3급 (사무관련 2점)",
+        "kind": "bonus",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305654",
+            "page": 3,
+            "quote": "․ 컴퓨터활용능력 3급",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "305654",
+            "page": 3,
+            "quote": "․ 워드프로세서 3급",
+            "verified": true
+          }
+        ],
+        "track": "기계",
+        "points": 2,
+        "unit": "점",
+        "match": {
+          "names": [
+            "컴퓨터활용능력 3급",
+            "워드프로세서 3급"
+          ]
+        }
+      }
+    ],
+    "majors": [
+      {
+        "name": "학력·전공 제한 없음 (연령·성별·학력 제한 없음)",
+        "kind": "accepted",
+        "applicable_units": [],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305654",
+            "page": 1,
+            "quote": "□ 연령 ‧ 성별 ‧ 학력 제한 없음 [단, 공사 정년(만 60세)에 도달하는 자 제외]",
+            "verified": true
+          }
+        ],
+        "track": "기계",
+        "unrestricted": true
+      }
+    ],
+    "manual_review_conditions": [],
+    "units": [
+      {
+        "name": "도로교통연구원-품질시험센터",
+        "track": "기타",
+        "tracks": [
+          "기타"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      },
+      {
+        "name": "서울경기본부-기계화부",
+        "track": "기계",
+        "tracks": [
+          "기계"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      },
+      {
+        "name": "전북본부-기계화부",
+        "track": "기계",
+        "tracks": [
+          "기계"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      },
+      {
+        "name": "부산경남본부-합천지사",
+        "track": "기타",
+        "tracks": [
+          "기타"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      }
+    ],
+    "common_checks": [
+      {
+        "text": "남자는 병역필 또는 면제자 (병역특례 근무중인 자 제외)",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305654",
+            "page": 1,
+            "quote": "□ 남자의 경우 병역필 또는 면제자 (병역특례 근무중인 자 제외)",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "인사규정 제8조 결격사유가 없는 자",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305654",
+            "page": 1,
+            "quote": "□ 우리 공사 인사규정 제8조의 결격사유가 없는 자 (붙임 1 참조)",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "인턴 근무시작일(2026년 11월 20일 예정)부터 근무 가능한 자",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305654",
+            "page": 1,
+            "quote": "□ 인턴 근무시작일(2026년 11월 20일 예정)부터 근무 가능한 자",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "지원 기관에서 3년 이상 계속 근무 가능한 자",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305654",
+            "page": 1,
+            "quote": "□ 지원 기관에서 3년 이상 계속 근무 가능한 자",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "text": "공사 정년(만 60세)에 도달하는 자는 제외",
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305654",
+            "page": 1,
+            "quote": "□ 연령 ‧ 성별 ‧ 학력 제한 없음 [단, 공사 정년(만 60세)에 도달하는 자 제외]",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "region_note": {
+      "text": "공고기간 내 타 분야 및 근무지 다중지원 불가",
+      "evidence": [
+        {
+          "side": "curr",
+          "notice_sn": "305654",
+          "page": 1,
+          "quote": "※ 공고기간 내 타 분야 및 근무지 다중지원 불가",
+          "verified": true
+        }
+      ]
+    },
+    "bonus_rule": {
+      "text": "자동차 정비·건설기계 정비·사무관련은 상위자격 1개만 인정, 장비운전은 개당 2점 최대 10점. 선택가점은 가장 유리한 하나만 적용",
+      "evidence": [
+        {
+          "side": "curr",
+          "notice_sn": "305654",
+          "page": 3,
+          "quote": "- 선택가점 : 가장 유리한 선택가점 하나만 적용",
+          "verified": true
+        }
+      ]
+    },
+    "reviewed": {
+      "reviewed_at": "2026-11-30",
+      "reviewer": "AI 자동 추출(claude-sonnet-5-5), 인용 원문 대조 통과분만 · 사람 확인 전",
+      "scope": "정비직(8급) 일반전형 전 모집단위(품질시험센터, 기계화부, 합천지사)"
+    }
+  },
+  "tier": "auto",
+  "category": "시장형"
+}
