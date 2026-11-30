@@ -189,10 +189,13 @@ def render_markdown(result: dict) -> str:
         if not updatable:
             lines += ["", "반영을 추천할 공고는 없어요 (핵심 3곳이거나 일부 분야만 뽑는 작은 공고)."]
             names = "기관이름"
-        lines += ["", "## 반영하려면 (PC, PowerShell)", "",
+        lines += ["", "## 반영하려면", "",
+                  "**GitHub에서 (추천)**: Actions → '새 공고 반영' → Run workflow → 기관 칸에 "
+                  f"`{names}` 입력 → 만들어진 Pull request를 읽어 보고 Merge", "",
+                  "**PC에서**:", "",
                   "```", ".\\.venv\\Scripts\\python.exe tools\\check_new_notices.py",
                   f".\\.venv\\Scripts\\python.exe tools\\update_notices.py --run --only {names}", "```", "",
-                  "반영할 기관만 골라 `--only` 뒤에 적으세요. 비용은 추정이고, 실제 사용액은 실행이 끝나면 보여 줘요."]
+                  "반영할 기관만 고르세요. 비용은 추정이고, 실제 사용액은 반영 요청서에 적혀요."]
     if result["errors"]:
         lines += ["", "## 확인하지 못한 기관", ""] + [f"- {row['institution']}: {row['reason']}" for row in result["errors"]]
     return "\n".join(lines) + "\n"

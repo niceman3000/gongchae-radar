@@ -10,6 +10,8 @@
   ⑤ 데이터 점검: 리포트 규격, 추출 항목, 예시 조건 판정이 오류 없이 도는지 (무료)
   ⑥ 테스트: pytest
   끝나면 바뀐 기관·비용·점검 결과와 commit·push 명령을 보여 준다. push는 사람이 한다.
+  종료 코드: 0 통과, 1 반영한 기관 없음, 2 오류(올리지 말 것), 3 주의 항목 있음(읽고 판단)
+  GitHub에서는 Actions '새 공고 반영'이 이 스크립트를 돌리고 결과를 Pull request로 올린다 (.github/workflows/apply_new_notices.yml)
 
 실행 (프로젝트 최상위 폴더, PowerShell)
   먼저 새 공고 찾기:  .\\.venv\\Scripts\\python.exe tools\\check_new_notices.py
@@ -120,6 +122,72 @@ def check_data(names: list[str], root: Path = ROOT) -> list[str]:
     return problems
 
 
+KIND_NAMES = {"major": "지원 가능 전공", "accepted": "전공 대신 인정 자격증", "required": "필수 자격증", "bonus": "자격증 가점"}
+
+
+def describe(name: str, root: Path = ROOT, max_items: int = 12) -> list[str]:
+    """반영 요청서(Pull request)에 넣을 기관별 요약: 공고, 비교 결과, AI가 뽑은 자격·가점과 근거 쪽수"""
+    from tools.build_auto_reports import all_pairs  # noqa: PLC0415
+
+    pair = next((pair for pair in all_pairs(root) if pair["institution"] == name), None)
+    if not pair:
+        return [f"### {name}", "", "- 짝 목록에 없음"]
+    prefix = str(pair["pair_id"]).split("-", 1)[0]
+    report_path = root / "data" / "reports" / f"report_{prefix}.json"
+    report = json.loads(report_path.read_text(encoding="utf-8")) if report_path.exists() else {}
+    curr, prev = report.get("curr") or {}, report.get("prev") or {}
+
+    def period(side: dict) -> str:
+        days = side.get("period") or {}
+        return "~".join(f"{str(day)[:4]}.{str(day)[4:6]}.{str(day)[6:8]}" for day in (days.get("start"), days.get("end")) if day)
+
+    lines = [f"### {name}", "",
+             f"- 올해(새) 공고: {curr.get('title', '-')} ({pair['curr_sn']}, 접수 {period(curr)})",
+             f"- 작년(비교) 공고: {prev.get('title', '-')} ({pair['prev_sn']}, 접수 {period(prev)})",
+             f"- 작년 대비 변경 후보 {len(report.get('changes') or [])}건"]
+    extracted = root / "evaluation" / "ai_extracted" / f"{prefix}_requirements.json"
+    data = json.loads(extracted.read_text(encoding="utf-8")) if extracted.exists() else {}
+    items = (data.get("items") or []) if data.get("pair_id") == pair["pair_id"] else []
+    if not items:
+        return lines + ["- AI 지원 자격·가점 추출: **없음** (화면에서 '확인 필요'로 보임)", ""]
+    counts = {kind: sum(1 for item in items if item.get("kind") == kind) for kind in KIND_NAMES}
+    lines.append("- AI 지원 자격·가점 추출: " + ", ".join(f"{KIND_NAMES[kind]} {n}개" for kind, n in counts.items() if n)
+                 + " (모두 인용이 원문 그 쪽에 있는지 코드로 대조 통과)")
+    lines += ["", "| 종류 | 내용 | 점수 | 근거 쪽 |", "|---|---|---|---|"]
+    for item in items[:max_items]:
+        pages = ", ".join(sorted({str(ev.get("page")) for ev in item.get("evidence") or []}))
+        points = f"{item['points']}{item.get('unit', '')}" if item.get("points") is not None else ""
+        text = str(item.get("name", "")).replace("|", "/")
+        lines.append(f"| {KIND_NAMES.get(item.get('kind'), item.get('kind'))} | {text} | {points} | {pages} |")
+    if len(items) > max_items:
+        lines.append(f"| … | 외 {len(items) - max_items}개 | | |")
+    return lines + [""]
+
+
+def write_summary(path: Path, updated: list[str], skipped: list[str], problems: list[str], tests_ok: bool,
+                  tail: str, spent: float) -> None:
+    errors = [problem for problem in problems if problem.startswith("오류")]
+    verdict = ("⛔ **오류가 있어요. Merge하지 말고 Close하세요.**" if errors or not tests_ok
+               else "⚠️ **주의 항목이 있어요.** 아래 '데이터 점검 결과'를 읽고, 괜찮으면 Merge하세요." if problems
+               else "✅ 데이터 점검·테스트 통과. 아래 내용을 공고문과 맞춰 보고 괜찮으면 **Merge**하세요.")
+    lines = [f"## 새 공고 반영 요청 ({date.today().isoformat()})", "", verdict, "",
+             f"- 반영 {len(updated)}곳: {', '.join(updated) or '없음'}",
+             f"- 이번 AI 비용: ${spent:.3f}",
+             f"- 데이터 점검: {'통과' if not problems else str(len(problems)) + '건'}",
+             f"- 테스트: {'통과' if tests_ok else '실패'}"]
+    if skipped:
+        lines += ["", "**반영하지 않은 것**", ""] + [f"- {note}" for note in skipped]
+    if problems:
+        lines += ["", "**데이터 점검 결과**", ""] + [f"- {problem}" for problem in problems]
+    lines += ["", "---", ""]
+    for name in updated:
+        lines += describe(name)
+    lines += ["<details><summary>테스트 결과</summary>", "", "```", tail, "```", "</details>", "",
+              "Merge하면 사이트가 새 데이터로 바뀌어요 (Reboot 필요 없음). 반영하지 않으려면 Close."]
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
 def run_tests(root: Path = ROOT) -> tuple[bool, str]:
     process = subprocess.run([sys.executable, "-m", "pytest", "-q", "tests"], cwd=root,
                              capture_output=True, text=True, encoding="utf-8", errors="replace")
@@ -134,6 +202,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--pick", nargs="*", default=[], help="공고 번호 직접 지정: 기관이름=공고번호")
     parser.add_argument("--max-cost", type=float, default=3.0, help="이번 실행 AI 비용 상한 $ (기본 3)")
     parser.add_argument("--skip-tests", action="store_true", help="pytest 건너뛰기 (권장하지 않음)")
+    parser.add_argument("--summary", help="반영 요약을 마크다운으로 쓸 파일 (GitHub 반영 요청서 본문, 11-30)")
     args = parser.parse_args(argv)
 
     picks = dict(item.split("=", 1) for item in args.pick if "=" in item)
@@ -174,8 +243,12 @@ def main(argv: list[str] | None = None) -> int:
         next(row["new_sn"] for row in rows if row["institution"] == name))]
     for name in names:
         if name not in updated:
-            print(f"  {name}: 새 공고로 짝을 짓지 못해 반영하지 않음 (위 수집 기록 참고)")
+            note = f"{name}: 새 공고로 짝을 짓지 못해 반영하지 않음 (위 수집 기록 참고)"
+            notes.append(note)
+            print(f"  {note}")
     if not updated:
+        if args.summary:
+            write_summary(Path(args.summary), [], notes, [], True, "실행 안 함", 0.0)
         print("반영된 기관이 없어요. 바뀐 파일은 git restore 로 되돌릴 수 있어요.")
         return 1
 
@@ -218,17 +291,21 @@ def main(argv: list[str] | None = None) -> int:
                 "cost_usd": round(spent, 4), "problems": problems, "tests_ok": tests_ok})
     UPDATE_LOG.write_text(json.dumps(log, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
+    if args.summary:
+        write_summary(Path(args.summary), updated, notes, problems, tests_ok, tail, spent)
     print(f"\n반영 {len(updated)}곳 · 이번 AI 비용 ${spent:.3f}")
     if errors or not tests_ok:
         print("오류가 있어 올리지 않는 걸 권해요. 내용을 확인하고, 되돌리려면:")
         print("  git restore " + " ".join(CHANGED_PATHS))
         return 2
+    if problems:
+        print("주의 항목이 있어요. 위 '⑤ 데이터 점검'을 읽고 괜찮으면 올리세요.")
     print("올리려면 (한 줄씩):")
     print("  git add " + " ".join(CHANGED_PATHS))
     print(f'  git commit -m "새 공고 반영: {", ".join(updated)}"')
     print("  git push")
-    print("그다음 Streamlit에서 Reboot app (옛 데이터가 남아 있지 않게)")
-    return 0
+    print("데이터만 바뀌면 사이트가 알아서 새로 읽어요 (코드를 바꾼 게 아니면 Reboot 필요 없음)")
+    return 3 if problems else 0
 
 
 if __name__ == "__main__":

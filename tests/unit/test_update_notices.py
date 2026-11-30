@@ -133,3 +133,18 @@ def test_small_new_notice_is_marked_not_recommended(tmp_path):
     assert result["new"][0]["small"] and result["new"][0]["current_headcount"] == 600
     text = render_markdown(result)
     assert "반영 추천 0건" in text and "일부 분야 공고(지금 600명)라 건너뜀" in text and "반영을 추천할 공고는 없어요" in text
+
+
+def test_summary_for_pull_request(tmp_path):
+    """반영 요청서 본문: 판정(✅/⚠️/⛔), 기관별 공고·AI 추출 요약·근거 쪽"""
+    from tools.update_notices import write_summary
+
+    path = tmp_path / "summary.md"
+    write_summary(path, ["한국가스공사"], ["한국철도공사: 일부 분야 공고라 건너뜀"], [], True, "189 passed", 0.12)
+    text = path.read_text(encoding="utf-8")
+    assert text.startswith("## 새 공고 반영 요청") and "✅" in text and "$0.120" in text
+    assert "### 한국가스공사" in text and "| 자격증 가점 |" in text and "반영하지 않은 것" in text
+    write_summary(path, ["한국가스공사"], [], ["주의 · 한국가스공사: 지원 자격·가점 추출이 없음"], True, "", 0)
+    assert "⚠️" in path.read_text(encoding="utf-8")
+    write_summary(path, ["한국가스공사"], [], [], False, "1 failed", 0)
+    assert "⛔" in path.read_text(encoding="utf-8")

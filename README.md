@@ -85,8 +85,12 @@ python -m venv .venv
 |---|---|---|
 | ① 새 공고 찾기: 기관마다 지금 화면 공고보다 새 신입 공채가 있는지 | GitHub Actions가 매일 07:23 (이슈 '새 공고 알림') | 무료 |
 | ② 반영할 공고 고르기 | 사람 | - |
-| ③ 수집 → 글자 옮기기(그림 공고만) → 작년 대비 비교 → 자격·가점 추출 → 데이터 점검 → 테스트 | `tools/update_notices.py` 한 줄 | 공고 1곳 약 $0.1~0.3, 상한 `--max-cost`(기본 $3) |
-| ④ commit · push · Reboot app | 사람 | - |
+| ③ 수집 → 글자 옮기기(그림 공고만) → 작년 대비 비교 → 자격·가점 추출 → 데이터 점검 → 테스트 → **반영 요청서(Pull request)** | GitHub Actions '새 공고 반영' (기관 이름 적고 Run workflow) | 공고 1곳 약 $0.1~0.3, 상한(기본 $3) |
+| ④ 요청서를 읽고 Merge (사이트 반영) 또는 Close | 사람 | - |
+
+GitHub 설정: Settings → Secrets and variables → Actions에 `JOB_API_KEY`, `ANTHROPIC_API_KEY`, Settings → Actions → General에서 'Allow GitHub Actions to create and approve pull requests' 체크.
+
+PC에서 같은 일을 하려면:
 
 ```powershell
 $env:JOB_API_KEY = "data.go.kr 인증키"
@@ -99,7 +103,7 @@ $env:ANTHROPIC_API_KEY = "키"
 - 핵심 3곳(한전·한수원·중부발전)은 정확도 채점의 정답지 공고라 알림만 하고 자동 반영하지 않는다.
 - 데이터 점검이나 테스트가 실패하면 올리지 말라고 알려 주고, 되돌리는 명령(`git restore …`)을 보여 준다.
 - 반영 기록: `data/updates/update_log.json` (날짜, 기관, 공고 번호, 비용, 점검 결과)
-- GitHub Actions 설정: 저장소 Settings → Secrets and variables → Actions에 `JOB_API_KEY` 등록 (`.github/workflows/check_new_notices.yml`)
+- 설정 파일: `.github/workflows/check_new_notices.yml`(매일 찾기), `.github/workflows/apply_new_notices.yml`(반영 요청서)
 
 ## 데이터 다시 만들기 (30곳 전부, 필요할 때만)
 

@@ -1,0 +1,91 @@
+# 새 공고 반영 (11-30, 반자동 갱신 2단계)
+# 사람이 기관을 적고 'Run workflow'를 누르면: 수집 → 글자 옮기기(그림 공고만) → 비교 → AI 자격·가점 추출
+# → 데이터 점검 → 테스트까지 돌리고, 결과를 Pull request(반영 요청서)로 올린다.
+# main(사이트)에는 바로 넣지 않는다. 사람이 요청서를 읽고 Merge해야 사이트가 바뀐다.
+# 필요한 설정
+#   1) Settings → Secrets and variables → Actions: JOB_API_KEY, ANTHROPIC_API_KEY
+#   2) Settings → Actions → General → Workflow permissions:
+#      'Allow GitHub Actions to create and approve pull requests' 체크
+name: 새 공고 반영
+
+on:
+  workflow_dispatch:
+    inputs:
+      institutions:
+        description: "반영할 기관 이름 (여러 곳이면 띄어 쓰기). 예: 한국가스공사 한국도로공사"
+        required: true
+        type: string
+      pick:
+        description: "공고 번호를 직접 고를 때만 (예: 한국철도공사=305302). 보통은 비워 두세요"
+        required: false
+        type: string
+      max_cost:
+        description: "이번 실행 AI 비용 상한 (달러)"
+        required: false
+        default: "3"
+        type: string
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: apply-new-notices   # 두 번 눌러도 하나씩 차례로
+  cancel-in-progress: false
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      PYTHONUNBUFFERED: "1"
+      JOB_API_KEY: ${{ secrets.JOB_API_KEY }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      INSTITUTIONS: ${{ inputs.institutions }}
+      PICK: ${{ inputs.pick }}
+      MAX_COST: ${{ inputs.max_cost }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: 설치
+        run: pip install -r requirements.txt olefile
+      - name: 새 공고 찾기
+        run: python tools/check_new_notices.py
+      - name: 반영 (수집 → 글자 옮기기 → 비교 → AI 추출 → 점검 → 테스트)
+        id: update
+        run: |
+          set +e
+          args="--run --max-cost ${MAX_COST:-3} --summary out/summary.md --only $INSTITUTIONS"
+          if [ -n "$PICK" ]; then args="$args --pick $PICK"; fi
+          python tools/update_notices.py $args
+          code=$?
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          if [ -f out/summary.md ]; then cat out/summary.md >> "$GITHUB_STEP_SUMMARY"; fi
+          exit 0
+      - name: 반영 요청서(Pull request) 만들기
+        if: steps.update.outputs.code != '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CODE: ${{ steps.update.outputs.code }}
+        run: |
+          if git diff --quiet -- config data evaluation results stage2 && \
+             [ -z "$(git ls-files --others --exclude-standard -- config data evaluation results stage2)" ]; then
+            echo "바뀐 데이터가 없어 요청서를 만들지 않아요."; exit 0
+          fi
+          stamp=$(date -u -d '+9 hours' '+%Y%m%d-%H%M')
+          branch="update/$stamp"
+          title="새 공고 반영: $INSTITUTIONS"
+          if [ "$CODE" != "0" ]; then title="[확인 필요] $title"; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add config data evaluation results stage2
+          git commit -m "$title" -m "Actions '새 공고 반영' 실행 결과 ($stamp). 사람이 확인 후 Merge."
+          git push origin "$branch"
+          gh pr create --base main --head "$branch" --title "$title" --body-file out/summary.md
+      - name: 반영할 게 없을 때
+        if: steps.update.outputs.code == '1'
+        run: echo "반영된 기관이 없어요. 위 '반영' 단계 기록을 보세요 (기관 이름, 새 공고 목록)." >> "$GITHUB_STEP_SUMMARY"
