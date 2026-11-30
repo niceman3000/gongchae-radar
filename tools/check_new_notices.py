@@ -45,9 +45,9 @@ RECENT_DAYS = 400  # 새 공고는 최근 1년 남짓만 본다 (목록 쪽 수�
 # 자격·가점 추출(Sonnet 5.5) 곳당 약 $0.10~0.20, 그림·스캔 공고는 글자 옮기기(Haiku 5.5) 약 $0.05가 더 든다.
 COST_PDF = 0.20
 COST_IMAGE = 0.30
-# 새 공고가 지금 공고의 직렬(NCS 분류)을 이만큼 이상 덮으면 '교체'(다음 차수·다음 해 같은 공채), 아니면 '추가'
-# (11-30: 중부발전 2차=기계·전기, 3차=사무·IT·화학·토목·건축처럼 차수마다 직렬이 다르면 둘 다 보여 준다)
-REPLACE_COVERAGE = 0.5
+# 교체·추가 규칙 (11-30): 어떤 직렬도 사라지지 않게
+#   지금 공고의 직렬(NCS 분류)이 전부 더 새 공고(들)에 들어 있으면 그 공고는 정리(교체), 하나라도 남으면 그대로 두고 추가
+#   예) 2차(기계·전기) + 새 공고(전기·사무) → 기계가 남으니 추가. 그 뒤 새 공고(기계·화학) → 2차의 직렬이 다 덮여 2차 정리
 
 
 def load_pairs(root: Path = ROOT) -> dict[str, list[dict]]:
@@ -65,24 +65,30 @@ def tracks(item: dict) -> set[str]:
     return {value.strip() for value in str(item.get("ncsCdNmLst") or "").split(",") if value.strip()}
 
 
-def decide(item: dict, current: list[tuple[dict, dict]]) -> tuple[str, dict | None]:
-    """('교체', 바꿀 짝) 또는 ('추가', None). current = [(짝, 그 짝 올해 공고 상세)].
-    새 공고가 어떤 지금 공고의 직렬을 절반 이상 덮으면 그 공고를 교체한다 (가장 많이 덮는 것).
-    직렬 정보가 없으면 기본 공고(열쇠 없는 것)를 교체한다."""
+def decide(item: dict, current: list[tuple[dict, dict]]) -> tuple[str, list[dict], list[str]]:
+    """새 공고 item이 들어오면 정리될 지금 공고들과 남는 직렬.
+    current = [(짝, 그 짝 올해 공고 상세)]. 돌려줌: ('교체' 또는 '추가', 정리될 짝 목록, 새 공고에 없어 남는 직렬)
+    - 지금 공고마다, 그 공고보다 새 공고들(새 공고 포함)의 직렬을 합쳐 그 공고 직렬을 다 덮으면 정리한다
+    - 새 공고 직렬 정보가 없으면 기본 공고(열쇠 없는 것)를 교체한다 (예전 규칙)"""
     new = tracks(item)
-    best, best_cover = None, 0.0
-    for pair, detail in current:
-        old = tracks(detail)
-        cover = len(new & old) / len(old) if old and new else 0.0
-        if cover > best_cover:
-            best, best_cover = pair, cover
-    if best is not None and best_cover >= REPLACE_COVERAGE:
-        return "교체", best
     if not new:
         primary = next((pair for pair, _ in current if not pair.get("key")), None)
-        if primary:
-            return "교체", primary
-    return "추가", None
+        return ("교체", [primary], []) if primary else ("추가", [], [])
+    new_start = parse_ymd(item.get("pbancBgngYmd")) or date.max
+    retired = []
+    for pair, detail in current:
+        old = tracks(detail)
+        start = parse_ymd(detail.get("pbancBgngYmd")) or date.min
+        newer = set(new)
+        for other, other_detail in current:
+            if other is not pair and (parse_ymd(other_detail.get("pbancBgngYmd")) or date.min) > start:
+                newer |= tracks(other_detail)
+        if old and start < new_start and old <= newer:
+            retired.append(pair)
+    kept = [(pair, tracks(detail)) for pair, detail in current if pair not in retired]
+    closest = max(kept, key=lambda row: len(row[1] & new), default=(None, set()))
+    missing = sorted(closest[1] - new) if closest[0] is not None and closest[1] & new else []
+    return ("교체" if retired else "추가"), retired, missing
 
 
 def detail_item(root: Path, sn: str) -> dict:
@@ -164,14 +170,15 @@ def check(client, institutions: list[dict], pairs: dict[str, dict], *, today: da
                     details += 1
                 except RuntimeError as exc:
                     log(f"  {name} {sn}: 상세 못 받음 ({exc})")
-            action, replaces = decide(item, current)
-            replaced = next((detail for pair, detail in current if pair is replaces), {})
+            action, retired, missing = decide(item, current)
+            titles = [detail.get("recrutPbancTtl") for pair, detail in current if pair in retired]
             found.append({
                 "institution": name,
                 "core": False,  # 11-30: 핵심 3곳도 똑같이 반영 (정확도는 evaluation/snapshot_1130 보관본으로 잼)
                 "action": action,
-                "replaces_pair_id": (replaces or {}).get("pair_id"),
-                "replaces_title": replaced.get("recrutPbancTtl"),
+                "replaces_pair_ids": [pair["pair_id"] for pair in retired],
+                "replaces_titles": titles,
+                "kept_tracks": missing,   # 겹치는 지금 공고에서 새 공고에 없어 남는 직렬 (그래서 그 공고는 유지)
                 "current_titles": [detail.get("recrutPbancTtl") for _, detail in current],
                 "new_sn": sn,
                 "title": item.get("recrutPbancTtl"),
@@ -184,9 +191,13 @@ def check(client, institutions: list[dict], pairs: dict[str, dict], *, today: da
                 "attachment_kind": kind,
                 "estimated_cost_usd": estimate_cost(kind),
             })
-            if action == "교체" and any(row["institution"] == name and row.get("action") == "교체"
-                                        and row["replaces_pair_id"] == found[-1]["replaces_pair_id"] for row in found[:-1]):
-                found[-1]["action"] = "건너뜀"  # 최신 공고가 먼저 → 같은 공고를 바꿀 더 새 공고가 이미 있음
+            # 같은 기관의 더 새 새공고들이 이 공고 직렬을 다 덮으면 건너뜀 (최신 공고가 먼저 처리됨)
+            newer_new = set()
+            for row in found[:-1]:
+                if row["institution"] == name:
+                    newer_new |= set(row["tracks"])
+            if found[-1]["tracks"] and set(found[-1]["tracks"]) <= newer_new:
+                found[-1]["action"] = "건너뜀"
             log(f"  {name}: 새 공고 {sn} ({headcount(item)}명, {status(item, today)}) {item.get('recrutPbancTtl')}")
     return {"checked_at": today.isoformat(), "since": since.isoformat(), "new": found, "errors": errors,
             "api_calls": getattr(client, "calls", None)}
@@ -205,9 +216,12 @@ def render_markdown(result: dict) -> str:
                   "|---|---|---|---|---|---|---|---|"]
         for row in new:
             if row.get("action") == "건너뜀":
-                effect = "건너뜀: 같은 공고를 더 새 공고가 교체"
+                effect = "건너뜀: 이 공고 직렬을 더 새 공고가 다 뽑음"
             elif row.get("action") == "교체":
-                effect = f"교체: '{row.get('replaces_title') or '지금 공고'}' 대신 이 공고"
+                gone = ", ".join(f"'{title}'" for title in row.get("replaces_titles") or []) or "지금 공고"
+                effect = f"교체: {gone} 정리 (그 공고 직렬이 모두 새 공고에 있음)"
+            elif row.get("kept_tracks"):
+                effect = f"추가: 지금 공고 유지 ({', '.join(row['kept_tracks'])} 직렬이 새 공고에 없음)"
             else:
                 effect = "추가: 지금 공고와 직렬이 달라 함께 보여 줌"
             kind = "" if row["attachment_kind"] == "pdf" else " (그림 공고, 글자 옮기기 포함)"

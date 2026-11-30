@@ -2,8 +2,8 @@
 """
 새 공고 반영 (11-30, 반자동 갱신 2단계 · 사람이 고른 기관만 · AI 비용 상한)
 
-한 기관에 공고 여러 개 (11-30): 새 공고마다 '교체'(지금 공고와 직렬이 절반 이상 겹침 → 다음 차수·다음 해 같은 공채)
-또는 '추가'(직렬이 다름 → 지금 공고 옆에 함께)를 tools/check_new_notices.py가 정해 두고, 여기서 그대로 처리한다.
+한 기관에 공고 여러 개 (11-30): 지금 공고의 직렬이 모두 더 새 공고(들)에 들어가면 그 공고를 정리('교체'),
+하나라도 남으면 그대로 두고 '추가'. tools/check_new_notices.py가 정해 두고, 여기서 그대로 처리한다.
 
 순서 (한 줄로 이어서 실행)
   ① 수집: 고른 새 공고를 '올해 공고'로 고정하고 약 1년 전 공고와 다시 짝짓기, 상세·공고문 받기 (무료)
@@ -89,24 +89,23 @@ def spent_so_far(root: Path = ROOT) -> float:
     return total
 
 
-def place_pair(new: dict, action: str, replaced: dict | None, root: Path = ROOT) -> dict:
-    """새 짝을 config/auto_pairs.json에 넣는다. 교체면 바꿀 짝을 빼고 그 자리(파일 이름 열쇠)를 이어받고,
-    추가면 '기관코드_공고번호' 열쇠로 따로 둔다. 바꿀 짝이 핵심 3곳(demo_pairs)이면 거기서 뺀다. 넣은 짝을 돌려준다."""
+def place_pair(new: dict, action: str, replaced: list[dict], root: Path = ROOT) -> dict:
+    """새 짝을 config/auto_pairs.json에 넣고, 정리될 짝(replaced)을 뺀다 (핵심 3곳이면 demo_pairs에서).
+    정리되는 짝 중 기관 기본 공고(열쇠 없음)가 있으면 그 자리(report_<기관코드>.json)를 이어받고,
+    아니면 '기관코드_공고번호' 열쇠로 따로 둔다. 넣은 짝을 돌려준다."""
     pair = dict(new)
     code = str(pair["pair_id"]).split("-", 1)[0]
-    if action == "추가":
-        pair["key"] = f"{code}_{pair['curr_sn']}"
-    elif replaced and replaced.get("key"):
-        pair["key"] = f"{code}_{pair['curr_sn']}"
+    gone = {item["pair_id"] for item in replaced}
+    if any(not item.get("key") for item in replaced):
+        pair.pop("key", None)
     else:
-        pair.pop("key", None)  # 기관의 기본 공고 자리 (report_<기관코드>.json)
+        pair["key"] = f"{code}_{pair['curr_sn']}"
     for name in ("auto_pairs.json", "demo_pairs.json"):
         path = root / "config" / name
         if not path.exists():
             continue
         data = json.loads(path.read_text(encoding="utf-8"))
-        kept = [item for item in data.get("pairs", [])
-                if not (replaced and item.get("pair_id") == replaced.get("pair_id"))
+        kept = [item for item in data.get("pairs", []) if item.get("pair_id") not in gone
                 and not (item.get("institution") == pair["institution"] and item.get("curr_sn") == pair["curr_sn"])]
         if name == "auto_pairs.json":
             kept.append(pair)
@@ -186,7 +185,7 @@ def describe(done: dict, root: Path = ROOT, max_items: int = 12) -> list[str]:
         days = side.get("period") or {}
         return "~".join(f"{str(day)[:4]}.{str(day)[4:6]}.{str(day)[6:8]}" for day in (days.get("start"), days.get("end")) if day)
 
-    effect = (f"교체 ('{done['replaced_title']}' 대신)" if done["action"] == "교체" and done.get("replaced_title")
+    effect = (f"교체 ('{done['replaced_title']}' 정리)" if done["action"] == "교체" and done.get("replaced_title")
               else "교체" if done["action"] == "교체" else "추가 (지금 공고와 직렬이 달라 함께 보여 줌)")
     lines = [f"### {pair['institution']} · {effect}", "",
              f"- 올해(새) 공고: {curr.get('title', '-')} ({pair['curr_sn']}, 접수 {period(curr)})",
@@ -298,17 +297,17 @@ def main(argv: list[str] | None = None) -> int:
             print(f"  {note}")
             continue
         action = row.get("action")
-        replaced = next((pair for pair, _ in current if pair["pair_id"] == row.get("replaces_pair_id")), None)
+        replaced = [pair for pair, _ in current if pair["pair_id"] in (row.get("replaces_pair_ids") or [])]
         if action not in ("교체", "추가"):  # 직접 지정한 공고: 받은 상세의 직렬로 정한다
-            action, replaced = decide(detail_item(ROOT, sn), current)
+            action, replaced, _ = decide(detail_item(ROOT, sn), current)
         if not current:
             action = "교체"  # 짝이 없던 기관이면 기본 공고로
         placed = place_pair(new, action, replaced)
-        if replaced:
-            replaced_ids.add(replaced["pair_id"])
-        replaced_title = next((detail.get("recrutPbancTtl") for pair, detail in current if pair is replaced), None)
+        replaced_ids.update(pair["pair_id"] for pair in replaced)
+        replaced_title = ", ".join(str(detail.get("recrutPbancTtl")) for pair, detail in current if pair in replaced) or None
         done.append({"pair": placed, "action": action, "replaced_title": replaced_title})
-        print(f"  {name}: {action} → {placed['pair_id']}" + (f" (대신: {replaced['pair_id']})" if replaced else ""))
+        print(f"  {name}: {action} → {placed['pair_id']}"
+              + (f" (정리: {', '.join(pair['pair_id'] for pair in replaced)})" if replaced else ""))
     if not done:
         if args.summary:
             write_summary(Path(args.summary), [], notes, [], True, "실행 안 함", 0.0)

@@ -63,16 +63,22 @@ def test_status_and_attachment_kind():
     assert attachment_kind({"files": []}) == ("", "none")
 
 
-def test_decide_replace_same_tracks_add_different_tracks():
-    """중부발전: 2차(기계·전기) 옆에 3차(사무·IT·화학·건설)는 추가, 다음 해 2차(기계·전기)는 교체.
-    철도: 600명 공채(5개 직렬) 뒤의 관제분야(1개 직렬)는 추가"""
-    second = ({"pair_id": "c9-1-2"}, notice("2", "20260707", ncs="기계,전기.전자,환경.에너지.안전"))
-    third = notice("3", "20260923", ncs="경영.회계.사무,정보통신,화학,건설")
-    assert decide(third, [second]) == ("추가", None)
-    next_second = notice("4", "20270707", ncs="기계,전기.전자")
-    assert decide(next_second, [second, ({"pair_id": "c9-5-3", "key": "c9_3"}, third)]) == ("교체", second[0])
+def test_decide_never_drops_a_track():
+    """11-30 규칙: 지금 공고의 직렬이 전부 더 새 공고(들)에 있을 때만 정리(교체), 하나라도 남으면 추가"""
+    second = ({"pair_id": "c9-1-2"}, notice("2", "20260707", ncs="기계,전기.전자"))
+    # 다른 직렬 → 추가
+    assert decide(notice("3", "20260923", ncs="경영.회계.사무,화학"), [second]) == ("추가", [], [])
+    # 다음 해 같은 직렬(+사무) → 교체
+    assert decide(notice("4", "20270707", ncs="기계,전기.전자,경영.회계.사무"), [second]) == ("교체", [second[0]], [])
+    # 일부만 겹침(전기만) → 기계가 남으니 추가, 남는 직렬 알려 줌
+    assert decide(notice("5", "20261001", ncs="전기.전자,경영.회계.사무"), [second]) == ("추가", [], ["기계"])
+    # 그 뒤 기계·화학 공고 → 2차의 기계·전기가 더 새 공고들에 다 들어가 2차 정리
+    added = ({"pair_id": "c9-6-5", "key": "c9_5"}, notice("5", "20261001", ncs="전기.전자,경영.회계.사무"))
+    action, retired, _ = decide(notice("7", "20261101", ncs="기계,화학"), [second, added])
+    assert action == "교체" and retired == [second[0]]
+    # 철도: 600명 공채(5개 직렬) 뒤 관제분야(1개) → 추가
     rail = ({"pair_id": "c7-1-2"}, notice("2", "20260807", ncs="경영.회계.사무,운전.운송,기계,전기.전자,정보통신"))
-    assert decide(notice("9", "20261120", ncs="운전.운송"), [rail]) == ("추가", None)
+    assert decide(notice("9", "20261120", ncs="운전.운송"), [rail])[0] == "추가"
 
 
 def test_check_marks_replace_add_and_skip_and_writes_no_files(tmp_path):
@@ -81,18 +87,18 @@ def test_check_marks_replace_add_and_skip_and_writes_no_files(tmp_path):
     write_pairs(tmp_path, [{"institution": "중부", "pair_id": "c1-90-100", "prev_sn": "90", "curr_sn": "100"}])
     client = FakeClient({"C1": [current,
                                 notice("300", "20261120", "20261204", ncs="기계,전기.전자"),       # 교체 (최신)
-                                notice("250", "20261001", "20261010", ncs="기계,전기.전자"),       # 같은 공고를 더 새 공고가 교체
+                                notice("250", "20261001", "20261010", ncs="기계"),                 # 직렬을 더 새 공고가 다 뽑음
                                 notice("200", "20260923", "20261002", ncs="경영.회계.사무,화학")]},  # 추가
                         {"300": "공고문.pdf", "250": "a.pdf", "200": "공고.jpg"})
     result = check(client, [{"name": "중부", "pblntInstCd": "C1", "tier": "verified"}], load_pairs(tmp_path),
                    today=date(2026, 11, 30), since=date(2026, 11, 21), root=tmp_path, log=lambda *_: None)
     rows = {row["new_sn"]: row for row in result["new"]}
-    assert rows["300"]["action"] == "교체" and rows["300"]["replaces_pair_id"] == "c1-90-100"
+    assert rows["300"]["action"] == "교체" and rows["300"]["replaces_pair_ids"] == ["c1-90-100"]
     assert rows["250"]["action"] == "건너뜀"
     assert rows["200"]["action"] == "추가" and rows["200"]["estimated_cost_usd"] == 0.30
     assert not rows["300"]["core"]  # 핵심 3곳도 똑같이
     text = render_markdown(result)
-    assert "교체: '2026년 하반기 신입사원 채용' 대신 이 공고" in text and "추가: 지금 공고와 직렬이 달라" in text
+    assert "교체: '2026년 하반기 신입사원 채용' 정리" in text and "추가: 지금 공고와 직렬이 달라" in text
     assert "건너뜀" in text and "댓글로 `반영`" in text and "예상 비용 합계 약 $0.50" in text
     assert sorted(path.name for path in (tmp_path / "data/api").iterdir()) == ["api_detail_100.json"]
 
@@ -119,12 +125,12 @@ def test_place_pair_replace_add_and_core(tmp_path):
     write_pairs(tmp_path, [{"institution": "중부", "pair_id": "c1-90-100", "curr_sn": "100"}],
                 demo=[{"institution": "한전", "pair_id": "kepco-old", "curr_sn": "5"},
                       {"institution": "한수원", "pair_id": "khnp-old", "curr_sn": "6"}])
-    added = place_pair({"institution": "중부", "pair_id": "c1-80-200", "curr_sn": "200"}, "추가", None, tmp_path)
+    added = place_pair({"institution": "중부", "pair_id": "c1-80-200", "curr_sn": "200"}, "추가", [], tmp_path)
     assert added["key"] == "c1_200"
     replaced = place_pair({"institution": "중부", "pair_id": "c1-90-300", "curr_sn": "300"}, "교체",
-                          {"pair_id": "c1-90-100"}, tmp_path)
+                          [{"pair_id": "c1-90-100"}], tmp_path)
     assert "key" not in replaced                                   # 기본 공고 자리(report_c1.json)를 이어받음
-    place_pair({"institution": "한전", "pair_id": "c2-4-7", "curr_sn": "7"}, "교체", {"pair_id": "kepco-old"}, tmp_path)
+    place_pair({"institution": "한전", "pair_id": "c2-4-7", "curr_sn": "7"}, "교체", [{"pair_id": "kepco-old"}], tmp_path)
     assert sorted(pair["pair_id"] for pair in all_pairs(tmp_path)) == ["c1-80-200", "c1-90-300", "c2-4-7", "khnp-old"]
     assert sorted(pair_key(pair) for pair in all_pairs(tmp_path)) == ["c1", "c1_200", "c2", "khnp"]
 
