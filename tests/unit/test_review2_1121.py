@@ -9,13 +9,14 @@ from pathlib import Path
 from app.pages.matches import _date_short, _short_title
 from app.ui_components import _fragment_meaning, _tidy_list_text, diff_side_html
 from src.eligibility import EligibilityResult, UserCondition, _with_ro, evaluate, readable_unit_name
+from tests.conftest import SNAPSHOT_REPORTS  # 11-30: 사이트 데이터 대신 얼린 보관본으로 검사
 
 ROOT = Path(__file__).resolve().parents[2]
 
 
 def test_special_only_notice_is_ineligible_for_general_applicant() -> None:
     """1번: 수자원공사 26 하반기는 보훈·장애인 전용 → 일반 지원자 '안 맞음', 대상자 안내는 남김"""
-    path = next(p for p in (ROOT / "data" / "reports").glob("*.json")
+    path = next(p for p in (SNAPSHOT_REPORTS).glob("*.json")
                 if json.loads(p.read_text(encoding="utf-8"))["institution"] == "한국수자원공사")
     report = json.loads(path.read_text(encoding="utf-8"))
     result = evaluate(UserCondition("전기", "부산·울산", ("전기기사",)), report)

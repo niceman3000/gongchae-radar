@@ -8,12 +8,13 @@ from pathlib import Path
 import pytest
 
 from src.change_summary import _dates, schedule, summarize
+from tests.conftest import SNAPSHOT_REPORTS  # 11-30: 사이트 데이터 대신 얼린 보관본으로 검사
 
 ROOT = Path(__file__).resolve().parents[2]
 
 
 def _report(institution: str) -> dict:
-    for path in (ROOT / "data" / "reports").glob("*.json"):
+    for path in (SNAPSHOT_REPORTS).glob("*.json"):
         report = json.loads(path.read_text(encoding="utf-8"))
         if report["institution"] == institution:
             return report
@@ -65,7 +66,7 @@ def test_mismatched_pair_is_not_compared() -> None:
 def test_every_schedule_is_in_order() -> None:
     """30곳 모두: 서류 발표 → 필기 발표 → 면접 → 최종 발표 순서"""
     order = ["서류 합격 발표", "필기 합격 발표", "면접", "최종 발표"]
-    for path in (ROOT / "data" / "reports").glob("*.json"):
+    for path in (SNAPSHOT_REPORTS).glob("*.json"):
         cells = [cell for cell in schedule(json.loads(path.read_text(encoding="utf-8"))) if cell["name"] in order]
         firsts = [cell["first"] for cell in cells]
         assert firsts == sorted(firsts), path.name

@@ -54,12 +54,13 @@ def all_pairs(root: Path = ROOT) -> list[dict]:
     """30곳 전부: 핵심 3곳(config/demo_pairs.json) + 자동 수집 27곳(config/auto_pairs.json).
     11-19부터 30곳 모두 같은 방법(코드 비교 + AI 추출 조건)으로 리포트를 만든다.
     핵심 3곳의 원문 대조 결과(evaluation/ground_truth)는 화면에 쓰지 않고 채점용 정답지로만 쓴다."""
-    pairs = []
-    for name in ("demo_pairs.json", "auto_pairs.json"):
+    pairs: dict[str, dict] = {}
+    for name in ("demo_pairs.json", "auto_pairs.json"):  # 같은 기관이면 auto_pairs(새 공고 반영분)가 이긴다 (11-30)
         path = root / "config" / name
         if path.exists():
-            pairs.extend(json.loads(path.read_text(encoding="utf-8")).get("pairs", []))
-    return [{**pair, "tier": "auto"} for pair in pairs]
+            for pair in json.loads(path.read_text(encoding="utf-8")).get("pairs", []):
+                pairs[pair["institution"]] = pair
+    return [{**pair, "tier": "auto"} for pair in pairs.values()]
 
 
 def build_all(root: Path = ROOT, only: list[str] | None = None, log=print) -> list[Path]:

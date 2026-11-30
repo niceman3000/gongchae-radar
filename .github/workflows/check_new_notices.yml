@@ -28,7 +28,9 @@ jobs:
       - name: 새 공고 찾기 (표준 라이브러리만 사용, 설치 없음)
         env:
           JOB_API_KEY: ${{ secrets.JOB_API_KEY }}
-        run: python tools/check_new_notices.py --out out
+        run: |
+          python tools/check_new_notices.py --out out
+          cat out/new_notices.md >> "$GITHUB_STEP_SUMMARY"   # 실행 기록 화면에 바로 표로 보이게 (내려받기 없이)
       - name: 결과 파일 남기기
         if: always()
         uses: actions/upload-artifact@v4

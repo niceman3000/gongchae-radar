@@ -79,9 +79,10 @@ def _preview(reports: list[dict]) -> None:
     results = [item for item in evaluate_all(condition, reports) if item.relevance == "match"]
     row = next((item for item in results if is_open(item)), results[0] if results else None)
     change = None
-    for report in reports:
-        if report.get("pair_id") != "kepco-2025-2026-h2":
-            continue
+    # 한전 예시가 먼저, 한전이 새 공고로 바뀌어 없으면 다른 공고에서 '신설' 변경을 찾는다 (11-30)
+    for report in sorted(reports, key=lambda item: item.get("pair_id") != "kepco-2025-2026-h2"):
+        if change:
+            break
         for item in report.get("changes") or []:
             title, meaning = concise_change_title(item, str(report["pair_id"]), report.get("notice_info"))
             if "신설" in title and meaning:

@@ -8,7 +8,7 @@ import re
 
 import pytest
 
-from src.report_repository import ReportRepository, report_dir
+from src.report_repository import DEFAULT_REPORT_DIR, ReportRepository
 from tools.collect_institutions import is_target, normalize_title, pick_pair
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -51,7 +51,7 @@ def test_target_filter(item, expected):
 
 
 def test_all_30_reports_pass_schema_and_have_requirements():
-    repository = ReportRepository(report_dir())
+    repository = ReportRepository(DEFAULT_REPORT_DIR)  # 지금 사이트 데이터 (보관본 아님)
     reports = repository.list_reports()
     assert not repository.errors, repository.errors
     assert len(reports) == 30

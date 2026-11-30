@@ -1,6 +1,7 @@
 # 새 공고 반영 (11-30, 반자동 갱신 2단계)
 # 두 가지로 시작한다 (11-30 칸 채우기도 번거롭다는 의견으로 간단하게)
-#   ① '새 공고 알림' 이슈에 댓글로 '반영'이라고 쓰기 → 반영 추천 공고 전부
+#   ① '새 공고 알림' 이슈에 댓글 '반영' → 반영 추천 공고 전부
+#      댓글 '반영 한국가스공사 한국도로공사' → 적은 기관만
 #   ② Actions → Run workflow (칸을 비워 두면 반영 추천 공고 전부, 기관 이름을 적으면 그 기관만)
 # 그러면: 수집 → 글자 옮기기(그림 공고만) → 비교 → AI 자격·가점 추출
 # → 데이터 점검 → 테스트까지 돌린다.
@@ -59,6 +60,7 @@ jobs:
       PICK: ${{ inputs.pick }}
       MAX_COST: ${{ inputs.max_cost }}
       ISSUE: ${{ github.event.issue.number }}
+      COMMENT: ${{ github.event.comment.body }}
     steps:
       - name: 댓글에 '시작했어요' 남기기
         if: github.event_name == 'issue_comment'
@@ -79,6 +81,10 @@ jobs:
         id: update
         run: |
           set +e
+          set -f   # 댓글 글자를 파일 이름으로 펼치지 않게
+          if [ -z "$INSTITUTIONS" ] && [ -n "$COMMENT" ]; then
+            INSTITUTIONS=$(printf '%s' "$COMMENT" | head -n 1 | sed 's/^반영//')   # '반영 가스공사 …' → 기관 이름만
+          fi
           args="--run --max-cost ${MAX_COST:-3} --summary out/summary.md"
           if [ -n "$INSTITUTIONS" ]; then args="$args --only $INSTITUTIONS"; fi
           if [ -n "$PICK" ]; then args="$args --pick $PICK"; fi

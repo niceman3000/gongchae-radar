@@ -1,0 +1,996 @@
+{
+  "schema_version": "1.0.0",
+  "pair_id": "c0305-291726-305973",
+  "pair_name": "한전KPS · [한전KPS(주)]2026년도 하반기 신입사원 채용공고",
+  "institution": "한전KPS",
+  "checked_at": "2026-11-19",
+  "prev": {
+    "sn": "291726",
+    "title": "[한전KPS(주)]2025년도 하반기 신입사원 채용공고",
+    "period": {
+      "start": "20251002",
+      "end": "20251021"
+    },
+    "pdf_path": "data/pdf/291726.pdf",
+    "source_url": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=2992864"
+  },
+  "curr": {
+    "sn": "305973",
+    "title": "[한전KPS(주)]2026년도 하반기 신입사원 채용공고",
+    "period": {
+      "start": "20261013",
+      "end": "20261028"
+    },
+    "pdf_path": "data/pdf/305973.pdf",
+    "source_url": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3080428"
+  },
+  "tracks": [
+    "전체"
+  ],
+  "changes": [
+    {
+      "id": "stage1-001",
+      "importance": 1,
+      "category": "인원",
+      "title": "채용인원: 140 → 147",
+      "change_type": "number",
+      "prev_value": 140,
+      "curr_value": 147,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-005",
+      "importance": 1,
+      "category": "자격",
+      "title": "응시자격: ○발전설비운영(G4_해외사업)_기계 : 관련 분야 기사, 기술사 등 자격·면허 소지자, 어학 토익 700점 이상, 영어우수자(OPIc IH 또는 TOEIC Speaking AL등급 이상) → ○발전설비운영(G3_일반)_기계, 전기, 비파괴 : 관련 분야 산업기사 이상 자격·면허 소지자, 어학 토익 500점 이상",
+      "change_type": "number",
+      "prev_value": "○발전설비운영(G4_해외사업)_기계 : 관련 분야 기사, 기술사 등 자격·면허 소지자, 어학 토익 700점 이상, 영어우수자(OPIc IH 또는 TOEIC Speaking AL등급 이상)",
+      "curr_value": "○발전설비운영(G3_일반)_기계, 전기, 비파괴 : 관련 분야 산업기사 이상 자격·면허 소지자, 어학 토익 500점 이상",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-002",
+      "importance": 2,
+      "category": "직무분야(NCS)",
+      "title": "직무분야(NCS) 목록 변경",
+      "change_type": "list",
+      "prev_value": [
+        "건설",
+        "재료",
+        "정보통신"
+      ],
+      "curr_value": [
+        "환경.에너지.안전"
+      ],
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-003",
+      "importance": 2,
+      "category": "모집단위",
+      "title": "모집단위 목록 변경",
+      "change_type": "list",
+      "prev_value": [
+        "G2 보훈기계",
+        "G2 보훈전기",
+        "G2 용접",
+        "G3 보훈상경",
+        "G3 영흥태안기계",
+        "G3 제주기계",
+        "G4 상경",
+        "G4 해외기계",
+        "일반급 건축"
+      ],
+      "curr_value": [
+        "G3 비파괴"
+      ],
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-004",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: ○경영·회계·사무(G4_일반)_상경 : 전공 및 자격제한 없음, 어학 토익 700점 이상",
+      "change_type": "removed",
+      "prev_value": "○경영·회계·사무(G4_일반)_상경 : 전공 및 자격제한 없음, 어학 토익 700점 이상",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-006",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: ○경영·회계·사무(G3_보훈)_상경 : 전공 및 자격제한 없음, 어학 토익 500점 이상, 국가유공자 등 예우 및 지원에 관한 법률 등 보훈관계법률에 의한 취업지원 대상자",
+      "change_type": "removed",
+      "prev_value": "○경영·회계·사무(G3_보훈)_상경 : 전공 및 자격제한 없음, 어학 토익 500점 이상, 국가유공자 등 예우 및 지원에 관한 법률 등 보훈관계법률에 의한 취업지원 대상자",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-007",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: ○발전설비운영(G3_일반)_기계, 전기 : 관련 분야 산업기사 이상 자격·면허 소지자, 어학 토익 500점 이상",
+      "change_type": "removed",
+      "prev_value": "○발전설비운영(G3_일반)_기계, 전기 : 관련 분야 산업기사 이상 자격·면허 소지자, 어학 토익 500점 이상",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-008",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격: ○발전설비운영(G2_일반)_기계, 전기, 용접 : 최종학력이 고등학교 졸업한 자 또는 졸업예정자, 관련 분야 기능사 이상 자격·면허 소지자 → ○발전설비운영(G2_일반)_기계, 전기 : 최종학력이 고등학교 졸업한 자 또는 졸업예정자, 관련 분야 기능사 이상 자격·면허 소지자",
+      "change_type": "text",
+      "prev_value": "○발전설비운영(G2_일반)_기계, 전기, 용접 : 최종학력이 고등학교 졸업한 자 또는 졸업예정자, 관련 분야 기능사 이상 자격·면허 소지자",
+      "curr_value": "○발전설비운영(G2_일반)_기계, 전기 : 최종학력이 고등학교 졸업한 자 또는 졸업예정자, 관련 분야 기능사 이상 자격·면허 소지자",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-009",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: ○발전설비운영(G2_보훈)_기계, 전기 : 최종학력이 고등학교 졸업한 자 또는 졸업예정자, 관련 분야 기능사 이상 자격·면허 소지자, 국가유공자 등 예우 및 지원에 관한 법률 등 보훈관계법률에 의한 취업지원 대상자",
+      "change_type": "removed",
+      "prev_value": "○발전설비운영(G2_보훈)_기계, 전기 : 최종학력이 고등학교 졸업한 자 또는 졸업예정자, 관련 분야 기능사 이상 자격·면허 소지자, 국가유공자 등 예우 및 지원에 관한 법률 등 보훈관계법률에 의한 취업지원 대상자",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-010",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: ○전문직(일반급)_건축 : 관련 분야 기사, 기술사 등 자격·면허 소지자, 어학 토익 700점 이상",
+      "change_type": "removed",
+      "prev_value": "○전문직(일반급)_건축 : 관련 분야 기사, 기술사 등 자격·면허 소지자, 어학 토익 700점 이상",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    }
+  ],
+  "change_groups": [
+    {
+      "id": "group-stage1-004",
+      "category": "자격",
+      "member_ids": [
+        "stage1-005",
+        "stage1-004",
+        "stage1-006",
+        "stage1-007",
+        "stage1-009",
+        "stage1-010"
+      ],
+      "shared_terms": [
+        "산업기사",
+        "전기",
+        "기술사",
+        "기사",
+        "자격제한",
+        "경영"
+      ]
+    }
+  ],
+  "notice_info": {
+    "period": {
+      "start": "2026.10.13",
+      "end": "2026.10.28"
+    },
+    "rules": [
+      {
+        "topic": "학력",
+        "text": "발전설비운영(G2_일반)_기계, 전기 : 최종학력이 고등학교 졸업한 자 또는 졸업예정자, 관련 분야 기능사 이상 자격·면허 소지자"
+      }
+    ],
+    "submissions": [],
+    "benefits": [
+      {
+        "section": "",
+        "name": "고급자격증/가점자격증 보유자",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "영어우수자",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "보훈대상자",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "장애인",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "저소득계층",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "다문화가정의 자녀",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "북한이탈주민",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "이전지역인재",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "자립준비청년",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      }
+    ]
+  },
+  "units": [],
+  "competition": {
+    "published": false,
+    "prev": null,
+    "curr": null,
+    "note": "기관 미공시",
+    "checked_at": null
+  },
+  "requirements": {
+    "tracks": [
+      "ICT",
+      "기계",
+      "전기",
+      "기타"
+    ],
+    "regions": [
+      "강원",
+      "경기",
+      "경남",
+      "경북",
+      "대구",
+      "대전",
+      "부산",
+      "서울",
+      "세종",
+      "울산",
+      "인천",
+      "전남광주",
+      "전북",
+      "제주",
+      "충남",
+      "충북",
+      "해외"
+    ],
+    "certificates": [
+      {
+        "name": "G4 전산 필수 자격: 컴퓨터시스템응용·정보통신·정보관리 기술사",
+        "kind": "required",
+        "applicable_units": [
+          "G4 전산"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305973",
+            "page": 16,
+            "quote": "[기 술 사] 컴퓨터시스템응용, 정보통신, 정보관리",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "305973",
+            "page": 2,
+            "quote": "관련 분야 기사, 기술사 등 자격·면허 소지자('붙임1' 참조)",
+            "verified": true
+          }
+        ],
+        "track": "ICT",
+        "match": {
+          "items": [
+            "컴퓨터시스템응용",
+            "정보통신",
+            "정보관리"
+          ],
+          "grades": [
+            "기술사"
+          ]
+        }
+      },
+      {
+        "name": "G4 전산 필수 자격: 컴퓨터시스템·정보통신·정보처리·정보보안 기사",
+        "kind": "required",
+        "applicable_units": [
+          "G4 전산"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305973",
+            "page": 16,
+            "quote": "[기 사] 컴퓨터시스템,정보통신,정보처리, 정보보안",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "305973",
+            "page": 2,
+            "quote": "관련 분야 기사, 기술사 등 자격·면허 소지자('붙임1' 참조)",
+            "verified": true
+          }
+        ],
+        "track": "ICT",
+        "match": {
+          "items": [
+            "컴퓨터시스템",
+            "정보통신",
+            "정보처리",
+            "정보보안"
+          ],
+          "grades": [
+            "기사"
+          ]
+        }
+      },
+      {
+        "name": "G4 전산 필수 자격: OCP·CCNA·CISSP 등 민간·인증 자격",
+        "kind": "required",
+        "applicable_units": [
+          "G4 전산"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305973",
+            "page": 16,
+            "quote": "[기 타] OCP,CCNA,CCNP, OCJP,OCPJP, CCIE",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "305973",
+            "page": 2,
+            "quote": "관련 분야 기사, 기술사 등 자격·면허 소지자('붙임1' 참조)",
+            "verified": true
+          }
+        ],
+        "track": "ICT",
+        "match": {
+          "names": [
+            "OCP",
+            "CCNA",
+            "CCNP",
+            "OCJP",
+            "OCPJP",
+            "CCIE",
+            "CISA",
+            "CISSP",
+            "SAP BC",
+            "ISO27001인증심사원(보)"
+          ]
+        }
+      },
+      {
+        "name": "기계 직렬 필수 자격: 기계·공조냉동기계 등 기술사",
+        "kind": "required",
+        "applicable_units": [
+          "G4 기계",
+          "G3 기계",
+          "G3 울진기계",
+          "G2 기계"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305973",
+            "page": 16,
+            "quote": "[기 술 사] 기계, 방사선관리, 건설기계, 산업기계설비",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "305973",
+            "page": 2,
+            "quote": "관련 분야 기사, 기술사 등 자격·면허 소지자('붙임1' 참조)",
+            "verified": true
+          }
+        ],
+        "track": "기계",
+        "match": {
+          "items": [
+            "기계",
+            "방사선관리",
+            "건설기계",
+            "산업기계설비",
+            "공조냉동기계",
+            "금속재료",
+            "항공기관",
+            "철도차량",
+            "소방"
+          ],
+          "grades": [
+            "기술사"
+          ]
+        }
+      },
+      {
+        "name": "기계 직렬 필수 자격: 일반기계·설비보전 등 기사",
+        "kind": "required",
+        "applicable_units": [
+          "G4 기계",
+          "G3 기계",
+          "G3 울진기계",
+          "G2 기계"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305973",
+            "page": 16,
+            "quote": "[기 사] 일반기계, 설비보전, 메카트로닉스, 방사선취급감독자면허",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "305973",
+            "page": 2,
+            "quote": "관련 분야 기사, 기술사 등 자격·면허 소지자('붙임1' 참조)",
+            "verified": true
+          }
+        ],
+        "track": "기계",
+        "match": {
+          "items": [
+            "일반기계",
+            "설비보전",
+            "메카트로닉스",
+            "건설기계설비",
+            "건설기계정비",
+            "공조냉동기계",
+            "에너지관리",
+            "금속재료",
+            "항공",
+            "철도차량",
+            "소방설비(기계분야)",
+            "원자력"
+          ],
+          "grades": [
+            "기사"
+          ]
+        }
+      },
+      {
+        "name": "기계 직렬 기사급 면허·인증 (방사선·진동분석·기관사)",
+        "kind": "required",
+        "applicable_units": [
+          "G4 기계",
+          "G3 기계",
+          "G3 울진기계",
+          "G2 기계"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305973",
+            "page": 16,
+            "quote": "[기 사] 일반기계, 설비보전, 메카트로닉스, 방사선취급감독자면허",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "305973",
+            "page": 2,
+            "quote": "관련 분야 기사, 기술사 등 자격·면허 소지자('붙임1' 참조)",
+            "verified": true
+          }
+        ],
+        "track": "기계",
+        "match": {
+          "names": [
+            "방사선취급감독자면허",
+            "ISO18436-2 진동분석영역Ⅲ",
+            "기관사1～3급(면허)"
+          ]
+        }
+      },
+      {
+        "name": "기계 직렬 필수 자격: 기능장 (기계가공·배관 등)",
+        "kind": "required",
+        "applicable_units": [
+          "G3 기계",
+          "G3 울진기계",
+          "G2 기계"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305973",
+            "page": 16,
+            "quote": "[기 능 장] 기계가공, 건설기계정비, 판금제관, 배관, 에너지관리",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "305973",
+            "page": 3,
+            "quote": "관련 분야 산업기사 이상 자격·면허 소지자('붙임1' 참조)",
+            "verified": true
+          }
+        ],
+        "track": "기계",
+        "match": {
+          "items": [
+            "기계가공",
+            "건설기계정비",
+            "판금제관",
+            "배관",
+            "에너지관리",
+            "금속재료",
+            "철도차량정비"
+          ],
+          "grades": [
+            "기능장"
+          ]
+        }
+      },
+      {
+        "name": "기계 직렬 필수 자격: 기계조립·기계설계 등 산업기사",
+        "kind": "required",
+        "applicable_units": [
+          "G3 기계",
+          "G3 울진기계",
+          "G2 기계"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305973",
+            "page": 16,
+            "quote": "[산업기사] 컴퓨터응용가공,기계조립,자동화설비,기계설계",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "305973",
+            "page": 3,
+            "quote": "관련 분야 산업기사 이상 자격·면허 소지자('붙임1' 참조)",
+            "verified": true
+          }
+        ],
+        "track": "기계",
+        "match": {
+          "items": [
+            "컴퓨터응용가공",
+            "기계조립",
+            "자동화설비",
+            "기계설계",
+            "정밀측정",
+            "건설기계설비",
+            "건설기계정비",
+            "설비보전",
+            "판금제관",
+            "공조냉동기계",
+            "배관",
+            "에너지관리",
+            "금속재료",
+            "항공",
+            "철도차량",
+            "소방설비(기계분야)"
+          ],
+          "grades": [
+            "산업기사"
+          ]
+        }
+      },
+      {
+        "name": "기계 직렬 산업기사급 면허·인증 (동위원소·진동분석·기관사)",
+        "kind": "required",
+        "applicable_units": [
+          "G3 기계",
+          "G3 울진기계",
+          "G2 기계"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305973",
+            "page": 16,
+            "quote": "취급자일반면허, ISO18436-2진동분석영역Ⅱ, 정밀측정",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "305973",
+            "page": 3,
+            "quote": "관련 분야 산업기사 이상 자격·면허 소지자('붙임1' 참조)",
+            "verified": true
+          }
+        ],
+        "track": "기계",
+        "match": {
+          "names": [
+            "방사성동위원소취급자일반면허",
+            "ISO18436-2진동분석영역Ⅱ",
+            "기관사4,5급(면허)"
+          ]
+        }
+      },
+      {
+        "name": "G2 기계 필수 자격: 기계가공조립·연삭 등 기능사",
+        "kind": "required",
+        "applicable_units": [
+          "G2 기계"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305973",
+            "page": 16,
+            "quote": "[기 능 사] 컴퓨터응용(선반,밀링), 기계가공조립, 자동화설비",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "305973",
+            "page": 4,
+            "quote": "관련 분야 기능사 이상 자격·면허 소지자('붙임1' 참조)",
+            "verified": true
+          }
+        ],
+        "track": "기계",
+        "match": {
+          "items": [
+            "컴퓨터응용(선반,밀링)",
+            "기계가공조립",
+            "자동화설비",
+            "전산응용기계제도",
+            "설비보전",
+            "연삭",
+            "정밀측정",
+            "건설기계정비",
+            "판금제관",
+            "공조냉동기계",
+            "배관",
+            "에너지관리",
+            "금속재료시험",
+            "열처리",
+            "항공기정비",
+            "철도차량정비",
+            "선박기관정비"
+          ],
+          "grades": [
+            "기능사"
+          ]
+        }
+      },
+      {
+        "name": "전기 직렬 필수 자격: 발송배전·전기응용 등 기술사",
+        "kind": "required",
+        "applicable_units": [
+          "G4 전기",
+          "G3 전기",
+          "G3 울진전기",
+          "G2 전기"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305973",
+            "page": 16,
+            "quote": "[기 술 사] 발송배전, 전자응용, 전기응용, 소방, 산업계측제어",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "305973",
+            "page": 2,
+            "quote": "관련 분야 기사, 기술사 등 자격·면허 소지자('붙임1' 참조)",
+            "verified": true
+          }
+        ],
+        "track": "전기",
+        "match": {
+          "items": [
+            "발송배전",
+            "전자응용",
+            "전기응용",
+            "소방",
+            "산업계측제어"
+          ],
+          "grades": [
+            "기술사"
+          ]
+        }
+      },
+      {
+        "name": "전기 직렬 필수 자격: 전기·전기공사·전자 등 기사",
+        "kind": "required",
+        "applicable_units": [
+          "G4 전기",
+          "G3 전기",
+          "G3 울진전기",
+          "G2 전기"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305973",
+            "page": 16,
+            "quote": "[기 사] 전기, 전기공사, 전자, 설비보전, 메카트로닉스",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "305973",
+            "page": 2,
+            "quote": "관련 분야 기사, 기술사 등 자격·면허 소지자('붙임1' 참조)",
+            "verified": true
+          }
+        ],
+        "track": "전기",
+        "match": {
+          "items": [
+            "전기",
+            "전기공사",
+            "전자",
+            "설비보전",
+            "메카트로닉스",
+            "신재생에너지발전설비(태양광)",
+            "소방설비(전기분야)"
+          ],
+          "grades": [
+            "기사"
+          ]
+        }
+      }
+    ],
+    "majors": [
+      {
+        "name": "G4·G3 학력·전공 제한 없음 (만60세 도달자 제외)",
+        "kind": "accepted",
+        "applicable_units": [
+          "G4 전산",
+          "G4 기계",
+          "G4 전기",
+          "G3 기계",
+          "G3 전기",
+          "G3 비파괴",
+          "G3 울진기계",
+          "G3 울진전기"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305973",
+            "page": 2,
+            "quote": "학 력/연 령 ◦ 제한 없음",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "305973",
+            "page": 3,
+            "quote": "학 력/연 령 ◦ 제한 없음",
+            "verified": true
+          }
+        ],
+        "unrestricted": true
+      },
+      {
+        "name": "G2 최종학력 고졸 (대학·전문대 졸업자 지원불가)",
+        "kind": "accepted",
+        "applicable_units": [
+          "G2 기계",
+          "G2 전기"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "305973",
+            "page": 3,
+            "quote": "◦ 최종학력이 고등학교 졸업한 자 또는 졸업예정자",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "305973",
+            "page": 3,
+            "quote": "대학 및 전문대 졸업자 또는 졸업예정자 지원불가",
+            "verified": true
+          }
+        ]
+      }
+    ],
+    "manual_review_conditions": [],
+    "units": [
+      {
+        "name": "G4 전산",
+        "track": "ICT",
+        "tracks": [
+          "ICT"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      },
+      {
+        "name": "G4 기계",
+        "track": "기계",
+        "tracks": [
+          "기계"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      },
+      {
+        "name": "G4 전기",
+        "track": "전기",
+        "tracks": [
+          "전기"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      },
+      {
+        "name": "G3 기계",
+        "track": "기계",
+        "tracks": [
+          "기계"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      },
+      {
+        "name": "G3 전기",
+        "track": "전기",
+        "tracks": [
+          "전기"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      },
+      {
+        "name": "G3 비파괴",
+        "track": "기타",
+        "tracks": [
+          "기타"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      },
+      {
+        "name": "G3 울진기계",
+        "track": "기계",
+        "tracks": [
+          "기계"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      },
+      {
+        "name": "G3 울진전기",
+        "track": "전기",
+        "tracks": [
+          "전기"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      },
+      {
+        "name": "G2 기계",
+        "track": "기계",
+        "tracks": [
+          "기계"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      },
+      {
+        "name": "G2 전기",
+        "track": "전기",
+        "tracks": [
+          "전기"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      }
+    ],
+    "common_checks": [],
+    "region_note": null,
+    "bonus_rule": null,
+    "reviewed": {
+      "reviewed_at": "2026-11-19",
+      "reviewer": "AI 자동 추출(claude-sonnet-5-5), 인용 원문 대조 통과분만 · 사람 확인 전",
+      "scope": "G4 전산·기계·전기, G3 기계·전기·비파괴·울진기계·울진전기, G2 기계·전기"
+    }
+  },
+  "tier": "auto",
+  "category": "준시장형"
+}

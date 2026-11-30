@@ -12,12 +12,13 @@ from src.change_summary import application_period
 from src.clock import today_kst
 from src.eligibility import UserCondition, evaluate
 from src.qa_service import ask
+from tests.conftest import SNAPSHOT_REPORTS  # 11-30: 사이트 데이터 대신 얼린 보관본으로 검사
 
 ROOT = Path(__file__).resolve().parents[2]
 
 
 def _report(institution: str) -> dict:
-    for path in (ROOT / "data" / "reports").glob("*.json"):
+    for path in (SNAPSHOT_REPORTS).glob("*.json"):
         report = json.loads(path.read_text(encoding="utf-8"))
         if report["institution"] == institution:
             return report
@@ -62,7 +63,7 @@ def test_first_screen_preview_card_uses_real_result() -> None:
     """11-22 첫 화면 비율 메모 ③: 미리보기 카드 숫자는 앱이 실제로 낸 결과 (손으로 쓰지 않음)"""
     from app.pages.conditions import example_preview
 
-    reports = [json.loads(path.read_text(encoding="utf-8")) for path in (ROOT / "data" / "reports").glob("*.json")]
+    reports = [json.loads(path.read_text(encoding="utf-8")) for path in (SNAPSHOT_REPORTS).glob("*.json")]
     preview = example_preview(reports)
     assert preview and preview["label"] == "지원 가능"
     names = [row[0] for row in preview["rows"]]

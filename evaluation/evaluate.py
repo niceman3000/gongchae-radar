@@ -58,7 +58,7 @@ def requirements_scores() -> list[str]:
 def change_scores() -> list[str]:
     evidence = load(ROOT / "evaluation" / "ground_truth" / "kepco_evidence.json")
     confirmed = {cid for cid, items in (evidence.get("changes") or {}).items() if items}
-    report = load(ROOT / "data" / "reports" / "report_kepco.json")
+    report = load(ROOT / "evaluation" / "snapshot_1130" / "reports" / "report_kepco.json")
     ids = [change["id"] for change in report.get("changes") or []]
     hit = [cid for cid in ids if cid in confirmed]
     missing = sorted(confirmed - set(ids))
@@ -77,7 +77,7 @@ def number_scores() -> list[str]:
     lines, total, found = [], 0, 0
     for key, name in CORE.items():
         path = ROOT / "evaluation" / "ground_truth" / f"{key}_summary.json"
-        report_path = ROOT / "data" / "reports" / f"report_{key}.json"
+        report_path = ROOT / "evaluation" / "snapshot_1130" / "reports" / f"report_{key}.json"
         if not path.exists() or not report_path.exists():
             continue
         summary = load(path)

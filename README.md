@@ -49,7 +49,7 @@
 - 실시간 AI 호출은 질문 기능뿐 (접속당 20회). 나머지는 미리 계산해 저장
 - 규칙 전체: [`docs/전처리_규칙.md`](docs/전처리_규칙.md) · 정확도와 개선 과정: [`evaluation/정확도_개선_기록.md`](evaluation/정확도_개선_기록.md) · 최종 측정: [`evaluation/final-report.md`](evaluation/final-report.md)
 
-## 정확도 (3곳 정답지 대비, 2026-11-22)
+## 정확도 (3곳 정답지 대비, 2026-11-22 · 측정 자료 보관 `evaluation/snapshot_1130`)
 
 | 지표 | 값 |
 |---|---|
@@ -100,7 +100,7 @@ $env:ANTHROPIC_API_KEY = "키"
 .\.venv\Scripts\python.exe tools\update_notices.py --run --only 한국가스공사   # 고른 기관만 반영
 ```
 
-- 핵심 3곳(한전·한수원·중부발전)은 정확도 채점의 정답지 공고라 알림만 하고 자동 반영하지 않는다.
+- 핵심 3곳(한전·한수원·중부발전)도 똑같이 반영한다. 정확도는 측정 당시 자료를 얼린 `evaluation/snapshot_1130`으로 재므로, 사이트 공고가 바뀌어도 기록은 그대로다. 자동 테스트도 이 보관본으로 돈다 (`tests/conftest.py`).
 - 데이터 점검이나 테스트가 실패하면 올리지 말라고 알려 주고, 되돌리는 명령(`git restore …`)을 보여 준다.
 - 반영 기록: `data/updates/update_log.json` (날짜, 기관, 공고 번호, 비용, 점검 결과)
 - 설정 파일: `.github/workflows/check_new_notices.yml`(매일 찾기), `.github/workflows/apply_new_notices.yml`(반영 요청서)

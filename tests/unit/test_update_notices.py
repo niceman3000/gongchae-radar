@@ -56,7 +56,8 @@ def test_status_and_attachment_kind():
     assert attachment_kind({"files": []}) == ("", "none")
 
 
-def test_check_lists_new_notices_marks_core_and_writes_no_files(tmp_path):
+def test_check_lists_new_notices_treats_core_same_and_writes_no_files(tmp_path):
+    """11-30: 핵심 3곳(tier=verified)도 다른 곳과 똑같이 '반영 추천' (정확도는 보관본으로 잼)"""
     (tmp_path / "data/api").mkdir(parents=True)
     (tmp_path / "data/api/api_detail_100.json").write_text(
         json.dumps({"result": [notice("100", "20260901")]}), encoding="utf-8")
@@ -71,9 +72,9 @@ def test_check_lists_new_notices_marks_core_and_writes_no_files(tmp_path):
     rows = {row["institution"]: row for row in result["new"]}
     assert rows["가스"]["new_sn"] == "200" and rows["가스"]["status"] == "접수 중"
     assert rows["가스"]["estimated_cost_usd"] == 0.20
-    assert rows["한전"]["core"] and rows["한전"]["estimated_cost_usd"] is None
+    assert not rows["한전"]["core"] and rows["한전"]["estimated_cost_usd"] == 0.30
     text = render_markdown(result)
-    assert "새 공고 2건 (반영 추천 1건" in text and "핵심 3곳: 알림만" in text and "--only 가스" in text and "댓글로 `반영`" in text
+    assert "새 공고 2건 (반영 추천 2건" in text and "--only 가스 한전" in text and "댓글로 `반영`" in text
     assert sorted(path.name for path in (tmp_path / "data/api").iterdir()) == ["api_detail_100.json"]
 
 
@@ -148,3 +149,43 @@ def test_summary_for_pull_request(tmp_path):
     assert "⚠️" in path.read_text(encoding="utf-8")
     write_summary(path, ["한국가스공사"], [], [], False, "1 failed", 0)
     assert "⛔" in path.read_text(encoding="utf-8")
+
+
+def test_retire_old_removes_previous_report_and_core_demo_pair(tmp_path):
+    """새 공고로 바꾼 기관의 옛 리포트는 지우고(화면에 두 번 안 나오게), 핵심 3곳이면 demo_pairs에서도 뺀다"""
+    from tools.update_notices import retire_old
+
+    (tmp_path / "data/reports").mkdir(parents=True)
+    (tmp_path / "config").mkdir()
+    for name, pair_id in (("report_kepco.json", "kepco-old"), ("report_c0001.json", "c0001-1-2"), ("report_c0066.json", "c0066-a-b")):
+        institution = "한국동서발전" if "c0066" in name else "한국전력공사"
+        (tmp_path / "data/reports" / name).write_text(json.dumps({"institution": institution, "pair_id": pair_id}), encoding="utf-8")
+    (tmp_path / "config/demo_pairs.json").write_text(json.dumps({"pairs": [
+        {"institution": "한국전력공사"}, {"institution": "한국수력원자력"}]}), encoding="utf-8")
+    removed = retire_old(["한국전력공사"], {"한국전력공사": "c0001-1-2"}, tmp_path)
+    assert removed == ["report_kepco.json"]
+    assert sorted(path.name for path in (tmp_path / "data/reports").iterdir()) == ["report_c0001.json", "report_c0066.json"]
+    pairs = json.loads((tmp_path / "config/demo_pairs.json").read_text(encoding="utf-8"))["pairs"]
+    assert [pair["institution"] for pair in pairs] == ["한국수력원자력"]
+
+
+def test_all_pairs_prefers_new_auto_pair_over_core_demo_pair(tmp_path):
+    from tools.build_auto_reports import all_pairs
+
+    (tmp_path / "config").mkdir()
+    (tmp_path / "config/demo_pairs.json").write_text(json.dumps({"pairs": [
+        {"institution": "한국전력공사", "pair_id": "kepco-old"}]}), encoding="utf-8")
+    (tmp_path / "config/auto_pairs.json").write_text(json.dumps({"pairs": [
+        {"institution": "한국전력공사", "pair_id": "c0001-1-2"}, {"institution": "가스", "pair_id": "c2-3-4"}]}), encoding="utf-8")
+    assert [pair["pair_id"] for pair in all_pairs(tmp_path)] == ["c0001-1-2", "c2-3-4"]
+
+
+def test_collect_skips_core_unless_picked(monkeypatch):
+    big = notice("3", "20260807", people=600)
+    last = notice("1", "20250805", title="2025년 하반기 신입사원 채용", people=700)
+    monkeypatch.setattr(collector, "list_notices", lambda *args, **kwargs: [big, last])
+    monkeypatch.setattr(collector, "save_detail", lambda client, sn, download: ({}, None))
+    institutions = [{"name": "한전", "category": "시장형", "pblntInstCd": "C2", "tier": "verified"}]
+    quiet = {"today": date(2026, 11, 30), "log": lambda *_: None}
+    assert collector.collect(FakeClient({}, {}), institutions, **quiet)["pairs"] == []
+    assert collector.collect(FakeClient({}, {}), institutions, pins={"한전": "3"}, **quiet)["pairs"][0]["curr_sn"] == "3"

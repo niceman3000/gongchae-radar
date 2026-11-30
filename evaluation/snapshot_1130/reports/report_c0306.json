@@ -1,0 +1,1878 @@
+{
+  "schema_version": "1.0.0",
+  "pair_id": "c0306-286132-298369",
+  "pair_name": "한전KDN · 2026년 한전KDN 신입사원(4직급) 채용공고",
+  "institution": "한전KDN",
+  "checked_at": "2026-11-19",
+  "prev": {
+    "sn": "286132",
+    "title": "2025년 한전KDN 신입사원 채용공고",
+    "period": {
+      "start": "20250520",
+      "end": "20250604"
+    },
+    "pdf_path": "data/pdf/286132.pdf",
+    "source_url": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=2963849"
+  },
+  "curr": {
+    "sn": "298369",
+    "title": "2026년 한전KDN 신입사원(4직급) 채용공고",
+    "period": {
+      "start": "20260324",
+      "end": "20260407"
+    },
+    "pdf_path": "data/pdf/298369.pdf",
+    "source_url": "https://opendata.alio.go.kr/recruit/downloadAtchFile?recrutAtchFileNo=3037316"
+  },
+  "tracks": [
+    "전체"
+  ],
+  "changes": [
+    {
+      "id": "stage1-001",
+      "importance": 1,
+      "category": "인원",
+      "title": "채용인원: 99 → 142",
+      "change_type": "number",
+      "prev_value": 99,
+      "curr_value": 142,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-002",
+      "importance": 2,
+      "category": "직무분야(NCS)",
+      "title": "직무분야(NCS) 목록 변경",
+      "change_type": "list",
+      "prev_value": [],
+      "curr_value": [
+        "환경.에너지.안전",
+        "연구"
+      ],
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-003",
+      "importance": 2,
+      "category": "모집단위",
+      "title": "모집단위 목록 변경",
+      "change_type": "list",
+      "prev_value": [
+        "건축일반",
+        "전산",
+        "통신"
+      ],
+      "curr_value": [
+        "안전관리",
+        "연구",
+        "전산일반",
+        "통신일반",
+        "환경·에너지"
+      ],
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-004",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 삭제: 1. 1차전형: 서류전형",
+      "change_type": "removed",
+      "prev_value": "1. 1차전형: 서류전형",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-005",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 삭제: 2. 2차전형: 필기전형",
+      "change_type": "removed",
+      "prev_value": "2. 2차전형: 필기전형",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-006",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 추가: 1. 1차전형(서류전형) : 지원자격 충족여부, 직무별 영어성적 및 자격증 점수 평가 / 채용인원의 15배수",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "1. 1차전형(서류전형) : 지원자격 충족여부, 직무별 영어성적 및 자격증 점수 평가 / 채용인원의 15배수",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-007",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 추가: 2. 2차전형(필기전형) : 인성검사, 직업기초능력평가, 직무수행능력평가 / 채용인원의 3배수",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "2. 2차전형(필기전형) : 인성검사, 직업기초능력평가, 직무수행능력평가 / 채용인원의 3배수",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-008",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 삭제: ○ 역량면접, 실기평가(전산직에 한함)",
+      "change_type": "removed",
+      "prev_value": "○ 역량면접, 실기평가(전산직에 한함)",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-009",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 삭제: ○ 종합면접",
+      "change_type": "removed",
+      "prev_value": "○ 종합면접",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-010",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법: 4. 4차전형: 신체검사 → 4. 4차전형: 신체검사 / 적격자",
+      "change_type": "text",
+      "prev_value": "4. 4차전형: 신체검사",
+      "curr_value": "4. 4차전형: 신체검사 / 적격자",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-011",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 추가: ○ 역량면접(PT), 실기평가(코딩테스트, 전산일반, 연구 분야에 한함) / 채용인원의 1.5배수",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "○ 역량면접(PT), 실기평가(코딩테스트, 전산일반, 연구 분야에 한함) / 채용인원의 1.5배수",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-012",
+      "importance": 2,
+      "category": "전형",
+      "title": "전형방법 추가: ○ 종합면접 : 직무능력 및 조직 적합도 등 검증 / 채용인원의 1배수",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "○ 종합면접 : 직무능력 및 조직 적합도 등 검증 / 채용인원의 1배수",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-013",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격: ○ 병역기피 사실이 없는 자(군미필자 및 입사일 전일까지 전역 가능한 자도 지원가능) → ○ 병역법 제76조에 따른 병역의무 불이행 사실이 없는 자(군미필자 및 입사일 전일까지 전역 가능한 자도 지원가능)",
+      "change_type": "text",
+      "prev_value": "○ 병역기피 사실이 없는 자(군미필자 및 입사일 전일까지 전역 가능한 자도 지원가능)",
+      "curr_value": "○ 병역법 제76조에 따른 병역의무 불이행 사실이 없는 자(군미필자 및 입사일 전일까지 전역 가능한 자도 지원가능)",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-014",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격: ○ 전산: 컴퓨터 등 관련학과 졸업(예정)증명서 발급이 가능한 자 또는 채용 분야 자격증 보유자 → ○ 전산(일반, 연구): 컴퓨터 등 관련학과 졸업(예정)증명서 발급이 가능한 자 또는 채용 분야 자격증 보유자",
+      "change_type": "text",
+      "prev_value": "○ 전산: 컴퓨터 등 관련학과 졸업(예정)증명서 발급이 가능한 자 또는 채용 분야 자격증 보유자",
+      "curr_value": "○ 전산(일반, 연구): 컴퓨터 등 관련학과 졸업(예정)증명서 발급이 가능한 자 또는 채용 분야 자격증 보유자",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-015",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격: ○ 통신: 통신,전자 등 관련학과 졸업(예정)증명서 발급이 가능한 자 또는 채용 분야 자격증 보유자 → ○ 통신일반: 통신,전자 등 관련학과 졸업(예정)증명서 발급이 가능한 자 또는 채용 분야 자격증 보유자",
+      "change_type": "text",
+      "prev_value": "○ 통신: 통신,전자 등 관련학과 졸업(예정)증명서 발급이 가능한 자 또는 채용 분야 자격증 보유자",
+      "curr_value": "○ 통신일반: 통신,전자 등 관련학과 졸업(예정)증명서 발급이 가능한 자 또는 채용 분야 자격증 보유자",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-016",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: ○ 안전관리: 산업안전 등 관련학과 졸업(예정)증명서 발급이 가능한 자 또는 채용 분야 자격증 보유자",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "○ 안전관리: 산업안전 등 관련학과 졸업(예정)증명서 발급이 가능한 자 또는 채용 분야 자격증 보유자",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-017",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: ○ 환경·에너지: 정보보호 등 관련학과 졸업(예정)증명서 발급이 가능한 자 또는 채용 분야 자격증 보유자",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "○ 환경·에너지: 정보보호 등 관련학과 졸업(예정)증명서 발급이 가능한 자 또는 채용 분야 자격증 보유자",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-018",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: ○ 건축일반: 건축,건축공학 등 관련학과 졸업(예정)증명서 발급이 가능한 자 또는 채용 분야 자격증 보유자",
+      "change_type": "removed",
+      "prev_value": "○ 건축일반: 건축,건축공학 등 관련학과 졸업(예정)증명서 발급이 가능한 자 또는 채용 분야 자격증 보유자",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-019",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격: ○ TOEIC 기준 사무직군(사무일반, 건축일반, 건축설비) 700점, 기술직군(전산, 통신, 전기, 정보보호) 600점 이상인 자 → ○ TOEIC 기준 사무직군(사무일반, 건축설비) 700점, 기술직군(전산, 통신, 전기, 정보보호, 안전관리, 환경·에너지) 600점 이상인 자",
+      "change_type": "text",
+      "prev_value": "○ TOEIC 기준 사무직군(사무일반, 건축일반, 건축설비) 700점, 기술직군(전산, 통신, 전기, 정보보호) 600점 이상인 자",
+      "curr_value": "○ TOEIC 기준 사무직군(사무일반, 건축설비) 700점, 기술직군(전산, 통신, 전기, 정보보호, 안전관리, 환경·에너지) 600점 이상인 자",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-020",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: - 인사혁신처 사이버국가고시센터 미등록 성적",
+      "change_type": "removed",
+      "prev_value": "- 인사혁신처 사이버국가고시센터 미등록 성적",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-021",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격: · 접수마감일('25.6.4) 기준 유효한 국내 정기시험 성적만 인정 → - 접수마감일('26.4.7.) 이전에 발표되고 입사일('26.6.15.)기준 유효한 국내 정기시험의 성적만 인정됨.",
+      "change_type": "text",
+      "prev_value": "· 접수마감일('25.6.4) 기준 유효한 국내 정기시험 성적만 인정",
+      "curr_value": "- 접수마감일('26.4.7.) 이전에 발표되고 입사일('26.6.15.)기준 유효한 국내 정기시험의 성적만 인정됨.",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-022",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: - 인사혁신처 사이버국가고시센터 등록 성적",
+      "change_type": "removed",
+      "prev_value": "- 인사혁신처 사이버국가고시센터 등록 성적",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-023",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 삭제: · 유효기간 만료전 사이버국가고시센터에 등록된 어학성적에 한하여 응시일로부터 5년이 되는날이 속한 연도의 말일까지 유효한 성적으로 인정",
+      "change_type": "removed",
+      "prev_value": "· 유효기간 만료전 사이버국가고시센터에 등록된 어학성적에 한하여 응시일로부터 5년이 되는날이 속한 연도의 말일까지 유효한 성적으로 인정",
+      "curr_value": null,
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    },
+    {
+      "id": "stage1-024",
+      "importance": 2,
+      "category": "자격",
+      "title": "응시자격 추가: 단, 국가공무원채용시스템에 등록된 어학성적은 입사일('26.6.15.) 기준 유효한 어학성적일 경우 인정",
+      "change_type": "added",
+      "prev_value": null,
+      "curr_value": "단, 국가공무원채용시스템에 등록된 어학성적은 입사일('26.6.15.) 기준 유효한 어학성적일 경우 인정",
+      "source": "stage1",
+      "ai_label": null,
+      "confidence": "not_applicable",
+      "status": "review_required",
+      "affected_units": [],
+      "evidence": []
+    }
+  ],
+  "change_groups": [
+    {
+      "id": "group-stage1-004",
+      "category": "전형",
+      "member_ids": [
+        "stage1-004",
+        "stage1-005",
+        "stage1-006",
+        "stage1-007",
+        "stage1-008",
+        "stage1-009",
+        "stage1-011",
+        "stage1-012"
+      ],
+      "shared_terms": [
+        "차전형",
+        "서류전형",
+        "필기전형",
+        "채용인원",
+        "배수",
+        "실기평가"
+      ]
+    },
+    {
+      "id": "group-stage1-016",
+      "category": "자격",
+      "member_ids": [
+        "stage1-016",
+        "stage1-017",
+        "stage1-018",
+        "stage1-019"
+      ],
+      "shared_terms": [
+        "가능한",
+        "관련학",
+        "발급이",
+        "보유자",
+        "자격증",
+        "증명서"
+      ]
+    },
+    {
+      "id": "group-stage1-020",
+      "category": "자격",
+      "member_ids": [
+        "stage1-020",
+        "stage1-021",
+        "stage1-022",
+        "stage1-023",
+        "stage1-024"
+      ],
+      "shared_terms": [
+        "사이버국가고시센터",
+        "인사혁신처",
+        "성적",
+        "입사일",
+        "인정",
+        "어학성적"
+      ]
+    }
+  ],
+  "notice_info": {
+    "period": {
+      "start": "2026.03.24",
+      "end": "2026.04.07"
+    },
+    "rules": [
+      {
+        "topic": "어학성적",
+        "text": "단, 국가공무원채용시스템에 등록된 어학성적은 입사일('26.6.15.) 기준 유효한 어학성적일 경우 인정"
+      },
+      {
+        "topic": "병역",
+        "text": "병역법 제76조에 따른 병역의무 불이행 사실이 없는 자(군미필자 및 입사일 전일까지 전역 가능한 자도 지원가능)"
+      },
+      {
+        "topic": "연령",
+        "text": "제한없음. 단, 근로기준법 제64조 및 관련 법령상 채용이 금지된 자 또는 입사일 기준 당사 정년(만60세)에 도달한 자는 지원 불가"
+      },
+      {
+        "topic": "기타",
+        "text": "접수마감일('26.4.7.) 이전에 발표되고 입사일('26.6.15.)기준 유효한 국내 정기시험의 성적만 인정됨."
+      }
+    ],
+    "submissions": [],
+    "benefits": [
+      {
+        "section": "",
+        "name": "사회적배려대상자",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "이전지역인재",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "비수도권지역인재",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "한국사능력검정시험 성적 우수자",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "KBS한국어능력시험 성적 우수자",
+        "benefit": null,
+        "notes": [],
+        "change": "same",
+        "prev_benefit": null
+      },
+      {
+        "section": "",
+        "name": "TOPCIT 성적 우수자",
+        "benefit": null,
+        "notes": [
+          "상세 내용 채용공고문 참조"
+        ],
+        "change": "same",
+        "prev_benefit": null
+      }
+    ]
+  },
+  "units": [],
+  "competition": {
+    "published": true,
+    "prev": null,
+    "curr": null,
+    "note": "API에 인원 정보가 있으나 경쟁률 수기 확인 필요",
+    "checked_at": null
+  },
+  "requirements": {
+    "tracks": [
+      "사무",
+      "건축",
+      "ICT",
+      "기타",
+      "전기",
+      "화학"
+    ],
+    "regions": [
+      "강원",
+      "경기",
+      "경남",
+      "경북",
+      "광주",
+      "대구",
+      "대전",
+      "부산",
+      "서울",
+      "세종",
+      "울산",
+      "인천",
+      "전남",
+      "전북",
+      "제주",
+      "충남",
+      "충북"
+    ],
+    "certificates": [
+      {
+        "name": "전산일반 채용 분야 자격증(첨부5) 보유자는 전공 무관 지원 가능",
+        "kind": "accepted",
+        "applicable_units": [
+          "전산일반"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 1,
+            "quote": "또는 채용 분야 자격증 보유자",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 3,
+            "quote": "첨부 5 채용 분야별 자격증 목록 및 점수표",
+            "verified": true
+          }
+        ],
+        "track": "ICT",
+        "match": {
+          "names": [
+            "전자계산조직응용기술사",
+            "정보관리기술사",
+            "정보시스템감리사",
+            "정보통신기술사",
+            "컴퓨터시스템응용기술사",
+            "CFPS",
+            "OCM",
+            "변리사",
+            "정보처리기능장",
+            "ADP",
+            "CISA",
+            "CISSP",
+            "DAP",
+            "PMP",
+            "리눅스마스터 1급",
+            "전자계산기기사",
+            "전자계산기조직응용기사",
+            "정보보안기사",
+            "정보처리기사",
+            "ADsP",
+            "ISTQB CTEL",
+            "ITIL Expert",
+            "MCDBA",
+            "OCJD",
+            "OCJP/OCPJP",
+            "OCPDBA",
+            "SAP Professional",
+            "SCJD",
+            "SQLP",
+            "빅데이터 분석기사",
+            "리눅스마스터 2급",
+            "전산응용산업기사",
+            "전자계산기산업기사",
+            "전자계산기조직응용산업기사",
+            "정보보안산업기사",
+            "정보처리산업기사",
+            "CPPG",
+            "CSA",
+            "CSTS(SW테스트전문가)",
+            "GISF",
+            "ISTQB CTAL",
+            "ITIL FOUNDATION",
+            "MCSD",
+            "MCSE",
+            "SAP Associate",
+            "SCJP",
+            "SCSA",
+            "SQLD",
+            "컴퓨터활용능력1급",
+            "컴퓨터활용능력2급"
+          ]
+        }
+      },
+      {
+        "name": "연구 채용 분야 자격증(첨부5) 보유자는 전공 무관 지원 가능",
+        "kind": "accepted",
+        "applicable_units": [
+          "연구"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 1,
+            "quote": "또는 채용 분야 자격증 보유자",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 3,
+            "quote": "첨부 5 채용 분야별 자격증 목록 및 점수표",
+            "verified": true
+          }
+        ],
+        "track": "기타",
+        "match": {
+          "names": [
+            "발송배전기술사",
+            "전기안전기술사",
+            "전기응용기술사",
+            "전자계산조직응용기술사",
+            "정보관리기술사",
+            "정보시스템감리사",
+            "정보통신기술사",
+            "변리사",
+            "무선설비기사",
+            "무선통신기사",
+            "신재생에너지발전설비기사",
+            "전기공사기사",
+            "전기기사",
+            "정보보안기사",
+            "정보처리기사",
+            "정보통신기사"
+          ]
+        }
+      },
+      {
+        "name": "통신일반 채용 분야 자격증(첨부5) 보유자는 전공 무관 지원 가능",
+        "kind": "accepted",
+        "applicable_units": [
+          "통신일반"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 1,
+            "quote": "또는 채용 분야 자격증 보유자",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 3,
+            "quote": "첨부 5 채용 분야별 자격증 목록 및 점수표",
+            "verified": true
+          }
+        ],
+        "track": "ICT",
+        "match": {
+          "names": [
+            "전자계산조직응용기술사",
+            "정보관리기술사",
+            "정보시스템감리사",
+            "정보통신기술사",
+            "CCIE",
+            "변리사",
+            "유선설비기능장",
+            "전자기기기능장",
+            "정보처리기능장",
+            "통신설비기능장",
+            "CCNP",
+            "CISA",
+            "CISSP",
+            "무선설비기사",
+            "무선통신기사",
+            "방송통신기사",
+            "유선설비기사",
+            "전자계산기기사",
+            "전자계산기조직응용기사",
+            "전자기사",
+            "전파전자통신기사",
+            "정보보안기사",
+            "정보처리기사",
+            "정보통신기사",
+            "정보통신설비기사",
+            "CCDP",
+            "CCNA",
+            "무선설비산업기사",
+            "무선통신산업기사",
+            "방송통신산업기사",
+            "전산응용가공산업기사",
+            "전산응용산업기사",
+            "전자계산기산업기사",
+            "전자계산기조직응용산업기사",
+            "전자기기산업기사",
+            "전자산업기사",
+            "전파전자통신산업기사",
+            "정보보안산업기사",
+            "정보처리산업기사",
+            "정보통신산업기사",
+            "통신선로산업기사"
+          ]
+        }
+      },
+      {
+        "name": "전기 채용 분야 자격증(첨부5) 보유자는 전공 무관 지원 가능",
+        "kind": "accepted",
+        "applicable_units": [
+          "전기"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 1,
+            "quote": "또는 채용 분야 자격증 보유자",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 3,
+            "quote": "첨부 5 채용 분야별 자격증 목록 및 점수표",
+            "verified": true
+          }
+        ],
+        "track": "전기",
+        "match": {
+          "names": [
+            "발송배전기술사",
+            "전기안전기술사",
+            "전기응용기술사",
+            "변리사",
+            "전기공사기능장",
+            "전기기기기능장",
+            "전기기능장",
+            "전자기기기능장",
+            "정보처리기능장",
+            "신재생에너지발전설비기사",
+            "전기공사기사",
+            "전기기사",
+            "전자기사",
+            "정보처리기사",
+            "신재생에너지발전설비산업기사",
+            "전기공사산업기사",
+            "전기기기산업기사",
+            "전기산업기사",
+            "전자기기산업기사",
+            "전자산업기사",
+            "정보처리산업기사"
+          ]
+        }
+      },
+      {
+        "name": "정보보호 채용 분야 자격증(첨부5) 보유자는 전공 무관 지원 가능",
+        "kind": "accepted",
+        "applicable_units": [
+          "정보보호"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 1,
+            "quote": "또는 채용 분야 자격증 보유자",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 3,
+            "quote": "첨부 5 채용 분야별 자격증 목록 및 점수표",
+            "verified": true
+          }
+        ],
+        "track": "ICT",
+        "match": {
+          "names": [
+            "전자계산조직응용기술사",
+            "정보관리기술사",
+            "정보시스템감리사",
+            "정보통신기술사",
+            "컴퓨터시스템응용기술사",
+            "CCIE",
+            "정보처리기능장",
+            "CCNP",
+            "CISA",
+            "CISSP",
+            "PMP",
+            "변리사",
+            "전자계산기기사",
+            "전자계산기조직응용기사",
+            "정보보안기사",
+            "정보처리기사",
+            "정보통신기사",
+            "정보통신설비기사",
+            "CCDP",
+            "CCNA",
+            "전산응용가공산업기사",
+            "전산응용산업기사",
+            "전자계산기산업기사",
+            "전자계산기조직응용산업기사",
+            "전자기기산업기사",
+            "정보보안산업기사",
+            "정보처리산업기사",
+            "정보통신산업기사"
+          ]
+        }
+      },
+      {
+        "name": "안전관리 채용 분야 자격증(첨부5) 보유자는 전공 무관 지원 가능",
+        "kind": "accepted",
+        "applicable_units": [
+          "안전관리"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 1,
+            "quote": "또는 채용 분야 자격증 보유자",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 3,
+            "quote": "첨부 5 채용 분야별 자격증 목록 및 점수표",
+            "verified": true
+          }
+        ],
+        "track": "기타",
+        "match": {
+          "names": [
+            "건설안전기술사",
+            "산업안전기술사",
+            "변리사",
+            "건설안전기사",
+            "산업안전기사",
+            "건설안전산업기사",
+            "산업안전산업기사"
+          ]
+        }
+      },
+      {
+        "name": "환경·에너지 채용 분야 자격증(첨부5) 보유자는 전공 무관 지원 가능",
+        "kind": "accepted",
+        "applicable_units": [
+          "환경·에너지"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 1,
+            "quote": "또는 채용 분야 자격증 보유자",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 3,
+            "quote": "첨부 5 채용 분야별 자격증 목록 및 점수표",
+            "verified": true
+          }
+        ],
+        "track": "화학",
+        "match": {
+          "names": [
+            "신재생에너지발전설비기사",
+            "대기환경기사",
+            "폐기물처리기사",
+            "에너지관리기사",
+            "신재생에너지발전설비산업기사",
+            "대기환경산업기사",
+            "폐기물처리산업기사",
+            "에너지관리산업기사"
+          ]
+        }
+      },
+      {
+        "name": "건축설비 채용 분야 자격증(첨부5) 보유자는 전공 무관 지원 가능",
+        "kind": "accepted",
+        "applicable_units": [
+          "건축설비"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 1,
+            "quote": "또는 채용 분야 자격증 보유자",
+            "verified": true
+          },
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 3,
+            "quote": "첨부 5 채용 분야별 자격증 목록 및 점수표",
+            "verified": true
+          }
+        ],
+        "track": "건축",
+        "match": {
+          "names": [
+            "건축기계설비기술사",
+            "공조냉동기계기술사",
+            "소방기술사",
+            "변리사",
+            "소방시설관리사",
+            "건축설비기사",
+            "공조냉동기계기사",
+            "소방설비기사(기계/전기)",
+            "건축설비산업기사",
+            "공조냉동기계산업기사",
+            "소방설비산업기사(기계/전기)"
+          ]
+        }
+      },
+      {
+        "name": "사무일반 자격증 점수 40점",
+        "kind": "bonus",
+        "applicable_units": [
+          "사무일반"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 3,
+            "quote": "첨부 5 채용 분야별 자격증 목록 및 점수표",
+            "verified": true
+          }
+        ],
+        "track": "사무",
+        "points": 40,
+        "unit": "점",
+        "match": {
+          "names": [
+            "공인노무사",
+            "변리사",
+            "세무사",
+            "공인회계사",
+            "법무사",
+            "변호사"
+          ]
+        }
+      },
+      {
+        "name": "사무일반 자격증 점수 30점",
+        "kind": "bonus",
+        "applicable_units": [
+          "사무일반"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 3,
+            "quote": "첨부 5 채용 분야별 자격증 목록 및 점수표",
+            "verified": true
+          }
+        ],
+        "track": "사무",
+        "points": 30,
+        "unit": "점",
+        "match": {
+          "names": [
+            "AICPA"
+          ]
+        }
+      },
+      {
+        "name": "사무일반 자격증 점수 20점",
+        "kind": "bonus",
+        "applicable_units": [
+          "사무일반"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 3,
+            "quote": "첨부 5 채용 분야별 자격증 목록 및 점수표",
+            "verified": true
+          }
+        ],
+        "track": "사무",
+        "points": 20,
+        "unit": "점",
+        "match": {
+          "names": [
+            "정보처리기사",
+            "컴퓨터활용능력1급"
+          ]
+        }
+      },
+      {
+        "name": "사무일반 자격증 점수 10점",
+        "kind": "bonus",
+        "applicable_units": [
+          "사무일반"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 3,
+            "quote": "첨부 5 채용 분야별 자격증 목록 및 점수표",
+            "verified": true
+          }
+        ],
+        "track": "사무",
+        "points": 10,
+        "unit": "점",
+        "match": {
+          "names": [
+            "정보처리산업기사",
+            "컴퓨터활용능력2급",
+            "사무자동화산업기사"
+          ]
+        }
+      },
+      {
+        "name": "건축설비 자격증 점수 40점",
+        "kind": "bonus",
+        "applicable_units": [
+          "건축설비"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 3,
+            "quote": "첨부 5 채용 분야별 자격증 목록 및 점수표",
+            "verified": true
+          }
+        ],
+        "track": "건축",
+        "points": 40,
+        "unit": "점",
+        "match": {
+          "names": [
+            "건축기계설비기술사",
+            "공조냉동기계기술사",
+            "소방기술사",
+            "변리사"
+          ]
+        }
+      },
+      {
+        "name": "건축설비 자격증 점수 30점",
+        "kind": "bonus",
+        "applicable_units": [
+          "건축설비"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 3,
+            "quote": "첨부 5 채용 분야별 자격증 목록 및 점수표",
+            "verified": true
+          }
+        ],
+        "track": "건축",
+        "points": 30,
+        "unit": "점",
+        "match": {
+          "names": [
+            "소방시설관리사"
+          ]
+        }
+      },
+      {
+        "name": "건축설비 자격증 점수 20점",
+        "kind": "bonus",
+        "applicable_units": [
+          "건축설비"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 3,
+            "quote": "첨부 5 채용 분야별 자격증 목록 및 점수표",
+            "verified": true
+          }
+        ],
+        "track": "건축",
+        "points": 20,
+        "unit": "점",
+        "match": {
+          "names": [
+            "건축설비기사",
+            "공조냉동기계기사",
+            "소방설비기사(기계/전기)"
+          ]
+        }
+      },
+      {
+        "name": "건축설비 자격증 점수 10점",
+        "kind": "bonus",
+        "applicable_units": [
+          "건축설비"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 3,
+            "quote": "첨부 5 채용 분야별 자격증 목록 및 점수표",
+            "verified": true
+          }
+        ],
+        "track": "건축",
+        "points": 10,
+        "unit": "점",
+        "match": {
+          "names": [
+            "건축설비산업기사",
+            "공조냉동기계산업기사",
+            "소방설비산업기사(기계/전기)"
+          ]
+        }
+      },
+      {
+        "name": "안전관리 자격증 점수 60점",
+        "kind": "bonus",
+        "applicable_units": [
+          "안전관리"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 3,
+            "quote": "첨부 5 채용 분야별 자격증 목록 및 점수표",
+            "verified": true
+          }
+        ],
+        "track": "기타",
+        "points": 60,
+        "unit": "점",
+        "match": {
+          "names": [
+            "건설안전기술사",
+            "산업안전기술사"
+          ]
+        }
+      },
+      {
+        "name": "안전관리 자격증 점수 50점",
+        "kind": "bonus",
+        "applicable_units": [
+          "안전관리"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 3,
+            "quote": "첨부 5 채용 분야별 자격증 목록 및 점수표",
+            "verified": true
+          }
+        ],
+        "track": "기타",
+        "points": 50,
+        "unit": "점",
+        "match": {
+          "names": [
+            "변리사"
+          ]
+        }
+      },
+      {
+        "name": "안전관리 자격증 점수 40점",
+        "kind": "bonus",
+        "applicable_units": [
+          "안전관리"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 3,
+            "quote": "첨부 5 채용 분야별 자격증 목록 및 점수표",
+            "verified": true
+          }
+        ],
+        "track": "기타",
+        "points": 40,
+        "unit": "점",
+        "match": {
+          "names": [
+            "건설안전기사",
+            "산업안전기사"
+          ]
+        }
+      },
+      {
+        "name": "안전관리 자격증 점수 30점",
+        "kind": "bonus",
+        "applicable_units": [
+          "안전관리"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 3,
+            "quote": "첨부 5 채용 분야별 자격증 목록 및 점수표",
+            "verified": true
+          }
+        ],
+        "track": "기타",
+        "points": 30,
+        "unit": "점",
+        "match": {
+          "names": [
+            "건설안전산업기사",
+            "산업안전산업기사"
+          ]
+        }
+      },
+      {
+        "name": "환경·에너지 자격증 점수 20점",
+        "kind": "bonus",
+        "applicable_units": [
+          "환경·에너지"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 3,
+            "quote": "첨부 5 채용 분야별 자격증 목록 및 점수표",
+            "verified": true
+          }
+        ],
+        "track": "화학",
+        "points": 20,
+        "unit": "점",
+        "match": {
+          "names": [
+            "신재생에너지발전설비기사",
+            "대기환경기사",
+            "폐기물처리기사",
+            "에너지관리기사"
+          ]
+        }
+      },
+      {
+        "name": "환경·에너지 자격증 점수 10점",
+        "kind": "bonus",
+        "applicable_units": [
+          "환경·에너지"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 3,
+            "quote": "첨부 5 채용 분야별 자격증 목록 및 점수표",
+            "verified": true
+          }
+        ],
+        "track": "화학",
+        "points": 10,
+        "unit": "점",
+        "match": {
+          "names": [
+            "신재생에너지발전설비산업기사",
+            "대기환경산업기사",
+            "폐기물처리산업기사",
+            "에너지관리산업기사"
+          ]
+        }
+      },
+      {
+        "name": "전기 자격증 점수 60점",
+        "kind": "bonus",
+        "applicable_units": [
+          "전기"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 3,
+            "quote": "첨부 5 채용 분야별 자격증 목록 및 점수표",
+            "verified": true
+          }
+        ],
+        "track": "전기",
+        "points": 60,
+        "unit": "점",
+        "match": {
+          "names": [
+            "발송배전기술사",
+            "전기안전기술사",
+            "전기응용기술사",
+            "변리사"
+          ]
+        }
+      },
+      {
+        "name": "전기 자격증 점수 50점",
+        "kind": "bonus",
+        "applicable_units": [
+          "전기"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 3,
+            "quote": "첨부 5 채용 분야별 자격증 목록 및 점수표",
+            "verified": true
+          }
+        ],
+        "track": "전기",
+        "points": 50,
+        "unit": "점",
+        "match": {
+          "names": [
+            "전기공사기능장",
+            "전기기기기능장",
+            "전기기능장",
+            "전자기기기능장",
+            "정보처리기능장"
+          ]
+        }
+      },
+      {
+        "name": "전기 자격증 점수 40점",
+        "kind": "bonus",
+        "applicable_units": [
+          "전기"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 3,
+            "quote": "첨부 5 채용 분야별 자격증 목록 및 점수표",
+            "verified": true
+          }
+        ],
+        "track": "전기",
+        "points": 40,
+        "unit": "점",
+        "match": {
+          "names": [
+            "신재생에너지발전설비기사",
+            "전기공사기사",
+            "전기기사",
+            "전자기사",
+            "정보처리기사"
+          ]
+        }
+      },
+      {
+        "name": "전기 자격증 점수 30점",
+        "kind": "bonus",
+        "applicable_units": [
+          "전기"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 3,
+            "quote": "첨부 5 채용 분야별 자격증 목록 및 점수표",
+            "verified": true
+          }
+        ],
+        "track": "전기",
+        "points": 30,
+        "unit": "점",
+        "match": {
+          "names": [
+            "신재생에너지발전설비산업기사",
+            "전기공사산업기사",
+            "전기기기산업기사",
+            "전기산업기사",
+            "전자기기산업기사",
+            "전자산업기사",
+            "정보처리산업기사"
+          ]
+        }
+      },
+      {
+        "name": "연구 자격증 점수 60점",
+        "kind": "bonus",
+        "applicable_units": [
+          "연구"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 3,
+            "quote": "첨부 5 채용 분야별 자격증 목록 및 점수표",
+            "verified": true
+          }
+        ],
+        "track": "기타",
+        "points": 60,
+        "unit": "점",
+        "match": {
+          "names": [
+            "발송배전기술사",
+            "전기안전기술사",
+            "전기응용기술사",
+            "전자계산조직응용기술사",
+            "정보관리기술사",
+            "정보시스템감리사",
+            "정보통신기술사",
+            "변리사"
+          ]
+        }
+      },
+      {
+        "name": "연구 자격증 점수 40점",
+        "kind": "bonus",
+        "applicable_units": [
+          "연구"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 3,
+            "quote": "첨부 5 채용 분야별 자격증 목록 및 점수표",
+            "verified": true
+          }
+        ],
+        "track": "기타",
+        "points": 40,
+        "unit": "점",
+        "match": {
+          "names": [
+            "무선설비기사",
+            "무선통신기사",
+            "신재생에너지발전설비기사",
+            "전기공사기사",
+            "전기기사",
+            "정보보안기사",
+            "정보처리기사",
+            "정보통신기사"
+          ]
+        }
+      },
+      {
+        "name": "통신일반 자격증 점수 60점",
+        "kind": "bonus",
+        "applicable_units": [
+          "통신일반"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 3,
+            "quote": "첨부 5 채용 분야별 자격증 목록 및 점수표",
+            "verified": true
+          }
+        ],
+        "track": "ICT",
+        "points": 60,
+        "unit": "점",
+        "match": {
+          "names": [
+            "전자계산조직응용기술사",
+            "정보관리기술사",
+            "정보시스템감리사",
+            "정보통신기술사",
+            "CCIE",
+            "변리사"
+          ]
+        }
+      },
+      {
+        "name": "통신일반 자격증 점수 50점",
+        "kind": "bonus",
+        "applicable_units": [
+          "통신일반"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 3,
+            "quote": "첨부 5 채용 분야별 자격증 목록 및 점수표",
+            "verified": true
+          }
+        ],
+        "track": "ICT",
+        "points": 50,
+        "unit": "점",
+        "match": {
+          "names": [
+            "유선설비기능장",
+            "전자기기기능장",
+            "정보처리기능장",
+            "통신설비기능장",
+            "CCNP",
+            "CISA",
+            "CISSP"
+          ]
+        }
+      },
+      {
+        "name": "통신일반 자격증 점수 40점",
+        "kind": "bonus",
+        "applicable_units": [
+          "통신일반"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 3,
+            "quote": "첨부 5 채용 분야별 자격증 목록 및 점수표",
+            "verified": true
+          }
+        ],
+        "track": "ICT",
+        "points": 40,
+        "unit": "점",
+        "match": {
+          "names": [
+            "무선설비기사",
+            "무선통신기사",
+            "방송통신기사",
+            "유선설비기사",
+            "전자계산기기사",
+            "전자계산기조직응용기사",
+            "전자기사",
+            "전파전자통신기사",
+            "정보보안기사",
+            "정보처리기사",
+            "정보통신기사",
+            "정보통신설비기사",
+            "CCDP",
+            "CCNA"
+          ]
+        }
+      }
+    ],
+    "majors": [
+      {
+        "name": "컴퓨터 등 관련학과 졸업(예정)자",
+        "kind": "accepted",
+        "applicable_units": [
+          "전산일반"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 1,
+            "quote": "컴퓨터 등 관련학과 졸업(예정)증명서 발급이 가능한 자",
+            "verified": true
+          }
+        ],
+        "track": "ICT"
+      },
+      {
+        "name": "컴퓨터 등 관련학과 졸업(예정)자 (연구는 전산 분야에 포함)",
+        "kind": "accepted",
+        "applicable_units": [
+          "연구"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 1,
+            "quote": "컴퓨터 등 관련학과 졸업(예정)증명서 발급이 가능한 자",
+            "verified": true
+          }
+        ],
+        "track": "기타"
+      },
+      {
+        "name": "통신·전자 등 관련학과 졸업(예정)자",
+        "kind": "accepted",
+        "applicable_units": [
+          "통신일반"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 1,
+            "quote": "통신·전자 등 관련학과 졸업(예정)증명서 발급이 가능한 자",
+            "verified": true
+          }
+        ],
+        "track": "ICT"
+      },
+      {
+        "name": "전기·전자 등 관련학과 졸업(예정)자",
+        "kind": "accepted",
+        "applicable_units": [
+          "전기"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 1,
+            "quote": "전기·전자 등 관련학과 졸업(예정)증명서 발급이 가능한 자",
+            "verified": true
+          }
+        ],
+        "track": "전기"
+      },
+      {
+        "name": "정보보호 등 관련학과 졸업(예정)자",
+        "kind": "accepted",
+        "applicable_units": [
+          "정보보호"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 1,
+            "quote": "정보보호 등 관련학과 졸업(예정)증명서 발급이 가능한 자",
+            "verified": true
+          }
+        ],
+        "track": "ICT"
+      },
+      {
+        "name": "산업안전 등 관련학과 졸업(예정)자",
+        "kind": "accepted",
+        "applicable_units": [
+          "안전관리"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 1,
+            "quote": "산업안전 등 관련학과 졸업(예정)증명서 발급이 가능한 자",
+            "verified": true
+          }
+        ],
+        "track": "기타"
+      },
+      {
+        "name": "환경·에너지 등 관련학과 졸업(예정)자",
+        "kind": "accepted",
+        "applicable_units": [
+          "환경·에너지"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 1,
+            "quote": "환경·에너지 등 관련학과 졸업(예정)증명서 발급이 가능한 자",
+            "verified": true
+          }
+        ],
+        "track": "화학"
+      },
+      {
+        "name": "사무일반은 전공 제한 없음",
+        "kind": "accepted",
+        "applicable_units": [
+          "사무일반"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 1,
+            "quote": "사무일반 | 제한 없음",
+            "verified": true
+          }
+        ],
+        "track": "사무",
+        "unrestricted": true
+      },
+      {
+        "name": "건축·건축설비·기계 등 관련학과 졸업(예정)자",
+        "kind": "accepted",
+        "applicable_units": [
+          "건축설비"
+        ],
+        "evidence": [
+          {
+            "side": "curr",
+            "notice_sn": "298369",
+            "page": 1,
+            "quote": "건축·건축설비·기계 등 관련학과 졸업(예정)증명서 발급이 가능한 자",
+            "verified": true
+          }
+        ],
+        "track": "건축"
+      }
+    ],
+    "manual_review_conditions": [],
+    "units": [
+      {
+        "name": "사무일반",
+        "track": "사무",
+        "tracks": [
+          "사무"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      },
+      {
+        "name": "건축설비",
+        "track": "건축",
+        "tracks": [
+          "건축"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      },
+      {
+        "name": "전산일반",
+        "track": "ICT",
+        "tracks": [
+          "ICT"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      },
+      {
+        "name": "연구",
+        "track": "기타",
+        "tracks": [
+          "기타"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      },
+      {
+        "name": "통신일반",
+        "track": "ICT",
+        "tracks": [
+          "ICT"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      },
+      {
+        "name": "전기",
+        "track": "전기",
+        "tracks": [
+          "전기"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      },
+      {
+        "name": "정보보호",
+        "track": "ICT",
+        "tracks": [
+          "ICT"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      },
+      {
+        "name": "안전관리",
+        "track": "기타",
+        "tracks": [
+          "기타"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      },
+      {
+        "name": "환경·에너지",
+        "track": "화학",
+        "tracks": [
+          "화학"
+        ],
+        "kind": "general",
+        "note": null,
+        "evidence": []
+      }
+    ],
+    "common_checks": [],
+    "region_note": null,
+    "bonus_rule": null,
+    "reviewed": {
+      "reviewed_at": "2026-11-20",
+      "reviewer": "AI 자동 추출(claude-sonnet-5-5), 인용 원문 대조 통과분만 · 사람 확인 전",
+      "scope": "전기·ICT·사무·건축·화학·기타 직렬 일반 신입(4직급) 9개 모집단위. 자격증 점수는 첨부5 기준"
+    }
+  },
+  "tier": "auto",
+  "category": "준시장형"
+}

@@ -2,6 +2,7 @@ import json
 from pathlib import Path
 
 from streamlit.testing.v1 import AppTest
+from tests.conftest import SNAPSHOT_REPORTS  # 11-30: 사이트 데이터 대신 얼린 보관본으로 검사
 
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -30,7 +31,7 @@ def _text(app):
 def _pair(institution):
     import json
 
-    for path in (ROOT / "data" / "reports").glob("*.json"):
+    for path in (SNAPSHOT_REPORTS).glob("*.json"):
         report = json.loads(path.read_text(encoding="utf-8"))
         if report["institution"] == institution:
             return report["pair_id"]
@@ -238,7 +239,7 @@ def test_application_state_by_korean_time():
 
     from src.change_summary import application_state, schedule
 
-    report = next(json.loads(path.read_text(encoding="utf-8")) for path in (ROOT / "data" / "reports").glob("*.json")
+    report = next(json.loads(path.read_text(encoding="utf-8")) for path in (SNAPSHOT_REPORTS).glob("*.json")
                   if json.loads(path.read_text(encoding="utf-8"))["institution"] == "한국동서발전")
     cases = {datetime(2026, 11, 22, 12): "upcoming", datetime(2026, 11, 24, 9): "open",
              datetime(2026, 12, 1, 16, 59): "open", datetime(2026, 12, 1, 17, 1): "closed", datetime(2026, 12, 2): "closed"}

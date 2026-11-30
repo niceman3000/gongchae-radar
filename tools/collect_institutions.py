@@ -18,7 +18,8 @@
   .\\.venv\\Scripts\\python.exe tools\\build_auto_reports.py
 
 인증키는 화면·파일에 남기지 않는다. data.go.kr 개발계정은 하루 1,000회까지라 기본 호출 상한을 900회로 둔다
-(예상 사용량 약 300회: 기관코드 찾기 최대 150회 + 기관별 목록·상세 27곳 × 약 4회). 핵심 3곳(tier=verified)은 config/demo_pairs.json을 그대로 쓰므로 건너뛴다.
+(예상 사용량 약 300회: 기관코드 찾기 최대 150회 + 기관별 목록·상세 27곳 × 약 4회). 핵심 3곳(tier=verified)은 config/demo_pairs.json을 그대로 쓰므로 건너뛴다
+(11-30부터 tools/update_notices.py로 새 공고를 고르면 핵심 3곳도 auto_pairs로 옮겨 갱신한다).
 """
 from __future__ import annotations
 
@@ -318,8 +319,10 @@ def collect(client: ApiClient, institutions: list[dict], *, only: list[str] | No
             reuse_lists: bool = False, pins: dict[str, str] | None = None, log=print) -> dict:
     """pins: {기관 이름: 올해 공고 번호} - 새 공고 반영(tools/update_notices.py) 때 사람이 고른 공고로 고정 (11-30)"""
     today = today or date.today()
+    asked = set(pins or {})
     pins = {**PIN_CURR, **(pins or {})}
-    targets = [item for item in institutions if item.get("tier") != "verified"]
+    # 핵심 3곳(tier=verified)은 보통 건너뛰고, 새 공고 반영에서 사람이 고른 경우(pins)만 모은다 (11-30)
+    targets = [item for item in institutions if item.get("tier") != "verified" or item["name"] in asked]
     if only:
         targets = [item for item in targets if item["name"] in only]
     log(f"대상 {len(targets)}곳")

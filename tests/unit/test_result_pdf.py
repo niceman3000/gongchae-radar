@@ -9,6 +9,7 @@ import pypdfium2 as pdfium
 
 from src.eligibility import UserCondition, evaluate_all
 from src.result_pdf import build_result_pdf, clean, notice_url
+from tests.conftest import SNAPSHOT_REPORTS  # 11-30: 사이트 데이터 대신 얼린 보관본으로 검사
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -19,7 +20,7 @@ def _pdf_text(data: bytes) -> str:
 
 
 def _kepco(certificates=("전기기사",)):
-    report = json.loads((ROOT / "data" / "reports" / "report_kepco.json").read_text(encoding="utf-8"))
+    report = json.loads((SNAPSHOT_REPORTS / "report_kepco.json").read_text(encoding="utf-8"))
     condition = UserCondition.from_mapping({"track": "전기", "region": "서울", "certificates": list(certificates)})
     return condition, report, evaluate_all(condition, [report])[0]
 

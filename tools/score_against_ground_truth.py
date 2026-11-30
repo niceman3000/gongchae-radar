@@ -26,6 +26,8 @@ from pathlib import Path
 import sys
 
 ROOT = Path(__file__).resolve().parent.parent
+# 11-30: 사이트 데이터는 새 공고로 바뀔 수 있어, 정확도는 측정 당시 보관본으로 잰다 (evaluation/snapshot_1130/README.md)
+SNAPSHOT = ROOT / "evaluation" / "snapshot_1130"
 sys.path.insert(0, str(ROOT))
 
 from src.certificates import COMMON_CERTIFICATES, GRADE_RANK, item_names, normalize  # noqa: E402
@@ -118,15 +120,15 @@ def judgement_agreement(report: dict, truth_req: dict, ai_req: dict) -> tuple[in
 
 def main() -> None:
     pairs = {pair["pair_id"].split("-", 1)[0]: pair for pair in json.loads(
-        (ROOT / "config" / "demo_pairs.json").read_text(encoding="utf-8"))["pairs"]}
+        (SNAPSHOT / "demo_pairs.json").read_text(encoding="utf-8"))["pairs"]}
     lines = [f"# AI 지원 자격·가점 추출 채점 ({date.today().isoformat()})", "",
              "정답지: `evaluation/ground_truth/<기관>_requirements.json` (핵심 3곳 원문 대조) · "
-             "AI 결과: `evaluation/ai_extracted/<기관>_requirements.json` (화면에 쓰는 것)", ""]
+             "AI 결과: `evaluation/snapshot_1130/ai_extracted/<기관>_requirements.json` (정확도를 잰 당시 보관본)", ""]
     totals = {"bonus": [0, 0, 0, 0], "accepted": [0, 0, 0, 0], "judge": [0, 0]}
     for prefix, name in CORE.items():
         truth_path = ROOT / "evaluation" / "ground_truth" / f"{prefix}_requirements.json"
-        ai_path = ROOT / "evaluation" / "ai_extracted" / f"{prefix}_requirements.json"
-        report_path = ROOT / "data" / "reports" / f"report_{prefix}.json"
+        ai_path = SNAPSHOT / "ai_extracted" / f"{prefix}_requirements.json"
+        report_path = SNAPSHOT / "reports" / f"report_{prefix}.json"
         if not (truth_path.exists() and ai_path.exists() and report_path.exists()):
             print(f"  {name}: 정답지·AI 결과·리포트 중 없는 파일이 있어 건너뜀")
             continue

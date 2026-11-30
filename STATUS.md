@@ -7,7 +7,7 @@
 **정확도 개선 기록**: `evaluation/정확도_개선_기록.md` (사람이 확인할 때 챙긴 것, 단계별 % 변화, 판정 기준 변경. 규칙을 바꾸면 채점 다시 하고 한 줄 추가)
 **현재 정확도**: 화면 판정 일치 99% (592/600, 3곳 정답지) · 가점 재현 85%·정밀 91% (11-22 정답지 공통 가점 누락분 보완 + 비파괴검사 묶음 판정 고침, 처음 값 96%·75%·83%, 내역 `evaluation/ground_truth/수정기록_1122.md`) / 근거 질문 10/10
 **11-20 오후**: 그림·스캔 공고 7곳을 글자로 옮겨(Haiku $0.27) 지원 자격 추출(Sonnet) → 30곳 모두 지원 자격 있음. 결과 PDF 받기 버튼. 판정: 모집단위 필수 자격증 먼저. 자세한 기록: `docs/worklog/WORKLOG_2026-11-20.txt`
-**11-30**: 본선 진출. 반자동 새 공고 반영 추가: `tools/check_new_notices.py`(새 공고 찾기, 무료) + GitHub Actions 매일 이슈 알림(`.github/workflows/check_new_notices.yml`) + `tools/update_notices.py`(고른 공고만 수집→글자 옮기기→비교→AI 추출→데이터 점검→테스트, 비용 상한). 핵심 3곳은 알림만. GitHub에서 기관 이름만 넣으면 반영 요청서(Pull request)를 만드는 `apply_new_notices.yml` 추가, 사람이 읽고 Merge. 테스트 190개. 자세한 기록: `docs/worklog/WORKLOG_2026-11-30.txt`
+**11-30**: 본선 진출. 반자동 새 공고 반영 추가: `tools/check_new_notices.py`(새 공고 찾기, 무료) + GitHub Actions 매일 이슈 알림(`.github/workflows/check_new_notices.yml`) + `tools/update_notices.py`(고른 공고만 수집→글자 옮기기→비교→AI 추출→데이터 점검→테스트, 비용 상한). 핵심 3곳은 알림만. GitHub에서 기관 이름만 넣으면 반영 요청서(Pull request)를 만드는 `apply_new_notices.yml` 추가, 사람이 읽고 Merge. 알림 이슈에 댓글 `반영`(또는 `반영 기관이름`) 한 번 → 통과하면 바로 사이트 반영, 문제 있으면 확인 요청. 정확도 측정 자료를 `evaluation/snapshot_1130`에 얼리고 채점·테스트를 그 보관본으로 → 핵심 3곳도 새 공고 반영 가능. 테스트 193개. 자세한 기록: `docs/worklog/WORKLOG_2026-11-30.txt`
 **11-22**: 팀원 점검 메모 5개 반영(새벽 점검·첫 화면 비율·일정 오류·애매한 표현·오류 수정 작업서), 글꼴·색 변경(IBM Plex Sans KR · 먹색 + 형광펜 노랑), 정답지 대조, 접수 상태를 공고문 접수 기간·마감 시각 기준으로(접수 예정 분리), 소개서 9·11쪽·AI 활용내역·제출 안내 작성. 테스트 180개. 자세한 기록: `docs/worklog/WORKLOG_2026-11-22.txt`
 **현재 Git 브랜치**: `main`
 

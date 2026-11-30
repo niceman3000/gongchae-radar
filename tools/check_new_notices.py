@@ -16,7 +16,7 @@
   .\\.venv\\Scripts\\python.exe tools\\update_notices.py --run --only 한국가스공사
 
 GitHub Actions(.github/workflows/check_new_notices.yml)가 매일 이 스크립트를 돌려 새 공고가 있으면 이슈로 알린다.
-핵심 3곳(한전·한수원·중부발전)은 정확도 채점의 정답지 공고라 알림만 하고 자동 갱신 대상에서 뺀다.
+핵심 3곳(한전·한수원·중부발전)도 다른 곳과 똑같이 다룬다. 정확도 기록은 evaluation/snapshot_1130 보관본으로 잰다.
 """
 from __future__ import annotations
 
@@ -141,7 +141,7 @@ def check(client, institutions: list[dict], pairs: dict[str, dict], *, today: da
                     details += 1
                 except RuntimeError as exc:
                     log(f"  {name} {sn}: 상세 못 받음 ({exc})")
-            core = institution.get("tier") == "verified"
+            core = False  # 11-30: 핵심 3곳도 똑같이 반영 (정확도는 evaluation/snapshot_1130 보관본으로 잼)
             # 11-30 첫 실행: 정비직·관제분야·감정평가사처럼 일부 분야만 뽑는 작은 공고가 잡혔다.
             # 지금 공고 인원의 절반이 안 되면 '일부 분야'로 표시하고, 갱신 스크립트는 기본으로 건너뛴다.
             small = headcount(item) < SMALL_RATIO * headcount(current) if current else False
@@ -176,13 +176,15 @@ def render_markdown(result: dict) -> str:
         updatable = [row for row in new if not row["core"] and not row.get("small")]
         costs = [row["estimated_cost_usd"] for row in updatable if row["estimated_cost_usd"] is not None]
         lines += [f"새 공고 {len(new)}건 (반영 추천 {len(updatable)}건, 예상 비용 합계 약 ${sum(costs):.2f})", "",
-                  "| 기관 | 새 공고 | 인원 | 접수 | 상태 | 공고문 | 예상 비용 |",
+                  "| 기관 | 새 공고 | 인원 | 접수 | 상태 | 공고문 | 반영 |",
                   "|---|---|---|---|---|---|---|"]
         for row in new:
             kind = {"pdf": "PDF", "image": "그림·한글(글자 옮기기 필요)", "none": "첨부 없음"}.get(row["attachment_kind"], "확인 못 함")
-            cost = ("핵심 3곳: 알림만" if row["core"] else
+            cost = ("알림만 (정확도 채점 기준 공고라 자동 반영 안 함)" if row["core"] else
                     f"일부 분야 공고(지금 {row.get('current_headcount')}명)라 건너뜀" if row.get("small") else
                     f"${row['estimated_cost_usd']:.2f}" if row["estimated_cost_usd"] is not None else "-")
+            if not row["core"] and not row.get("small") and row["estimated_cost_usd"] is not None:
+                cost = f"추천 · 예상 ${row['estimated_cost_usd']:.2f}"
             lines.append(f"| {row['institution']} | {row['title']} ({row['new_sn']}) | {row['headcount']}명 | "
                          f"{row['start']} ~ {row['end']} | {row['status']} | {kind} | {cost} |")
         names = " ".join(dict.fromkeys(row["institution"] for row in updatable))
@@ -193,7 +195,8 @@ def render_markdown(result: dict) -> str:
                       "위 공고와 예상 비용을 보고 괜찮으면 **이 이슈에 댓글로 `반영`이라고 쓰세요.** "
                       "GitHub이 반영 추천 공고 전부를 처리하고, 점검·테스트를 통과하면 바로 사이트에 올려요 (10분쯤). "
                       "점검에서 문제가 나오면 사이트는 그대로 두고 확인 요청을 댓글로 남겨요.", "",
-                      f"몇 곳만 하려면: Actions → '새 공고 반영' → Run workflow → 기관 칸에 `{names}` 중 고른 이름", "",
+                      f"몇 곳만 하려면 댓글에 기관 이름을 같이 쓰세요. 예: `반영 {names.split()[0]}` "
+                      "(적은 기관만 반영, 안 적은 기관은 그대로)", "",
                       "<details><summary>PC에서 하려면</summary>", "", "```",
                       ".\\.venv\\Scripts\\python.exe tools\\check_new_notices.py",
                       f".\\.venv\\Scripts\\python.exe tools\\update_notices.py --run --only {names}", "```",

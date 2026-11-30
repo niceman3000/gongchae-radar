@@ -44,7 +44,7 @@ CHANGED_PATHS = ["config", "data", "evaluation", "results", "stage2"]
 
 def choose(new_rows: list[dict], only: list[str] | None, picks: dict[str, str]) -> tuple[list[dict], list[str]]:
     """반영할 (기관, 새 공고) 고르기. 기관마다 가장 최신 공고 하나. --pick이 있으면 그 번호.
-    핵심 3곳(정답지 공고)은 뺀다. (고른 목록, 안내 문구)"""
+    (고른 목록, 안내 문구). core 표시가 있는 옛 목록이면 알림만 (11-30부터 core는 항상 False)"""
     notes, chosen = [], {}
     for row in new_rows:
         name = row["institution"]
@@ -188,6 +188,25 @@ def write_summary(path: Path, updated: list[str], skipped: list[str], problems: 
     path.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
+def retire_old(names: list[str], new_ids: dict[str, str], root: Path = ROOT) -> list[str]:
+    """새 공고로 바꾼 기관의 옛 리포트 파일을 지우고, 핵심 3곳이면 demo_pairs에서 뺀다 (화면에 두 번 나오지 않게).
+    정확도 측정 당시 자료는 evaluation/snapshot_1130에 따로 있다. 지운 파일 이름 목록을 돌려준다."""
+    removed = []
+    for path in sorted((root / "data" / "reports").glob("report_*.json")):
+        report = json.loads(path.read_text(encoding="utf-8"))
+        if report.get("institution") in names and report.get("pair_id") != new_ids.get(report["institution"]):
+            path.unlink()
+            removed.append(path.name)
+    demo = root / "config" / "demo_pairs.json"
+    if demo.exists():
+        data = json.loads(demo.read_text(encoding="utf-8"))
+        kept = [pair for pair in data.get("pairs", []) if pair["institution"] not in names]
+        if len(kept) != len(data.get("pairs", [])):
+            data["pairs"] = kept
+            demo.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return removed
+
+
 def run_tests(root: Path = ROOT) -> tuple[bool, str]:
     process = subprocess.run([sys.executable, "-m", "pytest", "-q", "tests"], cwd=root,
                              capture_output=True, text=True, encoding="utf-8", errors="replace")
@@ -262,6 +281,8 @@ def main(argv: list[str] | None = None) -> int:
 
     print("\n③ 작년 대비 비교 (무료)")
     build_auto_reports.build_all(only=updated)
+    for name in retire_old(updated, {name: done[name]["pair_id"] for name in updated}):
+        print(f"  옛 리포트 {name} 정리 (정확도 측정 자료는 evaluation/snapshot_1130에 따로 보관)")
 
     remaining = max(args.max_cost - (spent_so_far() - start_spent), 0.0)
     print(f"\n④ 지원 자격·가점 추출 (유료, 남은 상한 ${remaining:.2f})")
