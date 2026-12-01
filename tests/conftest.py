@@ -14,3 +14,7 @@ SNAPSHOT_REPORTS = ROOT / "evaluation" / "snapshot_1130" / "reports"
 
 # 앱(app/report_data.py)은 src.report_repository.report_dir()로 리포트 폴더를 찾는다 → 보관본으로
 os.environ.setdefault("GONGCHAE_REPORT_DIR", str(SNAPSHOT_REPORTS))
+
+# 12-01: 화면 테스트가 동서발전 접수 기간(11.24~12.01) 같은 실제 날짜에 묶여 있어, 날이 지나면 깨졌다.
+# 보관본과 같은 시점(접수 중)으로 시계를 고정한다. 특정 날짜를 보는 테스트는 monkeypatch.setenv로 바꾼다.
+os.environ.setdefault("GONGCHAE_NOW", "2026-11-28T10:00")

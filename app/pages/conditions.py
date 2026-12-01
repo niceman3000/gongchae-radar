@@ -15,6 +15,7 @@ TRACK_ORDER = ["전기", "기계", "사무", "ICT", "토목", "건축", "원자�
 EXAMPLE = {"track": "전기", "regions": ["부산", "울산"], "certificates": ["전기기사"]}
 # 자격증 없음 예시: 가능·애매·불가가 섞여 나와 판정 기능이 잘 보인다 (11-21 팀원 점검 9번)
 # 지역은 부산·울산: 부산만이면 '지금 접수 중 0건'이 먼저 보임 (동서발전 근무지 울산, 2차 점검 7번)
+PREVIEW_INSTITUTION = "한국동서발전"  # 첫 화면 예시 카드 = 시연 주인공 공고 (12-01 시연 전 수정 1번 A안)
 EXAMPLE_NO_CERT = {"track": "전기", "regions": ["부산", "울산"], "certificates": []}
 ANY_REGION = "지역 상관없음"
 MATCHES_PAGE = "app/pages/matches.py"
@@ -113,8 +114,12 @@ def example_preview(reports: list[dict]) -> dict | None:
     if not results:
         return None
     from app.pages.matches import is_upcoming
-    result = next((item for item in results if is_open(item)), None) or \
-        next((item for item in results if is_upcoming(item)), results[0])
+    # 12-01 시연 전 수정 1번: 접수 중인 공고가 없을 때 목록 첫 공고(작년 마사회)를 골라 '지원 가능'·연도 없는 날짜로 보여 줌
+    # → 시연 주인공 동서발전을 먼저, 없으면 접수 중 > 접수 예정 > 가장 최근 마감. 배지·날짜는 접수 상태대로
+    preferred = [item for item in results if item.institution == PREVIEW_INSTITUTION]
+    result = (next(iter(preferred), None) or next((item for item in results if is_open(item)), None)
+              or next((item for item in results if is_upcoming(item)), None)
+              or max(results, key=lambda item: item.deadline or ""))
     report = next(item for item in reports if item.get("pair_id") == result.pair_id)
     rows = []
     bonus = max(relevant_bonus(result), key=lambda row: row["points"], default=None)
@@ -124,10 +129,20 @@ def example_preview(reports: list[dict]) -> dict | None:
     changed = next((row for row in summarize(report) if row.status == "바뀜"), None)
     if changed:
         rows.append(("작년과 달라진 점", changed.answer.split(" · ")[0], None))
+    state = "open" if is_open(result) else "upcoming" if is_upcoming(result) else "closed"
     first, last, hour = application_period(report)
     if first and last:
-        rows.append(("원서 접수", f"{first:%m.%d} ~ {last:%m.%d} {hour}".strip(), None))
-    return {"institution": result.institution, "notice": _short_notice(result), "label": "지원 가능", "rows": rows}
+        rows.append(("원서 접수", preview_period(first, last, hour, state), None))
+    label = {"open": "지원 가능", "upcoming": "접수 예정"}.get(state, "조건 맞음")
+    return {"institution": result.institution, "notice": _short_notice(result), "label": label, "rows": rows,
+            "pair_id": result.pair_id, "state": state}
+
+
+def preview_period(first, last, hour: str, state: str) -> str:
+    """'2026.11.24 ~ 12.01 18시' / 마감이면 '2026.11.24 ~ 12.01 (마감)'. 해가 다르면 끝에도 연도"""
+    end = f"{last:%m.%d}" if first.year == last.year else f"{last:%Y.%m.%d}"
+    tail = " (마감)" if state == "closed" else f" {hour}" if hour else ""
+    return f"{first:%Y.%m.%d} ~ {end}{tail}"
 
 
 def _preview_card(reports: list[dict]) -> None:

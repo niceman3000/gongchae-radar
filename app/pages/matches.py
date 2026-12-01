@@ -153,12 +153,24 @@ def _short_title(result: EligibilityResult) -> str:
     return " ".join((title or result.title).split())
 
 
+HIGH_SCHOOL_TEXT = "고졸 학력자만 지원할 수 있는 공고예요. 학력은 입력받지 않아 확정하지 않았어요."
+
+
+def high_school_reason(reason: str) -> str:
+    """고졸 전용 공고가 '애매'인 진짜 이유는 학력 (12-01 시연 전 수정 2번: '관련 전공자인지 확인: …특성화고 …'로 보여
+    전기기사 대졸 준비생에게 판정이 틀린 것처럼 보임). 판정은 그대로, 문구만"""
+    target = "특성화고·마이스터고 재학생 대상" if re.search(r"특성화고|마이스터고", reason) else ""
+    return HIGH_SCHOOL_TEXT + (f" ({target})" if target else "")
+
+
 def _reason_line(result: EligibilityResult, status: str) -> str:
     """굵은 모집단위 이름 · 판정을 가른 이유 (예시 1)"""
     unit = next((item for item in result.units if item.get("status") == status), None)
     reason = _headline_reason(result)
     if unit and status != "ambiguous":
         reason = unit.get("reason") or reason
+    if status == "ambiguous" and high_school_only(result.title):
+        reason = high_school_reason(reason)
     name = f'<span class="m-unit">{escape(readable_unit_name(str(unit["name"])))}</span> · ' if unit else ""
     return name + escape(" ".join(str(reason).split()))  # 길이는 CSS가 한 줄로 자름 (2차 점검 9번)
 
@@ -334,11 +346,19 @@ def _go_detail(pair_id: str) -> None:
     st.session_state["go_detail"] = True
 
 
+def high_school_only(title: str) -> bool:
+    """고졸 학력자만 뽑는 공고인지 (12-01 시연 전 수정 2번). '대졸수준 … 및 고졸'처럼 섞인 공고는 아님"""
+    return "고졸" in title and "대졸" not in title
+
+
 def _short_notice(result: EligibilityResult) -> str:
-    """목록용 짧은 공고명: 괄호 안 설명을 빼서 '…' 없이 한 줄 ('2027년 상반기 신입직원 선발')"""
+    """목록용 짧은 공고명: 괄호 안 설명을 빼서 '…' 없이 한 줄 ('2027년 상반기 신입직원 선발').
+    12-01: 고졸만 뽑는 공고의 '(고졸수준)'은 남긴다 (한수원 제5차가 대졸 공고처럼 보임)"""
     title = _short_title(result)
     for _ in range(3):
-        title = re.sub(r"\s*\([^()]*\)", "", title)
+        title = re.sub(r"\s*\(([^()]*)\)",
+                       lambda m: f"\x00{m.group(1)}\x01" if high_school_only(m.group(1)) else "", title)
+    title = title.replace("\x00", " (").replace("\x01", ")")
     return " ".join(title.replace("채용공고", "").replace("채용 공고", "").split()) or _short_title(result)
 
 
