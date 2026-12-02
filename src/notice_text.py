@@ -227,3 +227,19 @@ def describe_change(
             label = FIELD_LABEL.get(category, category or "공고")
             return f"{label} 문구: {detail}", "문장 전체는 그대로이고 표시한 부분만 달라졌어요."
     return None
+
+
+# 12-02: 화면(맞춤 공고)과 결과 PDF가 같이 쓰는 고졸 공고 문구 (수정 요청 1번: PDF만 옛 문구가 남음)
+HIGH_SCHOOL_TEXT = "고졸 학력자만 지원할 수 있는 공고예요. 학력은 입력받지 않아 확정하지 않았어요."
+
+
+def high_school_only(title: str) -> bool:
+    """고졸 학력자만 뽑는 공고인지 (12-01 시연 전 수정 2번). '대졸수준 … 및 고졸'처럼 섞인 공고는 아님"""
+    return "고졸" in title and "대졸" not in title
+
+
+def high_school_reason(reason: str) -> str:
+    """고졸 전용 공고가 '애매'인 진짜 이유는 학력 ('관련 전공자인지 확인: …특성화고 …'로 보여
+    전기기사 대졸 준비생에게 판정이 틀린 것처럼 보임). 판정은 그대로, 문구만"""
+    target = "특성화고·마이스터고 재학생 대상" if re.search(r"특성화고|마이스터고", reason) else ""
+    return HIGH_SCHOOL_TEXT + (f" ({target})" if target else "")

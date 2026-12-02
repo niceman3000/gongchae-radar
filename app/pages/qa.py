@@ -11,6 +11,7 @@ from typing import Any, Mapping
 
 import streamlit as st
 
+from app.flow import current_condition, query
 from app.report_data import load_reports
 from app.ui_components import apply_styles, md_text
 from src.model_client import AnthropicClient
@@ -125,7 +126,7 @@ def render_qa_page() -> None:
         st.error("표시할 공고가 없습니다.")
         return
     by_id = {report["pair_id"]: report for report in reports}
-    default = st.session_state.get("selected_pair_id")
+    default = st.session_state.get("selected_pair_id") or st.query_params.get("p")  # 12-02: 주소의 공고 (공고 비교 화면과 같게)
     ids = list(by_id)
     pair_id = st.selectbox("질문할 공고", ids, index=ids.index(default) if default in ids else 0,
                            format_func=lambda value: f"{by_id[value]['institution']} · {by_id[value]['curr']['title']}")
@@ -133,6 +134,7 @@ def render_qa_page() -> None:
         st.session_state["qa_question"] = ""
     st.session_state["qa_last_pair"] = pair_id
     st.session_state["selected_pair_id"] = pair_id
+    st.query_params.from_dict(query(current_condition(), pair_id))  # 새로고침·주소 복사해도 같은 공고
     report = by_id[pair_id]
     render_qa_box(report)
 

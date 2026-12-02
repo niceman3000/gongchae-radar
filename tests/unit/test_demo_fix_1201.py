@@ -89,3 +89,59 @@ def test_every_high_school_notice_on_site_shows_high_school():
         assert "고졸" in _short_notice(item), item.title
         if item.status == "ambiguous":
             assert HIGH_SCHOOL_TEXT in _reason_line(item, "ambiguous"), item.title
+
+
+# ---------------------------------------------------------------- 12-02 수정 요청 (정해근 메모)
+def _pdf_text(data: bytes) -> str:
+    import pypdfium2 as pdfium
+
+    document = pdfium.PdfDocument(data)
+    return "\n".join(document[index].get_textpage().get_text_range() for index in range(len(document)))
+
+
+def test_pdf_high_school_reason_same_as_web():
+    """1번: 결과 PDF의 고졸 공고 이유도 웹 맞춤 공고와 같은 문구 (카드·표 둘 다)"""
+    from src.result_pdf import _reason, build_result_pdf
+
+    reports = _reports(ROOT / "data" / "reports")
+    condition = UserCondition("전기", "부산·울산", ("전기기사",))
+    results = evaluate_all(condition, reports)
+    found = [item for item in results if high_school_only(item.title) and item.status == "ambiguous"]
+    assert found
+    for item in found:
+        assert _reason(item).startswith(HIGH_SCHOOL_TEXT) and "관련 전공자인지 확인" not in _reason(item)
+    by_id = {report["pair_id"]: report for report in reports}
+    text = " ".join(_pdf_text(build_result_pdf(condition, [(item, by_id[item.pair_id], None) for item in results],
+                                               made_at="2026.12.02")).split())
+    # 카드 굵은 이유 줄·표 이유 칸마다 (아래 '확인할 점' 목록에는 원래 조건 그대로 남음)
+    assert text.count(HIGH_SCHOOL_TEXT) >= len(found)
+
+
+def test_pdf_table_names_notice_when_institution_repeats():
+    """3번: 같은 기관의 다른 공고가 표에 두 줄이면 기관명 밑에 짧은 공고명 (한전 전기원 / 4직급 대졸)"""
+    from src.result_pdf import build_result_pdf, notice_name
+
+    reports = _reports(ROOT / "data" / "reports")
+    condition = UserCondition("전기", "부산·울산", ("전기기사",))
+    results = [item for item in evaluate_all(condition, reports) if item.institution == "한국전력공사"]
+    by_id = {report["pair_id"]: report for report in reports}
+    if len({item.pair_id for item in results}) < 2:
+        return  # 사이트 데이터에 한전 공고가 하나뿐이면 볼 것 없음
+    text = " ".join(_pdf_text(build_result_pdf(condition, [(item, by_id[item.pair_id], None) for item in results],
+                                               made_at="2026.12.02")).split())
+    for item in results:
+        assert notice_name(item)[:8] in text, notice_name(item)
+    assert notice_name(_result("2026년도 제5차 신입사원(고졸수준) 선발")) == "2026년도 제5차 신입사원 (고졸수준) 선발"
+
+
+def test_qa_page_reads_notice_from_address_and_keeps_it():
+    """2번: /qa?p=동서발전 으로 열면 동서발전이 골라지고, 주소에 p가 남아 새로고침해도 그대로"""
+    from streamlit.testing.v1 import AppTest
+
+    dongseo = next(report["pair_id"] for report in _reports(SNAPSHOT_REPORTS) if report["institution"] == "한국동서발전")
+    app = AppTest.from_file(str(ROOT / "app" / "pages" / "qa.py"), default_timeout=15)
+    app.query_params["p"] = dongseo
+    app.run()
+    assert not app.exception
+    assert app.selectbox[0].value == dongseo
+    assert dongseo in str(app.query_params["p"])

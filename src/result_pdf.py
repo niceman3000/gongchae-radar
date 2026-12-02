@@ -12,6 +12,7 @@ import re
 from typing import Any, Iterable, Mapping
 
 from fpdf import FPDF
+from src.notice_text import high_school_only, high_school_reason
 from src.clock import today_kst
 
 FONT_DIR = Path(__file__).resolve().parents[1] / "assets" / "fonts"
@@ -129,6 +130,16 @@ def _best_bonus(result: Any) -> str:
     return f"최대 {value:g}{unit}"
 
 
+def notice_name(result: Any) -> str:
+    """짧은 공고명: 기관명·괄호 설명·'채용공고'를 뺌. 고졸 전용 공고의 '(고졸수준)'은 남김 (웹 목록과 같은 규칙)"""
+    title = re.sub(r"^[\[(]?" + re.escape(result.institution) + r"(\(주\))?[\])]?\s*", "", clean(result.title).strip())
+    for _ in range(3):
+        title = re.sub(r"\s*\(([^()]*)\)",
+                       lambda m: f"\x00{m.group(1)}\x01" if high_school_only(m.group(1)) else "", title)
+    title = title.replace("\x00", " (").replace("\x01", ")")
+    return " ".join(title.replace("채용공고", "").replace("채용 공고", "").split()) or clean(result.title)
+
+
 def _reason(result: Any) -> str:
     """판정을 가른 이유 한 줄 (화면 목록과 같은 규칙)"""
     status = result.status or "ambiguous"
@@ -139,6 +150,8 @@ def _reason(result: Any) -> str:
         reason = unit.get("reason") or ""
     else:
         reason = result.reasons[-1] if result.reasons else ""
+    if status == "ambiguous" and high_school_only(result.title):  # 12-02: 웹 맞춤 공고와 같은 문구
+        reason = high_school_reason(str(reason))
     from src.eligibility import readable_unit_name
 
     return (f"{readable_unit_name(unit['name'])} · " if unit and status != "ambiguous" else "") + str(reason)
@@ -253,8 +266,14 @@ def _table(doc: _Doc, rows: list[tuple[Any, Mapping[str, Any]]], past: bool) -> 
     doc.set_draw_color(*INK)
     doc.line(doc.l_margin, doc.get_y(), doc.w - doc.r_margin, doc.get_y())
     doc.set_draw_color(*LINE)
+    pairs: dict[str, set[str]] = {}
+    for item, _ in rows:
+        pairs.setdefault(item.institution, set()).add(item.pair_id)
+    repeated = {name for name, ids in pairs.items() if len(ids) > 1}  # 같은 기관의 다른 공고
     for result, report in rows:
         status = result.status or "ambiguous"
+        # 12-02 수정 요청 3번: 같은 기관이 두 줄이면 모순처럼 보여 기관명 밑에 짧은 공고명
+        notice = notice_name(result) if result.institution in repeated else ""
         cells = (result.institution,
                  PAST_LABEL.get(status, "-") if past else (result.label or "-"),
                  deadline_text(result.deadline)[2:], _best_bonus(result), _reason(result))
@@ -263,7 +282,7 @@ def _table(doc: _Doc, rows: list[tuple[Any, Mapping[str, Any]]], past: bool) -> 
         reason_lines = doc.multi_cell(widths[4], 4.6, clean(cells[4]), dry_run=True, output="LINES")[:3]
         if len(doc.multi_cell(widths[4], 4.6, clean(cells[4]), dry_run=True, output="LINES")) > 3:
             reason_lines[-1] = _fit(doc, reason_lines[-1] + "…", widths[4])
-        height = max(7.5, 4.6 * len(reason_lines) + 2.9)
+        height = max(11.5 if notice else 7.5, 4.6 * len(reason_lines) + 2.9)
         if doc.get_y() + height > doc.page_break_trigger:
             doc.add_page()
         y = doc.get_y()
@@ -278,6 +297,11 @@ def _table(doc: _Doc, rows: list[tuple[Any, Mapping[str, Any]]], past: bool) -> 
             else:
                 text = _fit(doc, text, width)
                 doc.cell(width, 7.5, text, link=notice_url(report) if index == 0 and notice_url(report) else "")
+                if index == 0 and notice:
+                    doc.set_xy(x, y + 6.2)
+                    doc.set_font("kr", "", 7.2)
+                    doc.set_text_color(*GRAY)
+                    doc.cell(width, 4, _fit(doc, notice, width - 1))
             x += width
         doc.set_xy(doc.l_margin, y + height)
         doc.line(doc.l_margin, doc.get_y(), doc.w - doc.r_margin, doc.get_y())

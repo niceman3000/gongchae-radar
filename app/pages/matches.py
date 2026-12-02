@@ -15,6 +15,7 @@ from src.eligibility import readable_unit_name, EligibilityResult, UserCondition
 from src.result_pdf import build_result_pdf
 from app.report_data import DATA_NOTICE, collection_skipped, load_reports
 from src.clock import today_kst
+from src.notice_text import HIGH_SCHOOL_TEXT, high_school_only, high_school_reason  # noqa: F401 (테스트도 여기서 가져감)
 
 CONDITIONS_PAGE = "app/pages/conditions.py"
 REPORT_PAGE = "app/pages/detail.py"  # ③ 공고 비교 (11-21 저녁: 상세 화면)
@@ -151,16 +152,6 @@ def _short_title(result: EligibilityResult) -> str:
     title = re.sub(r"^[\[(]?" + re.escape(result.institution) + r"(\(주\))?[\])]?\s*", "", result.title.strip())
     title = re.sub(r"\s+([,.)])", r"\1", title)  # '일반직 , 연구직' → '일반직, 연구직'
     return " ".join((title or result.title).split())
-
-
-HIGH_SCHOOL_TEXT = "고졸 학력자만 지원할 수 있는 공고예요. 학력은 입력받지 않아 확정하지 않았어요."
-
-
-def high_school_reason(reason: str) -> str:
-    """고졸 전용 공고가 '애매'인 진짜 이유는 학력 (12-01 시연 전 수정 2번: '관련 전공자인지 확인: …특성화고 …'로 보여
-    전기기사 대졸 준비생에게 판정이 틀린 것처럼 보임). 판정은 그대로, 문구만"""
-    target = "특성화고·마이스터고 재학생 대상" if re.search(r"특성화고|마이스터고", reason) else ""
-    return HIGH_SCHOOL_TEXT + (f" ({target})" if target else "")
 
 
 def _reason_line(result: EligibilityResult, status: str) -> str:
@@ -344,11 +335,6 @@ def initials(name: str) -> str:
 def _go_detail(pair_id: str) -> None:
     st.session_state["selected_pair_id"] = pair_id
     st.session_state["go_detail"] = True
-
-
-def high_school_only(title: str) -> bool:
-    """고졸 학력자만 뽑는 공고인지 (12-01 시연 전 수정 2번). '대졸수준 … 및 고졸'처럼 섞인 공고는 아님"""
-    return "고졸" in title and "대졸" not in title
 
 
 def _short_notice(result: EligibilityResult) -> str:
